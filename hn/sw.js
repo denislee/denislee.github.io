@@ -1,10 +1,15 @@
-const CACHE_NAME = 'hn-digests-9d34348a';
+const CACHE_NAME = 'hn-digests-bf5d0e9a';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
   './favicon.ico',
   './sw.js',
+  './2026-11-07.html',
+  './2026-11-07.epub',
+  './2026-11-07.md',
+  './2026-11-07.txt',
+  './2026-11-07.rsvp',
   './2026-11-06.html',
   './2026-11-06.epub',
   './2026-11-06.md',
