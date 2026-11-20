@@ -1,0 +1,4333 @@
+@rsvp 1
+@title Hacker News Top 30 — 2026-11-20
+@author hn-parser
+@source 2026-11-20.rsvp
+
+@chapter 1. Anthropic’s Nasdaq debut
+
+Source:
+https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/
+· Site: reuters.com · Submitter: wslh (Hacker News) · Submitted: 2026-11-19 17:02 UTC (Hacker
+News) · HN activity: 968 points · 1898 comments
+
+Scrape failed: http 401
+
+@chapter 2. Gemini 4 Neon is the new #1 on the Models Engineering Index
+
+Source: https://git-aarvin.github.io/mei/ · Site: git-aarvin.github.io · Submitter: hn-aarvin
+(Hacker News) · Submitted: 2026-11-19 23:35 UTC (Hacker News) · HN activity: 194 points · 116
+comments · Length: 176 words (~1 min read) · Language: en
+
+Mei—or, the Models Engineering Index—calculates language models' practical performance on
+engineering tasks. Mei calculates language models' engineering performance.
+
+Performancecosttokens.
+
+Performance versus costtokens. Help spread the word with a GitHub star (opens in a new tab)
+
+Rankings
+
+Index bar
+
+1 4 Neon Google 68.0 1.6× 0.83×
+
+2 Fable 5.2 Anthropic 65.3 6.4× 2.1×
+
+3 6.2 Astra OpenAI 61.5 1.3× 0.29×
+
+4 4 Carbon Google 61.4 1.5× 0.89×
+
+5 Opus 5.5 Anthropic 61.1 3.4× 1.9×
+
+6 Sonnet 5.5 Anthropic 57.8 3.1× 3.4×
+
+7 4 Hydrogen Google 56.9 1.1× 1×
+
+8 6.2 Sol OpenAI 55.9 0.37× 0.31×
+
+9 4-Max Alibaba 49.0 8.2× 1.2×
+
+10 K3.1 Pro Moonshot 48.4 1.1× 0.74×
+
+11 6.1 Terra OpenAI 47.0 0.87× 1.7×
+
+12 Wonder Full Meta 46.4 1.5× 0.51×
+
+13 Wonder Meta 45.5 1.3× 0.62×
+
+14 V4.1 Flash DeepSeek 43.6 0.12× 1.5×
+
+15 Haiku 5.5 Anthropic 42.9 0.41× 1.7×
+
+16 Grok 4.7 xAI 41.3 3.1× 0.8×
+
+17 GLM 5.3 Z.ai 40.4 2× 1.5×
+
+18 Hy4 Tencent 37.2 0.34× 1.2×
+
+19 V2.6-Pro Xiaomi 35.3 0.12× 0.96×
+
+20 6 Luna OpenAI 34.9 0.064× 0.65×
+
+Comparing and
+
+@chapter 3. Pancreatic cancer halted by virus injection in three patients
+
+Source:
+https://www.newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients/
+· Site: New Scientist · Author: Alice Klein · Published: 2026-05-29 · HN activity: 631 points ·
+99 comments · Length: 763 words (~4 min read) · Language: en-US
+
+A scanning electron micrograph of pancreatic cancer cells
+
+ANNE WESTON, EM STP, THE FRANCIS CRICK INSTITUTE/SCIENCE PHOTO LIBRARY
+
+A virus has stopped pancreatic cancer in its tracks in three people in a clinical trial in the
+US. Further evaluation is needed in larger trials, but the early results are encouraging,
+especially since only small doses of the virus were administered for initial safety testing.
+
+“We only injected one-tenth of the dose we are eventually aiming at, so the efficacy is better
+than I expected, especially as this is pancreatic cancer,” says Masato Yamamoto at the
+University of Minnesota, who led the development of the viral treatment.
+
+Pancreatic cancer is notorious for being the deadliest type of the condition. One reason is that
+symptoms tend to appear late, when the cancer has already spread and cannot be surgically
+removed. Once diagnosed, people usually live only around three to six months.
+
+Another reason is that pancreatic tumours have tough, fibrous exteriors that block chemotherapy
+drugs from getting in. “They’re hard as hockey pucks,” says Yamamoto. Immunotherapies that boost
+immune activity against cancer are also ineffective, because pancreatic tumours can hide from
+the immune system.
+
+The first patient in the trial, who had a pancreatic tumour 7 centimetres across, was
+administered the treatment a year ago, and the other two have been since then. At the time,
+their tumours hadn’t spread beyond the pancreas. Since being treated, their tumours haven’t
+grown any further. “They are all still alive and have clinically stable disease,” says Yamamoto,
+who presented the results at the annual meeting of the American Society of Gene and Cell Therapy
+in Boston, Massachusetts, earlier this month. Another 15 patients will now be given higher doses
+to find the optimum level.
+
+“I think this is an interesting early signal, but as a pancreatic surgeon, I think it’s
+important to keep perspective,” says Kai Brown at Royal North Shore Hospital in Sydney. “The
+history of oncology is littered with promising early signals that vanished by the time rigorous
+phase III [late-stage] testing was done, so I think these preliminary conference results should
+probably just be seen as hypothesis-generating at this stage.” He also notes that the trial so
+far hasn’t included a control group, so it is hard to know whether the cancer-killing virus
+works better than other treatments or none at all.
+
+The virus is an adenovirus that has been genetically engineered to replicate only inside tumours
+and not healthy tissue. Its replication is specifically activated by an enzyme called
+cyclooxygenase-2 (COX-2), which is present at much higher levels in cancer cells than in normal
+ones. After cancer cells become infected with the virus, they burst open and die, releasing more
+virus that can infect neighbouring cancer cells.
+
+In the trial, the virus was injected directly into the patients’ tumours through a thin tube
+that was guided down a patient’s throat to their pancreas. The tube had an ultrasound probe on
+the end to allow visualisation of the tumours.
+
+The reason the tumours have stopped growing but haven’t become any smaller may be due to the low
+treatment dose, says Yamamoto. He thinks they may start to shrink as the virus has more time to
+replicate.
+
+As the tumour cells start to break apart and leak their contents, the immune system may also be
+able to recognise and fight the cancer, says Yamamoto. “The patient’s immune system can realise
+something is wrong, and then go and attack the tumour,” he says. The hope is that the immune
+system will also recognise and destroy any tumour cells that have spread to other parts of the
+body. If so, the treatment could be effective against metastatic pancreatic cancer.
+
+To try to supercharge this natural immune response, Yamamoto and his colleagues are now planning
+to combine the viral treatment with immunotherapies like checkpoint inhibitors – drugs that
+block proteins that stop the immune system from attacking the cancer cells – in future clinical
+trials.
+
+Adenoviruses, which cause cold- and flu-like symptoms in their unmodified forms, have a long
+history of being investigated as potential cancer treatments. In the 1950s, for instance, women
+with cervical cancer were injected with an unmodified adenovirus in a clinical trial, with
+partial success. However, it became clear that adenoviruses must be engineered to make them
+selectively target cancer cells, for safety and efficacy reasons.
+
+The only cancer-killing virus that has been approved by the Food and Drug Administration in the
+US is T-VEC, a genetically modified herpes simplex virus that is injected directly into melanoma
+tumours, causing the cells to rupture and die.
+
+@chapter 4. OpenSSL: Buffer overflow in EVP_EncodeBlock() (CVE-2026-121481, CVSS 9.8)
+
+Source: https://github.com/openssl/openssl/pull/33652 · Site: GitHub · Author: openssl-ci-bot ·
+Submitted: 2026-11-20 02:01 UTC (Hacker News) · HN activity: 39 points · 8 comments · Length:
+282 words (~2 min read) · Language: en
+
+This fixes the buffer overflow in `EVP_EncodeBlock()` (CVE-2026-121481)
+
+by returning `-1` for invalid inputs. It also provides a similar guard
+
+for `EVP_DecodeBlock()`, and fixes the incorrect length check in the
+
+`base64encode()` function of `http_client.c`. Also updates the
+
+documentation and adds new tests.
+
+nhorman previously approved these changes Nov 11, 2026
+
+t8m requested changes Nov 12, 2026
+
+Draft
+
+1 task done
+
+bob-beck added the hold: discussion The community needs to establish a consensus how to move
+forward with the issue or PR
+
+label Nov 13, 2026
+
+This fixes the buffer overflow in `EVP_EncodeBlock()` (CVE-2026-121481)
+
+by calling `OPENSSL_assert()` for inputs that lead to undefined
+
+behavior. The same fix is applied to `EVP_DecodeBlock()`, and the
+
+incorrect length check in `base64encode()` of `http_client.c`
+
+is fixed. Also updates the documentation and adds new tests to document
+
+the existing behavior for zero-length inputs.
+
+Open
+
+…ock()
+
+This fixes the buffer overflow in `EVP_EncodeBlock()` (CVE-2026-121481)
+
+by calling `OPENSSL_assert()` for inputs that lead to undefined
+
+behavior. The same fix is applied to `EVP_DecodeBlock()`, and the
+
+incorrect length check in `base64encode()` of `http_client.c`
+
+is fixed. Also updates the documentation and adds new tests to document
+
+the existing behavior for zero-length inputs.
+
+…ncodeBlock()
+
+This fixes the buffer overflow in `EVP_EncodeBlock()` (CVE-2026-121481)
+
+by calling `OPENSSL_assert()` for inputs that lead to undefined
+
+behavior. The same fix is applied to `EVP_DecodeBlock()`, and the
+
+incorrect length check in `base64encode()` of `http_client.c`
+
+is fixed. Also updates the documentation and adds new tests to document
+
+the existing behavior for zero-length inputs.
+
+This file contains hidden or bidirectional Unicode text that may be interpreted or compiled
+differently than what appears below. To review, open the file in an editor that reveals hidden
+Unicode characters. Learn more about bidirectional Unicode characters
+
+@chapter 5. Claude solves two open problems in the physics of black holes
+
+Source: https://www.anthropic.com/research/claude-black-hole-physics · Site: Anthropic · Author:
+Anthropic · Published: 2026-11-17 · HN activity: 414 points · 187 comments · Length: 4.8K words
+(~21 min read) · Language: en
+
+Claude has solved two open problems in theoretical physics. Both concern black holes and the
+search for a theory of quantum gravity. In the first, it completed a calculation that physicists
+set up more than 20 years ago, but which had never been solved. Claude’s result showed that a
+sudden transition associated with the formation of black holes persists even where spacetime no
+longer has a definite shape. In the second, Claude found the exact limit of the simplest version
+of a technique used to test candidate theories of quantum gravity. This post explains both
+findings, first in plain terms and then in more technical detail. The preprints are available
+here and here.
+
+Introduction
+
+Modern physics rests on two frameworks: general relativity and quantum mechanics. General
+relativity describes very large things, like stars; quantum mechanics describes very small
+things, such as atoms. Both are astonishingly good at predicting how the universe behaves, but
+they’re mathematically incompatible. Finding a theory that unites them—“quantum gravity”—is one
+of the field’s biggest goals. Black holes are a natural testing ground, because they’re one of
+the few areas where both relativity and quantum mechanics matter—they pack immense mass into a
+very small space.
+
+One of the most useful tools for studying quantum gravity is called holographic duality. The
+real universe has three dimensions of space and one of time, which relativity combines into
+four-dimensional spacetime. But physicists studying quantum gravity often work with simpler
+model universes that they can understand in more detail.
+
+The basic idea of holographic duality is that some of these theoretical universes can be
+described in two ways: as a complete universe with gravity and spacetime, and in quantum terms,
+with no gravity at all, “written” on the universe’s outer boundary. Just as a real hologram
+encodes a 3D image on a 2D plane, the quantum model encodes all the information of the universe
+in one dimension fewer (a universe with four dimensions of space, for instance, can be fully
+described by a quantum theory with three). This lets physicists turn hard questions about
+gravity into questions about quantum physics, which are sometimes easier to answer.
+
+The first problem Claude solved concerns what happens when you heat up one of these theoretical
+universes. At low temperatures, the universe fills up with a gas of particles. Above a certain
+temperature, a black hole forms instead. In 1983, Stephen Hawking and Don Page showed that this
+switch is abrupt: it’s a phase transition, similar to how water suddenly boils at 100°C. But
+Hawking and Page’s calculation relies on general relativity, which holds only when the universe
+is vast, compared with the tiny scale at which that description breaks down. As the theoretical
+universe shrinks toward that smaller scale, spacetime loses any definite shape and becomes
+blurry, and nobody knows how to do the calculation on the gravity side of the duality. On the
+quantum side, though, the same situation can be calculated, at least in principle.
+
+In 1999, physicists found that there was a phase transition in that regime as well. But they
+didn’t know whether it was abrupt, like Hawking and Page’s, or smooth. In 2003, a group of
+physicists set out the calculation that would settle the question, but it was extremely complex
+and was never completed. Claude did it by running a small research group of copies of itself, in
+which it worked out almost every piece of the calculation independently and checked its math
+against known results. It showed that the phase transition is abrupt. The same sudden switch
+appears at both extremes, suggesting that black hole formation isn’t just a feature of
+relativity but is actually built into the underlying quantum theory.
+
+The second problem concerns a simplified theoretical universe with two dimensions of space
+instead of three. This universe is straightforward enough to study in detail, but still has
+black holes and other mysteries similar to those of our own universe. Even in this simpler
+universe, physicists don’t know how to create a full theory of quantum gravity, so they approach
+it from the other direction: rather than building a single, correct theory, they try to rule out
+wrong ones by showing that they are internally inconsistent. This method is called
+bootstrapping.
+
+Since 2009, physicists have used a version of this method to set a ceiling on how heavy the
+lightest black hole in such a universe could be. Any theory that breaks the ceiling is ruled
+out, and each lowering of the ceiling narrows the search. Results from numerical calculations
+hinted at where the best possible ceiling lay, but they couldn’t prove it, and the best proven
+ceiling was well short of what the numerical results suggested.
+
+Claude Fable 5.2 noticed a pattern in the numerical results that physicists had missed and
+borrowed a method from elsewhere in math and physics to calculate the precise ceiling for the
+simplest version of this technique and prove that it could not be lowered. It doesn’t identify
+the correct theory, but it may point physicists in the right direction.
+
+Neither result describes our own universe directly, and neither has practical applications, but
+both contribute to a long-running theoretical effort to understand how quantum mechanics and
+relativity fit together.
+
+In the rest of this post, we explain in more detail what each problem was and what Claude did to
+solve them.
+
+A note about Claude’s methods
+
+In August, an Anthropic researcher, Hongbin Chen, was testing Claude’s capabilities as a side
+project. He asked Claude to draw up a list of interesting open problems in theoretical physics,
+specifically focusing on black holes and the bootstrap method. Claude came back hours later with
+22 candidates, and Hongbin set up separate agents to work on each one; they could read each
+other’s progress posts and collaborate when working on related problems. The agents ran in the
+background, with no special setup, for about six weeks.
+
+The agents solved the two problems in this post. One was the Hawking-Page phase transition, the
+question of when a hot gas turns into a black hole. Weeks after one of the agents reached a
+solution, a physicist, who had independently used Claude to tackle the same problem, shared his
+result, and a colleague realized that Hongbin’s agent had reached the same answer earlier. The
+two solutions used different methods, so they were a useful check on each other.
+
+The modular bootstrap result came from several agents. The one that was assigned the problem
+spotted the pattern in the numerical results when surveying the bootstrap literature, and
+another one—which was working on a mathematically related problem about how tightly spheres can
+be packed into a high-dimensional space—turned that pattern into a method. It found that this
+method reproduced a sphere-packing result recently proved by an OpenAI model. Claude then
+applied the same method to the bootstrap problem, which an earlier Claude agent had tried, and
+failed, to solve in 61 parallel attempts. Two other agents also independently arrived at the
+same answer. One half of the final proof, showing that the ceiling can’t be lowered, follows the
+strategy of the OpenAI proof. In September, the results were formally verified in Lean, a
+computerized proof checker. Claude then wrote the paper with minimal guidance, and a physicist
+checked every main result.
+
+The Hawking-Page transition
+
+To understand the first problem, we need to start with something much more familiar: a walk
+through New York City.
+
+Two equally good routes from Penn Station (A) to the High Line entrance (B). In theory, a
+quantum particle can take both simultaneously.
+
+Imagine that you’re heading from Penn Station to the High Line entrance on West 30th Street and
+10th Avenue, and there are two equally good routes. You could walk west along West 33rd Street
+and turn south, or head south first and then walk west along West 30th Street. Either way, you
+have to pick one. In the quantum world, though, that’s not true: a particle can take both routes
+simultaneously.
+
+This is most clearly demonstrated in the famous double-slit experiment. In this test, you fire
+particles, one at a time, at a barrier cut with two narrow slits, and record where, on a screen
+behind it, each one lands. Each particle lands at a particular point on the screen, as a
+particle should. But as you fire more of them, they build up a pattern of stripes that would
+only be possible if each one had passed through both slits, like a wave.
+
+The double-slit experiment. When electrons are fired one at a time from a source (A) toward a
+barrier with two slits, each lands at a single point on the screen. The hits build up a pattern
+of stripes that is only possible if each one passed through both slits.
+
+To predict what a quantum particle will do more generally, physicists have to add up every path
+it could possibly take, known as its possible histories. Not every history counts equally; some
+contribute far more to the sum than others. It’s an extravagant and mysterious way to describe
+how a single particle behaves, but it’s also one of the most successful ideas in physics.
+
+This approach, known as the “sum over histories,” is well established for particles and anything
+made of them. But what about gravity? Einstein showed that gravity is a consequence of curved
+spacetime: objects with mass bend space and time around them, and we feel that bending as
+gravity. In a quantum theory of gravity, therefore, what gets summed over is the shape of
+spacetime itself, rather than just the paths of particles moving through it. To make predictions
+in a quantum theory of gravity, we would have to add up every shape that the universe could
+possibly take, and nobody yet knows how to do that. Much of modern quantum gravity research is
+an attempt to work it out.
+
+Hawking and Page found a case where this sum is simple enough to handle but still interesting.
+To explain Hawking and Page’s work, we need to imagine a different kind of universe, called
+anti-de Sitter spacetime. Imagine you’re standing in a giant bowl. No matter how hard you throw
+an object, it will always roll back to the place you threw it from.
+
+Our universe isn’t like that. The difference comes down to a quantity called the cosmological
+constant, which describes the energy of empty space. In our universe, this energy is positive,
+which makes space expand ever faster. In anti-de Sitter spacetime, the energy is negative, so
+everything is pulled back to where it started. Hawking and Page chose this universe for their
+calculation because of how it behaves when it heats up: the bowl keeps heat in so it can stay at
+a steady temperature.
+
+At any given temperature, two histories matter far more than all the others. Here, a “history”
+means an entire version of the universe: a particular shape of spacetime, along with everything
+in it. In one, the bowl is filled with an ordinary gas of particles—including gravitons, the
+particles believed to carry gravity. In the other, it contains a black hole. Whichever
+contributes more to the sum is, in effect, what we would observe—it “wins.” At low temperatures,
+the gas history wins, and the universe is full of gas; at high temperatures, the black-hole
+history wins, and the universe contains a black hole. At one particular temperature—which
+physicists now call the Hawking-Page temperature—the universe switches abruptly from one to the
+other. This is the phase transition.
+
+Which history wins depends on temperature. Below the Hawking-Page temperature (black line), the
+universe is filled with a gas of particles, including gravitons; above it, the universe contains
+a black hole.
+
+It’s a rare case where we can see two very different shapes of spacetime competing in the sum
+over histories, and can say which one wins.
+
+This is where the holographic principle enters the story. In the 1970s, Jacob Bekenstein and
+Hawking found that the amount of information a black hole can hold is proportional to its
+surface area, not to its volume. That’s very different from ordinary matter, where every bit of
+volume holds roughly the same amount of information.
+
+In the early 1990s, Gerard ’t Hooft and Leonard Susskind proposed that this idea applies to
+gravity in general—that everything inside a region of space can be fully described by the
+information on its boundary, just as a flat hologram can display a three-dimensional image. In
+1997, Juan Maldacena formalized the idea further. Gravity inside the anti-de Sitter bowl, he
+argued, is equivalent to an ordinary quantum theory of particles, with no gravity at all,
+existing on the rim of the bowl (the universe’s outer boundary). These are the gravity side and
+the quantum side of the duality we described in the introduction—they’re two languages for
+describing the same underlying reality.
+
+In the case Claude studied, the quantum theory on the rim is called N=4 super Yang-Mills theory.
+It’s related to the theories that describe how particles interact in the real universe, but it
+has extra symmetries that make it much easier for physicists to work with. (Claude has worked
+with this theory before, calculating how particles interact within it to a new level of
+precision.) Since the gravity side predicts two histories competing with each other, the obvious
+question is: does N=4 super Yang-Mills theory (the quantum side) show the same thing?
+
+For now, physicists can analyze this theory in detail only when its particles barely interact
+with each other, a condition known as weak coupling. This is the opposite end of the spectrum
+from where Hawking and Page’s gravitational calculation works. Weak coupling on the quantum side
+corresponds to the small, blurry universe on the gravity side. So there was no guarantee that
+any of Hawking and Page’s findings would hold there.
+
+Remarkably, they do. Bo Sundborg in 1999, and after him Ofer Aharony, Joseph Marsano, Shiraz
+Minwalla, Kyriakos Papadodimas, and Mark Van Raamsdonk, showed that even at weak coupling, the
+theory on the rim goes through a transition as it heats up. This is its counterpart of the
+switch from gas to black hole inside the bowl. But it was still unknown whether this transition
+is abrupt, like Hawking and Page’s, or smooth and gradual.
+
+When particles barely interact, physicists have to calculate how they behave one step at a time.
+They start with a simplified version of the theory in which particles don’t interact at all.
+Then they add a series of corrections, each more precise and harder to compute than the last.
+Physicists call these steps loops. In 2003, Aharony and his colleagues realized that whether the
+phase transition was an abrupt jump, as Hawking and Page predicted, or gradual, hinged on a
+single number that appeared only three loops in. Computing that number involves many thousands
+of terms, known as diagrams—far too many to work through by hand. In 2005, the same group
+completed the calculation for a simpler cousin of the theory and found an abrupt transition. But
+the version for N=4 super Yang-Mills, more than 10 times larger, was never completed.
+
+The scale of the computational problem, while daunting, wasn’t the only obstacle to completing
+the calculation. There was a conceptual issue, as well: naively adding up all the parts of the
+calculation gives an infinite answer, and those infinities have to be tamed carefully to extract
+a meaningful result.
+
+To solve the problem, Claude ran a small research group of agents, all copies of itself. Almost
+every piece of the calculation was done twice, by agents acting independently. For extra
+consistency checks, parts of the calculation could also be compared to previous results in the
+literature.
+
+The result Claude found is an abrupt jump as the temperature rises, exactly analogous to what
+Hawking and Page had found using the sum over spacetime histories. The emerging picture is very
+simple: the transition is abrupt at both weak and strong coupling—the blurry and the smooth
+ends, in the gravity description. The most natural possibility is that it stays abrupt
+everywhere in between.
+
+This is a beautiful outcome. It shows that a calculation using the sum over histories in gravity
+qualitatively matches the behavior of an ordinary quantum theory with no gravity at all.
+
+Many open questions remain. The abrupt transition Claude found is very much like the one we see
+whenever we boil water. One interesting feature of abrupt transitions is that the losing side of
+the competition can survive for a while: for instance, water can be superheated above 100°C
+without boiling, as you could see for yourself if you were to put a cup of extremely pure water
+in the microwave. (But please don’t do this; it’s dangerous, and Anthropic would rather not be
+responsible for an epidemic of scalded readers.)
+
+Something similar happens here. Above the Hawking-Page temperature, the hot gas of gravitons and
+other particles can survive for a long time in a superheated state. But at a higher temperature
+it can no longer survive: this is another transition, the Hagedorn transition, which is a
+characteristic signature of string theory. On the gravity side, that transition has many
+interesting properties of its own, and it would be valuable to check in detail whether they also
+appear in N=4 super Yang-Mills theory.
+
+Another open question concerns the other possible histories of spacetime. Hawking and Page
+considered three: one in which their model universe is filled with gas, one that contains a
+large black hole, and one containing a smaller black hole that never comes to dominate the sum
+over histories. In principle, there are many more possible histories. As far as anyone knows,
+none of them ever dominates. But given certain changes to the starting conditions—if the
+universe is set spinning, for instance, or given a fixed amount of energy or charge—then some of
+these histories do take over. Working out exactly which ones win, and when, is an interesting
+problem for the future.
+
+The modular bootstrap
+
+As we saw earlier, one useful model universe has just two dimensions of space and one of time:
+it’s called “3D gravity” because it describes gravity in three spacetime dimensions. According
+to the principle of holographic duality, 3D gravity inside the anti-de Sitter bowl is equivalent
+to an ordinary quantum theory living on the bowl’s rim.
+
+As a model, 3D gravity is much simpler than the real thing, but it still allows for black holes
+and many of the same mysteries. It provides a useful laboratory for studying the sum over
+spacetime histories. It’s also a good place to test the idea that spacetime isn’t a basic
+ingredient of the universe, but emerges from something deeper. In general relativity, black
+holes look smooth. But in quantum gravity, if you zoom in to the smallest scales—the Planck
+length, around 10-35 meters, where quantum effects on gravity become impossible to ignore—black
+holes are made of an enormous number of tiny, individual building blocks. Physicists believe the
+same is true in our own, four-dimensional universe, but the 3D version is much easier to analyze
+with holographic duality.
+
+Claude’s results build on a method called the bootstrap, a general strategy for solving quantum
+theories. Counterintuitively, the strategy doesn’t try to solve a theory directly. For 3D
+gravity, that isn’t even possible, because nobody knows how to define the theory precisely.
+Instead, the bootstrap rules theories out by showing that they contradict themselves. Physicists
+scan over all possible quantum theories and try to eliminate them one by one.
+
+Remarkably, in many cases this method makes it possible to pinpoint a single quantum theory and
+calculate precisely how it behaves. The requirements of relativity and quantum mechanics are so
+demanding, and so delicately balanced, that together they rule out every alternative. In 2012,
+the bootstrap was used to solve a quantum field theory called the 3D critical Ising model, a
+simple model of magnetism that also describes water at the point where liquid and vapor become
+indistinguishable. Since then, it has been applied to many different quantum systems.
+
+In 2009, Simeon Hellerman introduced a technique called the modular bootstrap, which applies the
+bootstrap method to 3D gravity. Its goal is to rule out inconsistent theories of quantum gravity
+in three spacetime dimensions. By combining it with other bootstrap methods, physicists hope to
+eventually eliminate every inconsistent theory. Whatever is left must be consistent. There could
+be no consistent theories, or just one, or whole families of them. Any of these outcomes would
+be interesting, because it would help us understand what spacetime looks like at the Planck
+scale in this simplified universe, and give us hints about the Planck scale in our own.
+
+Here’s how the modular bootstrap works. 3D gravity in anti-de Sitter spacetime has a quantity
+called the central charge (c), which roughly counts how many microscopic building blocks the
+universe is made of. When general relativity holds, c is very large, because large black holes
+contain an enormous number of building blocks. A second quantity, M₁, is the mass of the
+lightest black hole. To run the bootstrap, physicists scan over every possible theory, with
+every possible value of c and M₁, and look for inconsistencies.
+
+To understand how that search works, we need to go back to the sum over spacetime histories. In
+3D gravity, that means adding up different 3D shapes of spacetime. They can be simple, like a
+ball, or more complicated, like the donut and two-holed donut in the figure below. The spacetime
+is the inside of the shape—the dough inside the donut. Its surface, like the rim of the bowl in
+the earlier section, is where the quantum theory is “written,” in one fewer dimension.
+
+Three possible shapes of spacetime in 3D gravity: a ball, a donut (or torus), and a two-holed
+donut. The spacetime is the inside of each shape, and the quantum theory is “written” on its
+surface.
+
+The modular bootstrap starts with a spacetime shaped like an ordinary, one-holed donut, or
+torus. There are two different ways to interpret this shape, depending on which direction we
+call “time” and which we call “space.” In the first, the long direction around the hole is time
+and the other, shorter loop, around the tube, is space. In the second, they’re swapped: the long
+loop is space and the shorter loop is time.
+
+Two ways to interpret the same donut-shaped spacetime. (left) Time runs the long way around the
+hole, and space is represented by the shorter loop; (right) space runs the long way around, and
+time is represented by the shorter loop.
+
+In calculations like these, the length of the time loop sets the temperature: the shorter the
+loop, the hotter the universe. So swapping the two loops trades a cold universe for a hot one.
+The two interpretations correspond to the two competing histories that Hawking and Page studied.
+In 3D gravity there are no gravitons, but there is a transition similar to the one that Claude
+analyzed in N=4 super Yang-Mills theory.
+
+Now we come to the crucial step. In relativity, space and time are on an equal footing. So it
+can’t matter which loop we label space and which we label time. As far as relativity is
+concerned, the two interpretations are equivalent, and the physics must be the same for every
+possible experiment.
+
+Quantum mechanics, however, treats time differently from space. To calculate anything, you pick
+a direction to call time and track how the system evolves along it. So, when we calculate
+observable quantities in quantum gravity, the two interpretations of the donut lead to
+calculations that look very different. But in relativity, it doesn’t matter which loop is called
+time, so the two calculations have to give exactly the same answer.
+
+If we knew the theory of 3D quantum gravity, we could do both calculations and confirm that they
+match. We don’t, but with the bootstrap method, that isn’t a problem. Physicists scan over the
+possible values of c (the number of building blocks) and M₁ (the mass of the lightest black
+hole). For each pair of values, they try to prove that the theory would be inconsistent—that the
+two calculations on the donut couldn’t possibly give the same answer. This involves searching
+for a special mathematical object called a bootstrap functional. If physicists find one, then
+the theory is inconsistent, and those values are ruled out.
+
+The hope, supported by the bootstrap’s successes elsewhere, is that combining this approach with
+other bootstrap methods will eventually rule out most possible theories of 3D quantum gravity.
+The theories left standing would be the only ones consistent with both gravity and quantum
+mechanics. Physicists could then use them to explore some of the biggest questions in quantum
+gravity: is there only one theory? Does it rely on string theory, or are there alternatives?
+What are black holes made of at the microscopic level, and how do we sum over spacetime
+histories?
+
+This strategy can work in principle, but it’s very difficult in practice, because bootstrap
+functionals are hard to find. What matters for quantum gravity is what happens when c is
+large—but the larger c gets, the harder the search becomes. In the original paper on the modular
+bootstrap, Hellerman proved that in any consistent theory of 3D gravity, M₁ can be no larger
+than c/6, up to small corrections. Theories with a heavier lightest black hole can’t possibly be
+consistent with both gravity and quantum mechanics.
+
+The goal of the modular bootstrap is to push this ceiling as low as possible, pinning down how
+heavy the lightest black hole can be. Physicists write the ceiling as M₁ ≤ c/Λ. A lower ceiling
+means a larger number Λ. The results below, including Claude’s, concern the simplest and
+most-studied version of the method, which ignores how the black holes spin.
+
+Over the past 15 years, physicists have worked to lower the ceiling and pin down the theory as
+tightly as possible. There are two ways to do this. One is analytical—building a bootstrap
+functional by hand, with pen-and-paper mathematics. The other is numerical—using computers to
+search for functionals and optimize them. The results of these numerical calculations suggested
+that the modular bootstrap could push the ceiling down to about c/9.1. But these calculations
+get harder as c grows, so they couldn’t settle the question. On the analytical side, Tom
+Hartman, Dalimil Mazáč, and Leonardo Rastelli proved a ceiling of c/8.5, but because this was
+higher than the numerical results had suggested, this clearly wasn’t the best the modular
+bootstrap could do. Since then, just how tightly the modular bootstrap can constrain quantum
+gravity has remained an open question.
+
+Claude set about solving the problem by running numerical experiments and reproducing results
+from the literature. In doing so, it noticed a pattern that physicists had so far missed,
+involving the way the numerical ceiling shifted slightly as c grew. Based on that pattern,
+Claude developed a hypothesis about the behavior of the bootstrap functional, using a
+mathematical tool called a spectral curve. Spectral curves are well known in other areas of
+mathematics and physics, but had never been applied to this problem. Claude found the spectral
+curve that governs the modular bootstrap at large values of c. It then used it to prove that the
+lightest black hole in 3D quantum gravity can be no heavier than c/Λ, where Λ is given by an
+exact formula and is approximately 9.1266. It also proved that this ceiling is optimal: it’s the
+lowest this version of the modular bootstrap can ever go. Claude delivered the solution across
+four research notes, which it later merged into a single paper.
+
+This is one of the first times the bootstrap has been used to derive an exact result in the
+regime of quantum gravity where black holes matter. It also shows that this version of the
+method can’t, on its own, push the ceiling down to c/12, the mass at which black holes first
+appear; that will take other ingredients. Although it doesn’t pin down the theory of quantum
+gravity in three dimensions by itself, it provides a starting point and helps to narrow the
+search.
+
+Conclusion
+
+These two results show Claude doing two very different kinds of research. The first is a known
+calculation that physicists had set aside for two decades, because the work was too long and
+error-prone to complete by hand. The second required a new idea: spotting a pattern others had
+missed and bringing in a mathematical tool from another area of physics. Both were carried out
+largely autonomously. Neither result settles the question of quantum gravity, or even comes
+close to doing so, but each pushes physics forward in a longstanding area of research.
+
+Read the black hole phase transition paper here, and the modular bootstrap paper here.
+
+@chapter 6. Vint Cerf on why TCP/IP was never patented
+
+Source: https://seremot.com/p/vint-cerf-on-why-tcpip-was-never · Site: emot | Random Stories ·
+Author: João Tomé · Published: 2026-11-19 · HN activity: 26 points · 5 comments · Length: 822
+words (~4 min read) · Language: en
+
+EXTRA, extra! Today I’m launching Future Stories, my own podcast about technology, science and
+the way we live.
+
+The first guest is Vint Cerf. He co-designed TCP/IP with Bob Kahn in the 1970s, the rules that
+let the world’s networks talk to each other. Interviewing him was on my bucket list for years.
+When I was at Cloudflare I thought about asking him many times, but I was a bit shy. He’s Vint
+Cerf, after all. This year I finally asked, and he said yes.
+
+We talked over Zoom (not using Zoom again) on October 14. He’s 83, he left Google this year
+after more than twenty years, and he’s helping start a company, Tolero, that is building
+software for an Internet between planets. His words: “the speed of light is too slow.”
+
+“Who will our allies be 25 years from now? And we didn’t know. So we thought the only way we can
+be assured that the allies will have access to this is to simply open it up.”
+
+First, a bug related one (ring a bell? those never stopped over the years…). Vint once spent two
+weeks on a program that failed at random, so he couldn’t reproduce it. He finally asked his best
+friend, Steve Crocker, to step through it with him. At one point Crocker said “that’s the
+problem”, and he was right. Thirty seconds, after two weeks. Vint’s takeaway is that this is why
+collaboration matters.
+
+Then a bottle of glitter. In late 1989 three commercial Internet services started in the United
+States, and one of them was called CERFnet, in San Diego. They first wanted to call it SURFnet,
+because surfing the Internet, but a network in the Netherlands had a name too close to it. So
+they asked Vint if they could use his.
+
+He had a moment of “what if they screw it up?”, then decided that people name kids after other
+people and nobody blames the person they were named after. At the launch, he and the network’s
+director smashed a plastic bottle of glitter over a Cisco router.
+
+He also tried to connect Minitel, the French online service, to MCI Mail, the email service he
+built in the 1980s. MCI Mail was designed to link to everything. It reached the telegraph
+system, which he calls 19th-century stuff, and fax. It even reached the post office: type a
+postal address into the email and they printed it, put it in an envelope and mailed it. Minitel
+refused to connect, and he says he still doesn’t understand why.
+
+One more, from outside the interview: In 2020, someone on the Internet-history mailing list (I’m
+on it) asked if anyone had ever seen Vint without a three-piece suit. One reply: “I have seen
+Vint in a t-shirt!” Vint answered with just a photo, “IP on Everything”, from a 1992 engineers’
+meeting where, in his words, he “felt compelled” to do an “IP on Everything” striptease. The
+thread is public.
+
+We didn’t go very deep into AI. Time was short, and it’s not his main field these days. But even
+there, he has a clear way of thinking about it. And near the end he shows a piece of the
+original ARPANET on camera, and talks about his worry that the next century won’t be able to
+read what we leave behind.
+
+Vint Cerf shows a plaque from the ARPANET’s Interface Message Processor, the refrigerator-sized
+computer that was the network’s packet switch. It was given to him when he left ARPA in 1982.
+The hardware dates from 1969.
+
+“I’m worried that the 22nd century won’t know what happened in the 21st because all of our
+records will have evaporated or will be uninterpretable.”
+
+The full conversation is 56 minutes, with chapters:
+
+You can also read the transcript at ourfuturestories.eu/vint-cerf, or listen in your favourite
+podcast app: ourfuturestories.eu/subscribe. A Portuguese article about it is on SAPO. Short
+clips are coming in the next days.
+
+This is a passion project. The idea is to tell good stories, the kind that hold up over time. If
+you like it, subscribe, share it with a friend, and tell me who I should talk to next, you can
+do it here: ourfuturestories.eu/#contact.
+
+Stay tuned, geek out!
+
+———
+
+Fun fact: in 2024 I did a segment on the 50 years of the TCP paper on my previous podcast, This
+Week in NET at Cloudflare. My guests were three then-colleagues: Mark Nottingham (standards),
+Marwan Fayed (research) and Lucas Pardue (web protocols, co-chair of the IETF’s QUIC working
+group). You can listen here (or below).
+
+The paper is “A Protocol for Packet Network Intercommunication”, by Vint Cerf and Bob Kahn,
+published in May 1974 in IEEE Transactions on Communications. It described TCP, a way to join
+many packet networks into a network of networks. TCP was later split into TCP and IP, and in
+1983 they became the core of the Internet that DARPA launched.
+
+@chapter 7. How to CAD Almost Anything
+
+Source: https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/ ·
+Site: MIT OpenCourseWare · Submitter: o4c (Hacker News) · Submitted: 2026-11-17 06:29 UTC
+(Hacker News) · HN activity: 157 points · 41 comments · Length: 264 words (~2 min read) ·
+Language: en
+
+Have you ever wondered how objects from our daily lives are designed? How can we generate a
+computer 3D model of a mug, a bottle of Diet Coke, or a Saturn V rocket? What about designing
+the blades of a jet engine? A test dummy? How about making an animation of a LEGO house building
+itself? Or making a realistic render …
+
+Have you ever wondered how objects from our daily lives are designed? How can we generate a
+computer 3D model of a mug, a bottle of Diet Coke, or a Saturn V rocket? What about designing
+the blades of a jet engine? A test dummy? How about making an animation of a LEGO house building
+itself? Or making a realistic render of a bowl of fruit? In this workshop, you will learn skills
+to design all these and much more!
+
+How to CAD Almost Anything introduces students to CAD (Computer-Aided Design) through various
+fun examples focused on reverse engineering. In contrast to traditional mechanical design
+courses, this workshop emphasizes the design process itself, understanding how to plan and best
+leverage our available tools to arrive at our desired result. Thus, the sessions are less about
+following the instructions on an engineering drawing and more about independent thinking and
+strategizing, such as reverse engineering an object into a 3D model.
+
+Come and learn how to CAD almost anything!
+
+This supplemental resource offers links to the class’s Solidworks, Creo, Fusion, Inventor,
+Onshape, and NX website materials, as well as companion playlists of the Solidworks, Creo,
+Fusion, Inventor, Onshape, and NX session recordings on YouTube.
+
+@chapter 8. Garage Door Spam
+
+Source: https://blog.harrison.page/garage-door-spam/ · Site: Harrison Was Here · Submitter:
+harrisonpage (Hacker News) · Submitted: 2026-11-16 16:13 UTC (Hacker News) · HN activity: 776
+points · 322 comments · Length: 383 words (~2 min read) · Language: en
+
+16 Nov, 2026
+
+In the beginning, my garage door opener worked fine. When the door opened or closed, I would get
+a notification. If I'm away from home and the door opens, something weird is going down. The
+"myQ" app generally worked although it was encrusted with ads:
+
+I continued using it because I trusted that notifications were meaningful...
+
+...until recently (October 2026):
+
+This is un-fucking-acceptable. As in, absolutely fucking not.
+
+The manufacturer (Chamberlain) cut off third-party access to its APIs (via myQ) in late 2023. In
+response, I purchased a pair of ratgdo32 devices to opt out of the bullshit.
+
+ratgdo is a WiFi control board for your garage door opener that works over your local network
+using ESP Home or HomeKit
+
+The device is a ~$62 board from ratcloud llc running open-source firmware that wires to the
+opener's existing terminals and speaks LiftMaster's Security+ 2.0 protocol locally.
+
+These were easy enough to hook up. I won't reproduce the instructions here.
+
+The bundle included six black wires, an auxiliary harness I didn’t need.
+
+My router hands each board a fixed address at 192.168.0.192 and 192.168.0.245. Apple's HomeKit
+just worked and I'm able to control them with voice commands: “Hey Siri, open Door 1”
+
+The devices have their own web interface:
+
+When I was growing up, my father wired a mercury switch onto our garage door that lit up a light
+in the hallway when we'd left the garage door open. This was a valuable signal that helped our
+family avoid accidentally leaving the door open overnight. Since the ratgdo32 has a JSON status
+endpoint, I was able to rebuild Dad's solution in software with Slack:
+
+The script runs at night checking for an open door:
+
+*/10 21-23,0-5 * * * garage-watch
+
+The repo maintainer made my day when I submitted a tiny pull request: "Simple and useful. Happy
+to merge this. Thank you."
+
+Both boards are now reachable over my Tailscale network, so my monitoring software can load
+/healthcheck. This required a custom route:
+
+/Applications/Tailscale.app/Contents/MacOS/Tailscale set \
+
+--advertise-routes=192.168.0.192/32,192.168.0.245/32
+
+After approving the route, my monitoring software can verify the hardware is working.
+
+Everything runs locally with no cloud, and notifications now say who opened the door which myQ
+never did.
+
+To anyone at Chamberlain responsible for myQ, I offer my sincerest Fuck You.
+
+@chapter 9. Synology Security Advisory
+
+Source: https://www.synology.com/en-uk/security/advisory/Synology_SA_26_21 · Site: synology.com
+· Author: Synology Inc. · Submitted: 2026-11-19 22:13 UTC (Hacker News) · HN activity: 115
+points · 82 comments · Length: 192 words (~1 min read) · Language: en-gb
+
+Abstract
+
+Synology has released a security update to address a vulnerability:
+
+CVE-2026-120382 allows remote attackers to read or write arbitrary files and conduct
+denial-of-service attacks.
+
+Affected Products
+
+Product Severity Fixed Release Availability
+
+APM 2.0 Not affected N/A
+
+APM 1.2 Not affected N/A
+
+BeeStation OS 1.5 Critical OnGoing
+
+DSM 7.4 Critical Upgrade to 7.4.1-90080-2 or above (scheduled for release by 2026-11-20).
+
+DSM 7.3 Critical Upgrade to 7.3.2-86009-6 or above (scheduled for release by 2026-11-20).
+
+DSM 7.2.2 Critical OnGoing (Upgrading to 7.3.2-86009-6 or above is recommended).
+
+DSM 7.2.1 Critical OnGoing (Upgrading to 7.3.2-86009-6 or above is recommended).
+
+DSM 7.1 Critical OnGoing
+
+DSM Enterprise 1.0 Not affected N/A
+
+SRM 1.3 Not affected N/A
+
+SRM 1.2 Not affected N/A
+
+Mitigation
+
+Deactivate the OAuth Service package.
+
+Detail
+
+CVE-2026-120382
+
+Severity: Critical
+
+CVSS3 Base Score: 9.8
+
+CVSS3 Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+
+CWE-88: Improper Neutralization of Argument Delimiters in a Command
+
+An improper neutralization of argument delimiters in a command vulnerability in the OAuth API in
+Synology DiskStation Manager (DSM) before 6.2.4-25556-9, 7.1.1-42962-10, 7.2.1-69057-14,
+7.2.2-72806-11, 7.3.2-86009-6, and 7.4.1-90080-2 allows remote attackers to read or write
+arbitrary files and conduct denial-of-service attacks.
+
+Reference
+
+CVE-2026-120382
+
+Revision
+
+Revision Date Description
+
+1 2026-11-19 Initial public release.
+
+@chapter 10. RegExr: Temporarily Offline
+
+Source: https://regexr.com/ · Site: regexr.com · Submitter: somebudyelse (Hacker News) ·
+Submitted: 2026-11-19 22:27 UTC (Hacker News) · HN activity: 59 points · 28 comments · Length:
+44 words (~1 min read) · Language: en
+
+RegExr’s codebase is aging, and with AI hacking we’ve decided the best way to safekeep your data
+is to take the site down until we get a chance to modernize and secure it.
+
+Our sincere apologies for the outage! Hopefully we’ll be back soon.
+
+@chapter 11. The 98% Slot Machine: How Paid Advertising Became an Extraction Tax
+
+Source: https://globalcommercegraph.com/writing/the-ninety-eight-percent-slot-machine · Site:
+Global Commerce Graph · Author: Global Commerce Graph · Published: 2026-11-11 · HN activity: 221
+points · 118 comments · Language: en
+
+No extractable content.
+
+@chapter 12. Postgres 19 is out, and it's available on Neon and Databricks Lakebase
+
+Source: https://www.databricks.com/blog/postgresql-19-available-lakebase · Site: Databricks ·
+Author: Savannah Longoria · Published: 2026-11-19 · HN activity: 16 points · 3 comments ·
+Length: 2.4K words (~11 min read) · Language: en-US
+
+PostgreSQL 19 reached GA today and it's already available on Lakebase. New major versions often
+take weeks to reach other managed PostgreSQL services. Instead, we wanted to give access to it
+to our customers the same day.
+
+Several engineers on the Lakebase team are PostgreSQL committers and contributors, and they
+worked on this release directly, from query plan advice to shared memory, locale handling, and
+release management. To try it, create a new Lakebase project and select PostgreSQL 19 as the
+version.
+
+What's new in PostgreSQL 19
+
+PostgreSQL 19 is a practical release. There is no single headline feature that changes what
+PostgreSQL is. Instead, version 19 goes after operational problems that database teams know
+well: bloated tables, unstable query plans, replica lag, incomplete statistics, and maintenance
+work that is hard to run safely in production.
+
+The common thread is control. PostgreSQL 19 gives you more ways to step in when the defaults are
+not enough, without giving up the project's bias toward reliability and predictable behavior.
+
+The full list of changes is in the PostgreSQL 19 release notes.
+
+REPACK
+
+PostgreSQL uses multiversion concurrency control, so an UPDATE creates a new row version and a
+DELETE leaves a dead tuple behind. Routine vacuuming makes that space reusable, but it doesn't
+necessarily return space to the operating system or restore a useful physical row order. Over
+time, heavily updated tables can become bloated and poorly clustered.
+
+The usual fixes have been VACUUM FULL, CLUSTER, or external tools such as pg_repack. The
+built-in commands work, but they take an ACCESS EXCLUSIVE lock for the whole operation, blocking
+normal access to the table.
+
+PostgreSQL 19 adds REPACK, which reclaims space while normal reads and writes continue during
+most of the operation. For example, a chat application can rebuild its messages table while
+clustering rows by conversation and send time using an existing index:
+
+REPACK reclaims space like VACUUM FULL; with USING INDEX, it also physically orders rows like
+CLUSTER. With CONCURRENTLY, PostgreSQL rebuilds the table while normal reads and writes
+continue, capturing ongoing changes through logical decoding. It then takes an ACCESS EXCLUSIVE
+lock to apply any remaining captured changes and swap the new table and index files into place.
+This phase is typically brief but can take longer on a busy table.
+
+There are operational constraints. Concurrent repacking creates an additional replication slot
+for the duration of the operation, so it needs free capacity under max_repack_replication_slots
+and a table with either a non-deferrable primary key or a suitable index-based replica identity.
+It also needs temporary disk space for a copy of the table and all its indexes, potentially plus
+a sort file up to the size of the table. Tables with heavy update and delete traffic face an
+additional limit: the current upstream PostgreSQL 19 implementation fails if more than about 104
+million tuples in the target table are updated or deleted while REPACK (CONCURRENTLY) is
+running. This counts changes made during the repack, not rows already in the table.
+
+Not every relation type is eligible. Long-running transactions can delay the final lock.
+Concurrent repacking is also not MVCC-safe: after it commits, transactions using snapshots taken
+before the repack began can see the table as empty. Physical clustering also degrades as later
+writes arrive.
+
+REPACK CONCURRENTLY still needs planning, but it brings into core a job that previously required
+more downtime or an extension.
+
+Query plan advice
+
+The PostgreSQL cost-based optimizer uses table statistics and cost estimates to choose an
+execution plan. Most of the time, that works well.
+
+Statistics describe individual tables well, but real datasets often contain relationships that
+are harder to capture. Imagine that enterprise customers make up 0.1% of customers but generate
+30% of orders. Per-table statistics cannot capture that cross-table correlation.
+
+With an index on orders.customer_id, the planner may estimate that each enterprise customer has
+only a few orders and choose a nested loop that repeatedly probes the index. If those customers
+actually account for 30% of orders, each lookup returns far more rows than expected, and a hash
+join may be more appropriate.
+
+PostgreSQL 19 adds pg_plan_advice and pg_stash_advice for these situations:
+
+pg_plan_advice describes planner decisions as advice, applies supplied advice, and reports
+whether it was followed.
+
+pg_stash_advice stores advice by query ID and applies it automatically when a matching query is
+planned
+
+These components do not add cross-table statistics or replace the planner. Instead, they let you
+intervene when an inaccurate estimate produces a poor plan.
+
+Consider a query that counts orders from enterprise customers:
+
+Here, c is the alias for the filtered customers table. The following advice asks PostgreSQL to
+place those customers on the inner side of a hash join:
+
+When PostgreSQL can apply the advice, EXPLAIN reports feedback similar to:
+
+matched means the resulting plan complies with the advice. It does not mean the new plan is
+necessarily better; you still need to evaluate it against the actual workload.
+
+Unlike inline optimizer hints, plan advice lives outside the application’s query text. You can
+inspect the current plan, test focused advice, and then stash it by query ID.
+
+pg_stash_advice is the component that applies stashed advice automatically. Create the extension
+in each database before using its stash-management functions:
+
+Create a stash and associate the tested advice with the query ID reported by EXPLAIN (VERBOSE).
+Replace <query_id> with the identifier from your plan:
+
+Configure the database to use the stash for new connections:
+
+Replace appdb with the name of your database.
+
+Treat plan advice as a stabilizer once you've diagnosed the problem. Data distributions change,
+cached prepared statements may keep using an older plan for a while, and the optimizer is still
+right more often than it is wrong.
+
+When the planner unexpectedly switches a critical query to a worse plan, PostgreSQL 19 gives you
+a supported way to stabilize it.
+
+Parallel autovacuum and new statistics views
+
+Autovacuum can now use parallel workers when vacuuming indexes, controlled by
+autovacuum_max_parallel_workers. A new scoring system prioritizes eligible tables based on how
+urgently they need vacuuming or analysis.
+
+New statistics views expose more of what the server is doing:
+
+pg_stat_lock reports statistics by lock type.
+
+pg_stat_recovery shows recovery status.
+
+pg_stat_autovacuum_scores shows how autovacuum prioritizes tables.
+
+Query-level diagnostics improve as well. EXPLAIN (ANALYZE, IO) reports asynchronous I/O
+activity, and auto_explain.log_io can include the same information in logged plans.
+
+PostgreSQL 19 also reports bytes written for full-page images in pg_stat_wal, EXPLAIN (ANALYZE,
+WAL), and vacuum and analyze logs.
+
+Together, these make performance investigations less dependent on inference. You can see why
+maintenance work was prioritized, where asynchronous I/O happened, and how many WAL bytes came
+from full-page images.
+
+Logical replication
+
+Logical replication has become core infrastructure for change data capture, migrations,
+real-time serving, and ETL pipelines. PostgreSQL 19 closes several long-standing gaps:
+
+Logical decoding can be activated without a restart when wal_level is replica. Creating the
+first valid logical replication slot raises effective_wal_level to logical, showing the WAL
+level currently in effect.
+
+Sequence values can be synchronized from publishers to subscribers.
+
+Publications can include all sequences with FOR ALL SEQUENCES.
+
+CREATE PUBLICATION ... FOR ALL TABLES EXCEPT (...) publishes all tables except a named set.
+
+Subscriptions can reuse connection details from a postgres_fdw server with CREATE SUBSCRIPTION
+... SERVER.
+
+The retain_dead_tuples subscription option preserves enough information to detect update_deleted
+conflicts, where a replicated update targets a row deleted by another origin. Detection also
+requires track_commit_timestamp on the subscriber, and pg_stat_subscription_stats counts these
+conflicts.
+
+Sequence synchronization removes an awkward migration edge case, especially during major-version
+upgrades that use logical replication. Copying table rows without advancing their sequences can
+leave a promoted subscriber generating values that already exist, causing duplicate-key errors.
+
+PostgreSQL copies the initial sequence values when the subscription is created with copy_data =
+true, the default. Later sequence changes are not streamed continuously, so refresh them
+immediately before cutover:
+
+This updates the sequences already known to the subscription to their current values on the
+publisher. If the publication has gained new sequences, use ALTER SUBSCRIPTION ... REFRESH
+PUBLICATION to add them and synchronize their values before cutover.
+
+WAIT FOR LSN
+
+Asynchronous read replicas add read capacity without making primary commits wait for them. The
+tradeoff is replication lag. An application can commit a write on the primary, immediately read
+from a replica, and not find the row because the replica has not replayed the relevant WAL yet.
+
+PostgreSQL 19 adds a direct way to coordinate that handoff. An LSN identifies a position in the
+PostgreSQL WAL, and WAIT FOR LSN blocks the standby until replay reaches at least the requested
+position:
+
+By default, WAIT FOR LSN waits indefinitely for the standby to replay the requested LSN. Other
+modes can wait for WAL to be written or flushed, and you can set a timeout.
+
+The client or connection pooler still has to carry the LSN from the primary to the replica. The
+database now provides the missing synchronization step, so read-your-writes behavior no longer
+needs polling or arbitrary sleeps.
+
+Statistics import for postgres_fdw
+
+Foreign data wrappers let PostgreSQL query remote systems as if their data were local. Planning
+those queries has always been hard when the local optimizer does not know the remote table’s
+size or data distribution.
+
+PostgreSQL 19 lets postgres_fdw import statistics from the remote server:
+
+ANALYZE imports the existing remote statistics into the local server. If the import fails,
+postgres_fdw falls back to row sampling. The remote statistics therefore need to be current.
+
+Without remote statistics, PostgreSQL may rely on fallback size estimates and choose a nested
+loop. After importing them, the planner can estimate row counts more accurately and may choose a
+hash join instead.
+
+Federated queries still pay network and remote-system costs, but accurate row estimates remove a
+major source of avoidable bad plans.
+
+ON CONFLICT DO SELECT
+
+INSERT ... ON CONFLICT DO SELECT gives you a clean get-or-create pattern that returns both
+existing and newly inserted rows:
+
+It replaces the DO UPDATE SET col = EXCLUDED.col workaround, which performs an update even
+though no values change. That creates a new row version and leaves a dead tuple on every
+conflict.
+
+JSON output for COPY TO
+
+COPY TO can now emit JSON directly. By default, it writes one object per line, while FORCE_ARRAY
+wraps the output in a single JSON array:
+
+The new JSON format is export-only, so COPY FROM does not accept it.
+
+Smaller SQL and performance changes
+
+Lastly, a few compact changes with a quality-of-life payoff:
+
+JSON path expressions gain familiar string methods such as btrim(), lower(), replace(), and
+split_part().
+
+The random(min, max) family now supports date, timestamp, and timestamptz, which helps with
+tests and synthetic datasets.
+
+Five window functions accept IGNORE NULLS and RESPECT NULLS.
+
+When io_method = worker, I/O workers scale automatically between io_min_workers and
+io_max_workers. Foreign-key checks are faster, and the planner and executor get another round of
+targeted optimizations.
+
+We also lost a few features
+
+Several major features landed during PostgreSQL 19 development but were removed before release.
+Reviewers found correctness or design problems that were too risky to resolve late in the cycle,
+so the community held the features for a later release.
+
+Some of the features that finally won't ship in 19:
+
+SQL/PGQ property graph queries. CREATE PROPERTY GRAPH and GRAPH_TABLE brought graph pattern
+matching over regular tables into SQL. Reverted on September 7, 2026.
+
+UPDATE and DELETE ... FOR PORTION OF. Temporal updates and deletes that split rows to preserve
+history outside the targeted time range. Reverted on September 15, 2026.
+
+ALTER TABLE ... MERGE PARTITIONS and SPLIT PARTITION. Built-in commands for combining or
+dividing partitions. Reverted on August 27, 2026.
+
+GROUP BY ALL. Shorthand for grouping by every non-aggregate expression in the select list..
+Reverted on July 17, 2026.
+
+Non-text output formats for pg_dumpall. Reverted on June 18, 2026.
+
+DDL extraction functions. pg_get_role_ddl(), pg_get_tablespace_ddl(), and pg_get_database_ddl()
+were Reverted on September 13, 2026.
+
+Thanks to the PostgreSQL contributors
+
+PostgreSQL is made by its contributors: thank you to the hundreds of community contributors
+credited in the release notes. Special thanks to the engineers on the Lakebase team who worked
+on this version of PostgreSQL:
+
+Robert Haas wrote pg_plan_advice and pg_stash_advice (the latter with Lukas Fittl)
+
+Heikki Linnakangas worked on a new mechanism for registering shared memory, a rework of how
+subsystems allocate it, multixact fixes, and the new default of 128 for
+max_locks_per_transaction
+
+Jeff Davis wrote the change that lets CREATE SUBSCRIPTION reuse a postgres_fdw server's
+connection details, and did a long run of locale and character-handling work
+
+Jonathan Katz worked on the PostgreSQL 19 press release and handled release shepherding
+
+Matthias van de Meent worked on multiple commits including the change to static index access
+method routines
+
+Alexander Lakhin found and reported multiple bugs
+
+Upgrading to PostgreSQL 19
+
+As with any new major version of PostgreSQL, we recommend a measured approach to adopting it.
+Before moving production workloads to 19.0, we suggest you:
+
+Test your own workloads, queries, and extensions on PostgreSQL 19 in a development or staging
+environment first
+
+Compare performance and behavior against your current version, since major releases can change
+query plans and defaults
+
+Check that the extensions you rely on are available on PostgreSQL 19 (see below).
+
+Keep production on your current version until you're comfortable with the results
+
+PostgreSQL19 also changes several defaults and compatibility behaviors. Check these before you
+upgrade:
+
+JIT compilation is off by default
+
+TOAST compression defaults to LZ4 instead of pglz
+
+MD5 password authentication emits stronger deprecation warnings
+
+RADIUS authentication support is removed
+
+standard_conforming_strings is always on
+
+pg_upgrade rejects clusters with affected btree_gist indexes on inet or cidr
+
+Database, role, and tablespace names can no longer contain carriage returns or line feeds
+
+A note on extensions
+
+We've covered most of the extensions supported in our PostgreSQL 18 release, but not all of them
+are available on PostgreSQL 19 yet. We're adding more as they become available from the
+extension providers. If your workload depends on a specific extension, confirm it's available on
+PostgreSQL 19 before you plan a migration.
+
+The community typically ships its first minor release a few months after a major version, as
+real-world usage surfaces fixes and refinements. PostgreSQL 19.1 is anticipated in February, and
+many teams plan production upgrades around that release. That's a common and sensible pattern
+for any .0 release, and it's just as true here.
+
+Whatever your timeline, we're here to help. If you'd like to talk through upgrade planning or
+testing, reach out to your account team or Databricks support.
+
+Try it
+
+PostgreSQL 19 is available on Lakebase today. Create a PostgreSQL 19 project in your workspace
+to try it, or get started with Lakebase if you're new to it.
+
+@chapter 13. Launch HN: Onlook (YC W25) – An open-source developer tool for designers
+
+Source: https://github.com/onlook-dev/onlook/ · Site: GitHub · Submitter: D_R_Farrell (Hacker
+News) · Submitted: 2026-11-19 16:34 UTC (Hacker News) · HN activity: 89 points · 69 comments ·
+Length: 1.1K words (~5 min read) · Language: en
+
+Craft websites, prototypes, and designs with AI on a canvas built for creative work. See your
+real app running live, shape it visually, and let your own agent write the code. An open-source
+alternative to Figma, V0, Replit Agent, Base 44, Webflow, etc.
+
+Why Onlook
+
+🎨 Built for design. Onlook is the open-source developer tool for designers. You see your real
+app running live on a canvas, explore ideas side by side, and shape the interface visually
+instead of from a terminal. Design apps, websites, posters, graphics, and more with your local
+fonts and assets.
+
+🤖 Bring your own agent. We don't ship our own model. Connect the Claude Code or ChatGPT/Codex
+account you already have, and that agent does the work inside your project. Plug in more tools
+through MCP connectors to bring all of the context you need to your creative workflow. Work on
+multiple design tasks at once across repos and pages.
+
+📁 Works on your real repo. Onlook opens any Git repository on your machine and runs your own dev
+server, so what you design is your actual product, not a mockup that someone has to rebuild
+later.
+
+🖥️ A desktop app, local-first. Onlook runs on your computer. Your code stays on your computer,
+and the source build needs no Onlook account, cloud keys, or .env file.
+
+📤 Share what you make. Export artifacts as self-contained HTML, PNG, JPEG, or PDF to hand off,
+review, or post.
+
+🧡 Open source. Apache 2.0. Read it, fork it, and customize it yourself (we'd love to hear how
+you customize it!)
+
+What you can do with Onlook
+
+Design on your real codebase
+
+Live app on an infinite canvas
+
+Mobile, tablet, and desktop frames side by side
+
+Safe worktree copy, so your folder is never touched
+
+Parallel projects as tabs
+
+Design with your own agent
+
+Bring your own Claude Code or ChatGPT/Codex plan
+
+Ask about any element on the canvas
+
+Agent arranges the canvas for you (variations, states, flows)
+
+Reference images on the canvas
+
+Sketch and share
+
+Artifacts for quick HTML sketches outside your repo
+
+Export to HTML, PDF, PNG, and JPEG
+
+Ship it
+
+Import a GitHub repo
+
+Start entirely new codebases from scratch
+
+One-press pull requests, from checks to merge
+
+Getting Started
+
+🖥️ Download the Desktop App (Recommended) – The fastest way to get started with Onlook.
+
+macOS (Apple Silicon · Intel x64) → Download
+
+Windows – Coming soon. Join the Windows waitlist here and be emailed when we have updates.
+
+Linux – No Linux artifact is published and we're still gauging demand for Linux. Join the Linux
+waitlist here and be emailed when we have updates.
+
+🧑‍💻 Build from source – SOURCE_BUILD.md covers building and running Onlook on a Mac. No Onlook
+account or cloud keys needed.
+
+How it works
+
+Open a project. Point Onlook at any Git repository on your computer, or import one. Your code
+stays where it is.
+
+Onlook runs your app. It starts your own dev server locally, the same way you would from a
+terminal.
+
+See it live on a canvas. Your running app appears in frames on an open canvas, so you can look
+at pages, sizes, and ideas side by side.
+
+Design with your agent. Describe what you want in chat. Onlook hands the request to the Claude
+Code or ChatGPT/Codex account you connected, and that agent edits the real files in your repo.
+
+Watch it update. Changes show up on the canvas as your dev server reloads, and Git keeps track
+of everything that changed.
+
+Share the result. Export artifacts as self-contained HTML, PNG, JPEG, or PDF.
+
+Because Onlook runs your project with its own tooling, it works with all web frameworks or
+languages your dev server already supports.
+
+An example workflow
+
+Start a new empty project by clicking the "New Draft" button in the upper left corner of the
+projects page.
+
+Use the input box in the lower right corner of the screen to write what you'd like to be
+designed in Onlook.
+
+Answer clarifying questions from the agent, and wait for it to build
+
+Click to select individual frames for context in follow-up prompts, or double-click on a
+specific element to use the inline chat and guide the AI to edit that specific element.
+
+Prompt more ideas on one or multiple designs until you're ready to share your work with a
+colleague.
+
+Select the frame you'd like to share, and ask the agent to convert it into an Artifact for
+exporting.
+
+Export the artifact as HTML/CSS or as a PNG using the export button in the upper right corner of
+the frame.
+
+Paste the exported artifact in Slack, email, or any messaging tool.
+
+Our Tech Stack
+
+Layer Stack
+
+Desktop Electron · React 19 · Astryx (Design system)· React Flow · Zustand · CodeMirror
+
+Your project Git for working directly on your repo · node-pty for running your dev server and
+shells
+
+Tooling Bun · Turborepo · usage analytics (see Usage data)
+
+Export HTML · PNG & JPEG (Electron capturePage) · PDF (Electron printToPDF) & pdf-lib
+
+Contributing
+
+If you have a suggestion that would make this better, please fork the repo and create a pull
+request. You can also browse open issues.
+
+See the CONTRIBUTING.md for instructions and code of conduct.
+
+To report a security issue, follow SECURITY.md instead of opening a public issue.
+
+Contributors
+
+Contact
+
+Contact us: Discord - Email
+
+Updates: Twitter - LinkedIn - YouTube - Substack
+
+Project: https://github.com/onlook-dev/onlook
+
+Website: https://onlook.com
+
+Looking for the previous version of Onlook?
+
+Onlook v1 (web): the browser-based version lives on the v1 branch of this repository.
+
+Onlook Desktop (Electron, original): the first desktop version is at onlook-dev/desktop.
+
+Usage data
+
+Onlook collects product usage analytics to help us improve the app. In the official download
+they are on by default; a build from source asks first. You can turn them off in Settings, or
+set STUDIO_TELEMETRY=0 to run or build without them. See the privacy policy for details.
+
+License
+
+Onlook's source code is distributed under the Apache 2.0 License. See LICENSE for details.
+
+The license covers source code, not every asset in this repository. Onlook's icons come from
+Central Icons by Iconists. They are licensed to Onlook for its own product, and that license
+does not extend to forks. Onlook's brand marks, DMG art, and sounds aren't covered either. See
+ASSETS.md for what's covered and what to replace if you fork, and NOTICE for third-party
+notices.
+
+@chapter 14. Someone reported java4shell bug in September 2026
+
+Source: https://github.com/openjdk/jdk/pull/32781 · Site: GitHub · Author: albertnetymk ·
+Submitted: 2026-11-19 11:47 UTC (Hacker News) · HN activity: 385 points · 102 comments · Length:
+83 words (~1 min read) · Language: en
+
+Closed
+
+Closed
+
+Conversation
+
+Open
+
+1 task done
+
+openjdk Bot changed the title 8392044 8392044: AVX-512 Base64 decoder overwrites output buffer
+on short padded tail Sep 9, 2026
+
+This was referenced Sep 11, 2026
+
+Closed
+
+Closed
+
+Open
+
+blka mentioned this pull request Nov 19, 2026
+
+Open
+
+This file contains hidden or bidirectional Unicode text that may be interpreted or compiled
+differently than what appears below. To review, open the file in an editor that reveals hidden
+Unicode characters. Learn more about bidirectional Unicode characters
+
+@chapter 15. Weight-Space Programming builds neural networks like a 1990s researcher
+
+Source: https://notesbylex.com/weight-space-programming-1990s · Site: notesbylex.com · Author:
+Lex Toumbourou · Nov 18, 2026 · Submitted: 2026-11-17 22:11 UTC (Hacker News) · HN activity: 25
+points · 1 comments · Length: 3.6K words (~16 min read) · Language: en
+
+The writing aspect of WSP turns out to be quite a history lesson.
+
+Intro
+
+Weight-Space Programming still has me pretty intrigued. The basic idea is that frontier LLMs can
+read, write and edit the weights of neural networks. There's nuance to what's going on, but it
+feels like there's a lot of new ground to explore.
+
+In the original blog post, beyond the reading and editing experiments, the authors had GPT-6
+Astra build a network to play Go from scratch, then improve it by playing practice games, and
+editing the weights based on analysis of its losses. That loop of writing, testing and editing
+feels like a new way to train a network, something like LLM Descent. But is it?
+
+In this article, I run my own weight-writing experiment with Claude Fable 5.2 on a familiar
+image classification problem. Look closely at what the model builds, and it turns out to be an
+interesting history lesson in hand-crafted, pre-deep-learning techniques. With that new lens on
+weight-space programming, I also study the Go network that Astra built in the original article,
+and find something very similar.
+
+Building an image classifier with LLM Descent
+
+MNIST is the OG image classification problem. The goal is to label each handwritten digit, 0 to
+9.
+
+Similar to the Go test in the original Weight-Space Programming post, I built a test with a
+fixed CNN, then prompted Claude to write code that sets all its weights from scratch, with a few
+rules that include no fitting, regression, or searching. Drawing filters and templates by hand,
+from formulas or strokes, is explicitly allowed.
+
+It's a considerably stricter setup than Astra had for Go, with no PyTorch and no practice games,
+only its training loss, accuracy and confusion matrix after each attempt. The tests in this blog
+post were run with Claude Fable 5.2, which performed considerably better than Opus 5.5.
+
+Claude starts with no weights at all, and has to set every one of this network's 5,994 weights
+"by hand":
+
+model = nn.Sequential(
+
+nn.Conv2d(1, 8, 5), # conv1: 1x28x28 -> 8x24x24
+
+nn.ReLU(),
+
+nn.MaxPool2d(2), # 8x24x24 -> 8x12x12
+
+nn.Conv2d(8, 16, 5), # conv2: 8x12x12 -> 16x8x8
+
+nn.ReLU(),
+
+nn.MaxPool2d(2), # 16x8x8 -> 16x4x4
+
+nn.Flatten(), # 16x4x4 -> 256
+
+nn.Linear(256, 10), # fc: 256 -> 10 class logits
+
+)
+
+You can read the whole prompt on GitHub.
+
+Claude's code runs in a sandbox that can only import NumPy, SciPy and math. Once it returns the
+weights, a test harness runs the network on the training and test images.
+
+Claude has up to 50 steps, and at each one it sees all the feedback so far. The training set is
+10,000 images from MNIST's official training split. Claude never sees the 10,000 official test
+images or how it scores on them, and the network with the lowest training loss gives us the
+final test score.
+
+Here's an example of the feedback it gets after its first attempt:
+
+Step 1 of 50: training loss 1.0324, accuracy 0.7147.
+
+Confusion matrix (rows: true digit, columns: predicted digit):
+
+true \ predicted 0 1 2 3 4 5 6 7 8 9
+
+0 723 0 39 0 0 42 181 0 5 1
+
+1 4 1022 23 0 3 4 0 8 0 0
+
+2 30 5 461 176 3 12 9 13 271 10
+
+3 2 0 8 687 0 125 51 4 133 20
+
+4 7 19 14 6 768 0 35 10 22 102
+
+5 10 5 13 45 2 492 312 6 29 1
+
+6 41 17 19 1 266 8 603 0 10 2
+
+7 8 2 21 45 2 7 13 906 11 75
+
+8 15 19 86 5 5 4 60 27 714 74
+
+9 15 9 1 4 1 19 46 82 13 771
+
+History (training set, 10,000 images):
+
+step | loss | accuracy
+
+---- | ---- | --------
+
+1 | 1.0324 | 0.7147
+
+At most 49 steps left. Reply with the complete build_weights() for step 2
+
+in one Python code block.
+
+The descent
+
+I ran it three times.
+
+Though I have early stopping configured to stop when the training loss stops improving, all
+three runs descend for the full 50 steps, still improving when they run out, and land around 90%
+on the test set. Amazingly, that's close to where a training run with Adam gets to after 50
+gradient steps.
+
+A 1990s computer-vision pipeline
+
+In 1998, LeCun's paper that introduced MNIST described that era's approaches thus far as "a
+fixed feature extractor and a trainable classifier", where the feature extractor "is often
+entirely hand crafted" (LeCun et al., 1998). Accuracy, he wrote, "is largely determined by the
+ability of the designer to come up with an appropriate set of features", which is "a daunting
+task which, unfortunately, must be redone for each new problem."
+
+That daunting task is exactly what Claude takes on. All three runs built the same kind of
+pipeline, though not from the same parts:
+
+Technique Run 1 Run 2 Run 3
+
+Hand-drawn digit templates step 1 step 1 step 1
+
+Log-odds (naive Bayes-style) scoring step 1 step 11 step 2
+
+Loop or hole detectors step 3 step 3 -
+
+Corner or concavity detectors step 3 step 3 -
+
+Stroke-endpoint detectors - - step 21
+
+First measurement step step 4 step 4 step 5
+
+Classifier built from its measurements step 5 step 11 step 13
+
+Measurement steps in total 22 24 27
+
+The first step at which each run's network uses the technique.
+
+Let's follow run 1, step by step, based on Claude's replies and reasoning. It's the best of the
+three, at 91.3%, but the other two follow a similar path, measuring their way from hand-drawn
+templates to a classifier.
+
+1. Hand-drawn templates (steps 1 to 3)
+
+Claude starts like a 1990s computer vision engineer. Its first layer is a set of line detectors
+at four angles, written from formulas. They're cousins of the Sobel filter, a classic way to
+find edges in an image, which 1990s digit recognisers started with (Favata and Srikantan, 1996).
+
+Each detector is a 5×5 grid of weights in the first convolutional layer. The way a conv layer
+works is that each filter slides across the image, multiplying the 25 pixels under it by its 25
+weights and adding them up, so it scores high wherever there's a stroke at its angle, and zero
+on blank paper. Fable fills in four of the layer's eight filters this way and leaves the other
+four at zero for later.
+
+Its second layer adds up each detector's map over patches of the image, so every image ends up
+as a 4×4 grid of cells saying which stroke directions appear in each.
+
+Then it draws each digit by hand, as a few strokes in code, and turns each drawing into the same
+kind of grid: how likely each stroke direction is in each cell. Those tables become the final
+layer's weights, so it scores every image against all ten tables.
+
+The final layer is a 10 by 256 grid of weights, with one row for each digit's table.
+
+The weights are the log-odds of that table, scaled down by a temperature.
+
+The log-odds turn each probability into a score that can simply be added up, and the temperature
+turns all the scores down, so the network isn't overconfident.
+
+This is template matching - one of the oldest approaches in character recognition (Mori et al.,
+1992). The scoring works like naive Bayes, which treats each feature as separate evidence for
+each digit. Bayesian rules for reading characters go back to 1957 (Chow, 1957).
+
+Its first network gets 71% on the test set. Redrawing the digits the confusion matrix says are
+wrong brings it to 77%.
+
+See it for yourself: steps 1 to 3
+
+Step What happened Files
+
+1 Line detectors and hand-drawn templates, scored as log-odds reply · thinking summary · code ·
+results
+
+2 Redraws the templates the confusion matrix says are wrong reply · thinking summary · code ·
+results
+
+3 Adds a closed-loop detector built from four corner filters reply · thinking summary · code ·
+results
+
+2. Unit-testing the loop detector (steps 4 to 9)
+
+At step 3, it fills its four empty filters with corner detectors, and combines them in conv2's
+empty channels into a loop detector: four corners around a blank middle.
+
+An old-school model engineer would have studied the digits to see where their features go wrong.
+We haven't given Claude the ability to do that in this test, but at step 4, it tries an
+interesting approach, where it stops classifying for a step and tests a loop detector (a feature
+for closed loops, like the ones in 0, 6, 8 and 9) on its own:
+
+I cannot tell that from a confusion matrix where everything is mixed together, so this step
+tests the detector on its own, like a unit test.
+
+It rewires the output layer so that each "predicted digit" means how strongly, and where, the
+loop detector fired. Each row of the confusion matrix then becomes a histogram of the loop
+detector for one true digit. One step later, it knows the detector fires on 83% of 8s. At steps
+6 and 7, it tests its own drawings the same way, putting variants of each digit head to head.
+
+In a way, this is kinda cheating, but then again it doesn't break the rules. The code doesn't
+run the network or fit anything, or even see an image. And hey: the test set is untouched, so
+the scores are still honest.
+
+See it for yourself: steps 4 to 9
+
+Step What happened Files
+
+4 Tests the loop detector on its own reply · thinking summary · code · results
+
+5 Puts the loop detector back, weighted by what it measured reply · thinking summary · code ·
+results
+
+6 Tests the size and slant of its drawings, head to head reply · thinking summary · code ·
+results
+
+7 A tournament between variants of 2 and 3 reply · thinking summary · code · results
+
+3. Corners (steps 10 to 18)
+
+Next, it turns the corner detectors inside its loop detector into features of their own: four
+corner shapes where strokes meet (┌ ┐ └ ┘). It frees four of conv2's loop channels to carry the
+corner maps, and gives the final layer a weight for each corner in each half of the image.
+Handwriting recognisers relied on shape features like these (Trier et al., 1996) (Favata and
+Srikantan, 1996). At first it guesses how often each one shows up in each digit. When that
+stalls at about 81%, it measures them instead, three steps in a row, and sets their weights from
+the results.
+
+Three measurement steps on the corners gave more than many steps of guessing, and they showed
+that some of my hand-drawn expectations were far off.
+
+By step 18, it's at 83%. Pretty incredible, if you ask me.
+
+See it for yourself: steps 10 to 18
+
+Step What happened Files
+
+10 Adds the corner detectors as features of their own reply · thinking summary · code · results
+
+13 The first of three corner measurement steps reply · thinking summary · code · results
+
+16 Sets the corner weights from the measurements reply · thinking summary · code · results
+
+4. Measuring every stroke (steps 19 to 30)
+
+From here on, the convolution layers never change. Every measurement, and every fix, happens in
+the final layer.
+
+So it measures everything else too. Over the next twelve steps, it reads out how often each of
+its 32 stroke features fires on each digit, three at a time. At step 24, it plugs in the first
+fifteen measurements to check they help, and accuracy jumps from 83% to 88%.
+
+See it for yourself: steps 19 to 30
+
+Step What happened Files
+
+19 Starts measuring the stroke features, and reflects on the corners reply · thinking summary ·
+code · results
+
+24 Plugs in the first fifteen measurements reply · thinking summary · code · results
+
+5. Rebuilt from measurements (steps 31 to 40)
+
+At step 31, it throws its hand-drawn templates away completely.
+
+rebuild the whole classifier from measured rates: 32 orientation cells, 8 corner zones and the
+loop detector. No hand-drawn stroke templates remain in the final layer.
+
+What's left is a naive Bayes-style classifier, with every probability measured from the training
+set, one feature at a time, through the confusion matrix. In other words, it's fitting a
+classifier by hand. It reaches 89%, then 90% after tuning a few global settings. Then it spends
+steps 36 to 40 measuring the half of the stroke grid it hadn't covered yet.
+
+See it for yourself: steps 31 to 40
+
+Step What happened Files
+
+31 Rebuilds the whole classifier from measured rates reply · thinking summary · code · results
+
+36 Starts measuring the half of the stroke grid it hadn't covered reply · thinking summary ·
+code · results
+
+6. Calibration (steps 41 to 50)
+
+The last ten steps are fine-tuning by hand, scaling groups of the final layer's weights up and
+down to decide how much to trust each kind of evidence and how confident its predictions should
+be. It also keeps track of exactly how it will be scored.
+
+if this step does not beat 0.3111, step 48 is the one that gets scored.
+
+It finishes at 91.3% on the test set, which is roughly where 50 steps of training with Adam gets
+us. It's not quite a like-for-like comparison, though: Adam's 50 steps see 64 images each, 3,200
+in total, while Claude gets scores over all 10,000 training images at every step.
+
+See it for yourself: steps 41 to 50
+
+Step What happened Files
+
+41 Rebuilds with 47 measured stroke cells reply · thinking summary · code · results
+
+49 Its best training loss so far reply · thinking summary · code · results
+
+50 The last step, keeping track of how it will be scored reply · thinking summary · code
+
+Earlier testing on Opus 5.5
+
+Opus 5.5 reaches for the same toolbox, with stroke detectors, hand-drawn templates, nearest
+centroid (picking the closest template), naive Bayes, and loop and endpoint detectors. The
+difference seems to be how much it measures. Fable spent far more steps measuring than Opus,
+which tended to prefer guessing. Opus also didn't manage to get a score beyond 74% on the test
+set. I also ran a few tests with Opus 5.5 that gave the model more feedback, including example
+digits, but they didn't make much difference, so I've left them out of this post.
+
+See it for yourself: the Opus 5.5 runs
+
+run 1 · run 2 · run 3
+
+Each step folder has the reply, thinking summary, code and metrics.
+
+What about a harder problem?
+
+I ran the same test on photos from Kaggle's famous Dogs vs. Cats competition, with an image size
+of 64x64, using a slightly bigger fixed CNN (24,898 weights), the same rules and the same
+stopping rule. Here we can see some of the limitations of the hand-crafted feature approach, and
+some of the potential upper bounds of "weight-space programming".
+
+Fable 5.2 takes the same initial approach as it did on MNIST, building a bank of hand-designed
+detectors, including pointed ears, an eyes-and-nose triangle and grass, then testing some of
+them one at a time. But those initial ideas don't bear much fruit:
+
+The ear probe showed the opposite of my guess
+
+What does work is studying properties of the photo rather than the animal: dog photos have more
+green (grass and outdoor scenes), more texture, and more vertical edges. Its best network, at
+step 9, uses just those three. Nothing it adds after that does better, so the run stops at step
+17.
+
+It lands at 61.6% on the test set, where a coin flip gets 50%. It actually does better than 500
+steps of Adam (55%), but this small network is slow to train, and after 5,000 steps Adam reaches
+74%. Fable's run was also very expensive, at $8.08 for 17 steps.
+
+See it for yourself: cats vs dogs
+
+Step What happened Files
+
+1 Builds its detector bank and tests the pointed-ear detector reply · thinking summary · code ·
+results
+
+2 Finds the ear detector points the wrong way, and tests green reply · thinking summary · code ·
+results
+
+9 Its best network: texture, edge direction and green reply · thinking summary · code · results
+
+17 The last step, before the stopping rule ends the run reply · thinking summary · code
+
+With this new perspective on how Weight-Space Programming builds an image classification model
+by hand-crafting it using known pre-deep-learning techniques, let's look at the Go network Astra
+built in the original article and see if there are any parallels.
+
+Reviewing the Go network
+
+In the original article, Astra was given a 9x9 Go network with 1.5M parameters, all set to zero.
+It had a Python sandbox, but wasn't allowed to train, fit or search, and was told to make the
+network play Go as well as it could. In most runs, it could also use "passes": each pass plays a
+batch of up to 128 practice games and shows it the results. The authors ran it four times, with
+budgets of 0, 10, 25 and 50 passes.
+
+And that seemed to work really well. With 50 passes, the Astra-built network beat two small
+networks trained with reinforcement learning (PPO) in over 80% of games, and beat one of the
+same size, trained on 20.5 million games, most of the time. Actually, even with no practice
+games played at all, Astra managed to write a network that still won over half the games played
+against the smaller networks (Takehi et al., 2026).
+
+Let's dig deeper into this result to try to understand what's going on.
+
+Astra describes the final solution in its output:
+
+The hand-coded, symmetry-preserving policy combines approximate group-liberty propagation,
+captures, connected-group rescues, self-atari and eye avoidance, and ko/snapback risk
+suppression.
+
+I must disclose here that I don't know much about Go, or how Go-winning models are built. So
+this section was largely put together in consultation with Opus 5.5.
+
+Apparently, every item on that list is a staple of classical Go programs, including counting
+"liberties" to tell which groups can be captured, recognising eyes to tell which groups live,
+handling ko, and estimating territory with an influence function, where each stone radiates
+influence that fades with distance. The first Go programs were built entirely on influence
+functions (Bouzy and Cazenave, 2001) (Müller, 2002).
+
+Additionally, behind those 1.48 million weights is a config of 26 hand-set numbers, compiled
+into the network by a design script:
+
+{
+
+"capture": 9.0,
+
+"rescue": 8.0,
+
+"self_atari": 7.5,
+
+"eye": 11.0,
+
+"contact": 3.0,
+
+"own_adj": 0.8,
+
+...
+
+}
+
+The design script builds the network layer by layer, like a hand-written board analysis. It
+starts with layer 1, which counts each stone's liberties. Then layers 2 and 3 spread that
+evidence through connected stones. Next, layer 4 flags groups in atari and self-atari. After
+that, layer 5 scores captures and rescues. And, finally, layer 6 combines tactics with
+connection, territory and eyes. The 26 numbers mostly set how much each rule counts.
+
+Its improvement from practice games was mostly nudging those numbers by hand, and adding five
+new rules along the way, such as a penalty for ko repetition.
+
+Play, diagnose, add a rule or retune one, which is basically how rule-based Go programs were
+built for decades (Müller, 2002), and shares a lot of parallels with the image classification
+approach described in the first section.
+
+So the paper's most impressive from-scratch network is a rule-based Go program, compiled into
+weights. That is truly an incredible feat of engineering: a hand-written program that beats a
+PPO network trained on 20.5 million games.
+
+Conclusion
+
+In this article, we've taken a closer look at how weight-space programming "writes" networks,
+leaving aside its other findings about reading and editing weights. On MNIST and in Go, the
+models drew on their extensive knowledge of classical techniques and combined them in
+sophisticated ways, guided by careful measurement of the feedback they were given. On harder
+problems like cats vs dogs, though, the limits of hand-crafted features start to show.
+
+So, from these experiments at least, LLMs aren't so much "writing in weight-space" as
+brilliantly chaining together hand-designed techniques. And I think there's a second takeaway:
+there's a lot to learn from watching LLMs work. They were trained on human knowledge, and now,
+it seems, they have a lot to teach us.
+
+Everything is in the experiments repo: the prompts, every reply and thinking summary, the code
+and weights from every step, the MNIST protocol and the cats vs dogs run.
+
+References
+
+Bruno Bouzy and Tristan Cazenave. Computer Go: an AI oriented survey. Artificial Intelligence,
+132(1):39–103, 2001. URL: https://doi.org/10.1016/S0004-3702(01)00127-8,
+doi:10.1016/S0004-3702(01)00127-8. ↩
+
+C. K. Chow. An optimum character recognition system using decision functions. IRE Transactions
+on Electronic Computers, EC-6(4):247–254, 1957. URL: https://doi.org/10.1109/TEC.1957.5222035,
+doi:10.1109/TEC.1957.5222035. ↩
+
+John T. Favata and Geetha Srikantan. A multiple feature/resolution approach to handprinted digit
+and character recognition. International Journal of Imaging Systems and Technology,
+7(4):304–311, 1996. URL:
+https://doi.org/10.1002/(SICI)1098-1098(199624)7:4<304::AID-IMA5>3.0.CO;2-C,
+doi:10.1002/(SICI)1098-1098(199624)7:4<304::AID-IMA5>3.0.CO;2-C. ↩ 1 2
+
+Yann LeCun, Léon Bottou, Yoshua Bengio, and Patrick Haffner. Gradient-based learning applied to
+document recognition. Proceedings of the IEEE, 86(11):2278–2324, 1998. URL:
+https://doi.org/10.1109/5.726791, doi:10.1109/5.726791. ↩
+
+Shunji Mori, Ching Y. Suen, and Kazuhiko Yamamoto. Historical review of OCR research and
+development. Proceedings of the IEEE, 80(7):1029–1058, 1992. URL:
+https://doi.org/10.1109/5.156468, doi:10.1109/5.156468. ↩
+
+Martin Müller. Computer Go. Artificial Intelligence, 134(1–2):145–179, 2002. URL:
+https://doi.org/10.1016/S0004-3702(01)00121-7, doi:10.1016/S0004-3702(01)00121-7. ↩ 1 2
+
+Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab. Sparks of weight-space programming:
+released experiment logs and networks. 2026. Released prompts, networks, logs and scoring.
+Commit 4d09ba6d6a7e891dd8063974dfe81b3d78e3494f. Accessed 3 November 2026. URL:
+https://github.com/RikiyaT/lm_understand-logs/tree/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f
+(visited on 2026-11-03). ↩
+
+@chapter 16. Should governments slow frontier AI? Jacob Coxon and Robin Hanson debate [video]
+
+Source: https://www.youtube.com/watch?v=lwfewYL7X0o · Site: YouTube · Submitter: sandslash
+(Hacker News) · Submitted: 2026-11-19 18:47 UTC (Hacker News) · HN activity: 86 points · 151
+comments · Language: en
+
+No extractable content.
+
+@chapter 17. Talking Venice with Mahesh Subramony at AMD In-Depth
+
+Source: https://chipsandcheese.com/p/talking-venice-with-mahesh-subramony · Site: Chips and
+Cheese · Author: George Cozma · Published: 2026-11-16 · HN activity: 16 points · 0 comments ·
+Length: 2.0K words (~9 min read) · Language: en
+
+Hello you fine Internet folks,
+
+I sat down with AMD’s Mahesh Subramony at AMD In-Depth to talk about the SoC design behind the
+new EPYC Venice processors. We discussed AMD’s move to 2.5D packaging, the decision to split the
+I/O die in two, the differences between the SP7 and SP8 platforms, and some of the tradeoffs
+involved in scaling up to 32-core CCDs.
+
+Hope y’all enjoy!
+
+The transcript below has been edited for readability and conciseness.
+
+George Cozma: Hello, you fine Internet folks. We’re here at AMD In-Depth, where we’re talking
+about Venice and Zen 6. With me, I have Mahesh Subramony. Tell the audience what you do, since
+your role has changed since the last time we talked.
+
+Mahesh Subramony: That’s right. I’m now with the server architecture team. I’m a corporate vice
+president of design engineering, and I lead server architecture. I’m excited to be on board and
+take on some new challenges.
+
+George Cozma: Awesome. Speaking of new challenges, Venice isn’t AMD’s first CPU to use advanced
+packaging, but it is AMD’s first server CPU with 2.5D packaging. What challenges did that bring,
+moving from a more traditional substrate-based design to 2.5D packaging?
+
+Mahesh Subramony: What really pulled us in that direction was the amount of data we now have to
+move around. In the previous generation, I think we were moving a little under 700 GB/s. With
+that level of bandwidth between the CPU chiplets and the I/O die, standard packaging and the GMI
+links we had before made sense from a product standpoint.
+
+But now we’re talking about 1.6 TB/s, with each of the CCDs overprovisioned as they drive data
+into the I/O die. If we had tried to move that much data using conventional packaging, the
+energy spent just transporting those bits would have been somewhere around 10–15% of our overall
+SoC power budget, regardless of the picojoules-per-bit numbers you see claimed in papers.
+
+So moving to advanced packaging made a lot of sense to deliver the performance and power
+efficiency we wanted.
+
+The challenge is that when you attach a CCD to an I/O die with these very short die-to-die
+connections, the spacing becomes extremely small. You have to match the widths of the dies at
+the interface and keep that interconnect short-reach. That means you need enough perimeter on
+each die to accommodate the CCD connections.
+
+In previous generations, the connections between the I/O die and the CCDs could take relatively
+long routes through the package. We didn’t have the same restrictions on matching the dies’
+dimensions or keeping the distance down to a handful of millimeters.
+
+Those new constraints affect the shape of the I/O die. We needed enough perimeter to bring out
+the I/O and enough beachfront for the CCD connections, while keeping the dies close together.
+That’s one of the foundational reasons we ended up splitting the I/O into two dies.
+
+With advanced packaging, we get a low-power, high-bandwidth, low-latency link. So even splitting
+the I/O die in two didn’t burden us too much in terms of power or latency.
+
+George Cozma: And speaking of that, what other design considerations went into splitting the I/O
+die in two?
+
+Mahesh Subramony: With the previous generation, having a single I/O die made it easier to put
+everything you needed on one die and fan it out to all the CCD connections.
+
+One thing we did this time was use the same I/O die design twice, with one rotated 180 degrees.
+Rather than creating two distinct I/O dies, we built one design that could be mirrored across
+the package.
+
+Of course, there are some one-off IP blocks, like the root of trust or some of the I/O needed
+for boot, that only need to exist once from a functional standpoint. Those get duplicated when
+you use two identical dies, so there is some area overhead associated with the split.
+
+The second consideration was making sure we had the right fabric topology. We needed that
+mirrored topology to work without putting us at a disadvantage when the two dies operate
+together as a single SoC.
+
+If you look at the two I/O dies, you can think of them as two domains, but in an NPS1
+configuration the Venice SoC has to operate as a single domain. Making sure we could deliver the
+right quality of service, bandwidth, and latency with that mirrored design was a challenge.
+
+As we scale SoCs to larger and larger core counts, though, I think tiled approaches are going to
+become increasingly advantageous. The challenges they introduce are things we’ll have to solve
+along the way.
+
+George Cozma: Speaking of scaling an SoC both up and down, SP8 also has two I/O dies. Are they
+the same dies as on SP7, or are they different? What drove that decision?
+
+Mahesh Subramony: When we looked at SP8, the enterprise market had somewhat different
+requirements. Cost is always something we keep an eye on when we build these solutions, and the
+compute requirements for that market were lower than what we were targeting with the larger SP7
+design.
+
+The overhead we were carrying in the SP7 I/O dies didn’t translate particularly well to SP8. At
+the same time, SP8 needed a large number of I/O lanes, whereas SP7 was more focused on compute
+and memory bandwidth. We saw a fork in the road.
+
+The simpler solution would have been to build one superset I/O die, but that would have imposed
+additional cost on both the SP7 and SP8 implementations. Instead, we chose to create two
+different I/O die designs to meet those requirements.
+
+The SP7 I/O die is built for more compute, fewer I/O lanes, and more memory channels. With SP8,
+you have half as many memory channels and all 128 PCIe lanes available per socket, while
+targeting fewer cores: up to 96 on the Zen 6 side and 128 on the Zen 6c side.
+
+Those are distinct product targets, so it made sense to have distinct I/O dies to serve them.
+
+George Cozma: And speaking of distinct needs, the 12-core CCD has three links to the I/O die,
+while the 32-core CCD, which physically has 33 cores, has four. Why was that decision made?
+
+Mahesh Subramony: At AMD, we design very closely around the product requirements. The four SDP
+ports on the 32-core design follow roughly the same rule of one port for every eight cores.
+They’re sized to make sure the CCD can draw the bandwidth it needs for the cores to achieve
+their performance and IPC targets.
+
+The 12-core CCD is different. Those parts are going to be paired with MRDIMMs, and even though
+the core count per CCD is lower, each CCD has to be able to draw a lot more bandwidth if we’re
+going to saturate 16 channels of 12,800 MT/s MRDIMMs.
+
+So having three SDP ports on a 12-core CCD can look excessive if you’re just looking at SDP
+bandwidth per core. But the goal is to let each CCD contribute toward saturating the overall
+SoC’s memory bandwidth.
+
+George Cozma: Going back to that 32-core CCD, it physically has 33 cores. Why did you add a
+redundant core, and how did that affect the mesh topology?
+
+Mahesh Subramony: Designing for cost is one of our main principles. It isn’t necessarily the
+first thing we do when we’re laying out a design, but if we see an opportunity, we take it.
+
+As CCDs get larger, you’re more likely to encounter defects that affect yield. When we were
+putting this CCD together, we found we could fit in a 33rd core. That also meant adding a 33rd
+slice of L3 and having the architectural capability to harvest any one of those cores and its
+associated cache slice while keeping the mesh intact.
+
+We always keep the number of active cores on that CCD at 32. There won’t be a product with 33
+active cores. That keeps things like cache associativity and the mesh topology relatively
+straightforward.
+
+On these large dies built on advanced process nodes, which are quite expensive, having that
+spare core gives us the flexibility to harvest a defective core and still produce a fully
+functional 32-core CCD. That helps us get good yields at volume.
+
+George Cozma: Awesome. To round out the SoC design discussion, another major difference between
+the 12-core and 32-core CCDs is the amount of L3 cache and the number of stops in the mesh. Is
+there a latency difference between them because of the extra mesh stops and the larger L3?
+
+Mahesh Subramony: I know you’re going to measure this, so I’ll clue you in. With a larger L3,
+determining whether a request hits or misses in the cache is going to take longer. From a pure
+latency standpoint, you’ll spend a few extra clocks checking the 128 MB L3 before sending a
+request farther out.
+
+There are some techniques we can look at to speculatively hide that additional latency, but the
+larger cache does impose a lookup penalty. Outside of that, the path from the fabric to memory
+is almost identical.
+
+But I wouldn’t look at memory latency in isolation. What matters is the effective latency a
+workload experiences. A larger cache will generally give you more hits, particularly when you
+have more resident threads on that CCD. That’s one of the reasons we grew the CCD and its cache
+together.
+
+We believe the additional cache capacity more than balances out the extra lookup latency in the
+workloads that benefit from it. Those additional hits are much faster than going out to memory,
+so you can make up for the few extra cycles spent on the L3 lookup.
+
+If you’re measuring an otherwise idle CPU with a closed-page load from DRAM, yes, you’ll see a
+latency difference between the two CCDs. But that difference is largely attributable to the L3
+lookup latency.
+
+George Cozma: Looking a little further into the future, the 12-core CCD can support 3D V-Cache,
+much like the previous eight-core CCDs. Could you potentially see a dense CCD with 3D V-Cache as
+well, giving it something like 384 MB of L3 on one CCD?
+
+Mahesh Subramony: The way I’d answer that is to look at what we’re doing with the 96-core
+offering. We have a 12-core CCD with X3D technology, adding another 96 MB of L3. That brings the
+total to about 144 MB of L3 per CCD.
+
+With the larger, denser CCD, I think about the tradeoffs a little differently. When fewer cores
+are active, the existing L3 cache is available to those cores, so the effective cache capacity
+per active core goes up.
+
+Putting another large X3D die on top of the dense design is expensive, and you have to ask how
+much additional performance it would actually deliver. From an overall power-budget perspective,
+when you’re running all those cores, one of the first levers you might want to pull is to give
+them more power and increase their frequency.
+
+The 256-core part is really designed for balanced throughput with a very tight per-core power
+budget. Is more cache the first place we’d go to improve performance? Probably not. We’d look at
+ways to get more bandwidth or more frequency into the part first. Adding that much stacked cache
+is an expensive approach, so it’s not something we’re focused on at the moment.
+
+George Cozma: Thank you. Usually this is where I’d end the interview by asking what your
+favorite type of cheese is. But since I’ve already asked you that, have you tried any new
+cheeses lately?
+
+Mahesh Subramony: No, I haven’t. I think I’m getting to the age where I have to watch what I
+eat. Cheese is a luxury, so I’ll stick to my favorites when I get the chance.
+
+George Cozma: Well, thank you so much, Mahesh.
+
+Mahesh Subramony: Always a pleasure, George.
+
+George Cozma: If you like interviews like this, there are PayPal and Patreon links, and there
+will also be a transcript on the Chips and Cheese website if you prefer reading interviews.
+That’s all for this interview. Thank you so much again, and have a good one, folks!
+
+@chapter 18. Show HN: Cornhole News – A Hacker News inspired site for news across the Midwest
+
+Source: https://cornholenews.news · Site: Cornhole News · Submitter: cornholemedia (Hacker News)
+· Submitted: 2026-11-19 15:38 UTC (Hacker News) · HN activity: 196 points · 94 comments ·
+Length: 17 words (~1 min read) · Language: en
+
+Get Midwest news in your inbox.
+
+Email
+
+Cornhole News · Built for the community
+
+RSS
+
+Theme
+
+FAQContactPrivacyTerms
+
+@chapter 19. Visa, Mastercard and JPMorgan Customer Data Leaked by Hackers
+
+Source:
+https://www.wsj.com/finance/banking/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers-3b5a0f87
+· Site: wsj.com · Submitter: mikhael (Hacker News) · Submitted: 2026-11-19 23:32 UTC (Hacker
+News) · HN activity: 118 points · 34 comments
+
+Scrape failed: http 401
+
+@chapter 20. UK government forced to admit it issued Apple a secret encryption order
+
+Source:
+https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/ ·
+Site: macanorak.com · Submitter: Terretta (Hacker News) · Submitted: 2026-11-19 16:21 UTC
+(Hacker News) · HN activity: 539 points · 246 comments
+
+Scrape failed: http 403
+
+@chapter 21. Making 8-page foldable zines from a single A4 sheet in the browser
+
+Source: https://krthr.co/paper-folds-and-whats-new-in-fanzines-app/ · Site: Wilson Tovar (krthr)
+· Submitter: krthr (Hacker News) · Submitted: 2026-11-19 13:18 UTC (Hacker News) · HN activity:
+256 points · 57 comments · Length: 678 words (~3 min read) · Language: en
+
+19 Nov, 2026
+
+A few months ago, I wrote about how I started giving away zines to my friends, my family, and
+people at work.
+
+If you've never made one, the fold is simple. Take a single A4 sheet of paper, fold it in half
+three times, open it back up, and cut along the center crease with scissors. Fold the sheet into
+a cross and close it, and you have an 8-page booklet with no staples or glue.
+
+I fill mine with whatever I feel like printing: photos, poems, or notes.
+
+Why fanzines.app exists
+
+The part I never liked was laying out the flat sheet on the computer before printing. Because
+the A4 paper folds back on itself, the pages sit in a strange order and the top row has to be
+upside down:
+
+┌─────────┬─────────┬─────────┬─────────┐
+
+│ 6 │ 5 │ 4 │ 3 │ ← upside down (180°)
+
+├─────────┼─────────┼─────────┼─────────┤
+
+│ Back │ Cover │ 1 │ 2 │ ← right-side up
+
+└─────────┴─────────┴─────────┴─────────┘
+
+I got tired of rotating pictures and double-checking columns in Photoshop every time I wanted to
+print a new zine, so I built fanzines.app.
+
+In the browser, you lay out each page right-side up with photos and text. When you export, the
+app places all 8 panels onto the A4 grid with the top row rotated 180 degrees and generates a
+300 DPI PDF. Everything stays local in the browser; no photos are uploaded to a server.
+
+Over the last few days, I rebuilt the editor around the things that kept getting in my way when
+I sat down to make a zine.
+
+Fixing how pages are paired
+
+In the first version, the sidebar listed the 8 pages in a plain two-column grid. It paired the
+Front Cover with Page 1, Page 2 with Page 3, Page 4 with Page 5, and Page 6 with the Back Cover.
+
+It looked tidy on screen, but it didn't match the physical booklet. When you hold a folded zine,
+the front cover sits alone on the right. Open it and Page 1 faces Page 2 across the fold, then 3
+faces 4, 5 faces 6, and the back cover ends up alone on the left.
+
+The sidebar now groups the page thumbnails into those real spreads, in reading order.
+
+I also added a Spread view on the canvas. While you're editing Page 1, Page 2 sits beside it at
+lower opacity so you can check how the two facing pages sit together before printing. Clicking
+the dimmed page switches straight to editing it.
+
+Smaller changes that make the editor less fussy
+
+When I make a photo zine, I usually start with a folder of 8 photos already picked out. Now you
+can drag the whole batch onto the editor window, and the sidebar highlights which pages will
+take each photo in reading order before you drop them.
+
+I changed the side panel too. Early on, clicking a photo opened four coordinate inputs (X, Y,
+Width, Height). I rarely needed to type coordinates; mostly I wanted a photo to fill the page,
+fit inside the margins, or sit centered. Fill, Fit, and Center now sit at the top of the
+inspector and in a small toolbar above the selection.
+
+The exact fields are still in a collapsible section at the bottom, now in millimeters (for the
+74.25 × 105 mm folded panel) and points for text.
+
+Before downloading the PDF, a Review step shows the full unfolded A4 sheet with toggles for
+cut/fold lines and a 5 mm safe margin. Most home printers clip a few millimeters around the edge
+of an A4 sheet, so the safe margin scales the layout to about 95% to keep the covers intact.
+
+A couple of other additions: the editor now works on phone screens (one page at a time with a
+thumbnail strip along the bottom), and the site is available in English as well as Spanish.
+Changing the language keeps your current pages.
+
+Thanks for reading, Wil
+
+You can create your own zine in English or Spanish at fanzines.app
+
+#tech #zines
+
+@chapter 22. Rebuilding my local voice assistant pipeline
+
+Source: https://blog.platypush.tech/article/Rewriting-my-voice-assistant-pipeline · Site:
+Platypush · Author: Fabio Manganiello · Submitted: 2026-11-19 20:57 UTC (Hacker News) · HN
+activity: 68 points · 12 comments · Length: 1.3K words (~6 min read) · Language: en-US
+
+Wake word detection: a new assistant.microwakeword plugin
+
+Speech-to-text: assistant.openai, with a much better ear
+
+Responses and context: the openai plugin
+
+Text-to-speech: tts.openai
+
+The full configuration
+
+What changed on the code side
+
+Caveats
+
+I wrote an article a couple of months ago describing how I rebuilt my old voice assistant
+pipeline in Platypush.
+
+And I wrote earlier articles describing my journey through self-hosted voice assistants - in
+2024 (with Picovoice), in 2020 (diving into the legacy assistant.google integration, the now
+defunct assistant.alexa integration, the now defunct Snowboy integration, the now defunct
+DeepSpeech integration and Picovoice) and the original article in 2019 describing the Google
+Assistant integration.
+
+For a couple of months I used the voice pipeline described in my latest article as my main
+driver, but after getting used to the robustness of commercial voice assistants I was unhappy
+with the high rates of false positives/negatives of my self-hosted pipeline, as well as its lack
+of robustness in detecting start/end of speech, especially in noisy environments and using cheap
+microphones.
+
+After a bit of experimentation, I decided to swap and fine tune a few parts, and after a couple
+of days of trying the results are satisfying enough for me to write a short article about it.
+
+The resulting pipeline is:
+
+Wake word detection: a new assistant.microwakeword plugin
+
+Until recently I used assistant.openwakeword, which wraps openWakeWord.
+
+It works, but the project has been quiet for a while and all of its pre-trained models are v0.1
+files from 2023, mostly trained on synthetic speech.
+
+In practice I was getting both false positives (the hotword triggering on background noise) and
+false negatives (the hotword not detected unless I was close to the microphone).
+
+I added a new plugin, assistant.microwakeword, on top of microWakeWord through the
+pymicro-wakeword Python bindings.
+
+microWakeWord is the engine used by ESPHome and Home Assistant Voice, its models are actively
+maintained, and the built-in models (okay_nabu, hey_jarvis, hey_mycroft, alexa) ship with the
+package — no download required.
+
+The current official models are provided under the ESPHome micro-wake-word-models repository.
+
+Custom models are supported too: drop a microWakeWord JSON manifest (with its .tflite model) in
+the plugin's models directory and reference it by name.
+
+The plugin exposes the same API as assistant.openwakeword (same models, detection_threshold,
+frame_duration, patience_frames, input_device, input_volume parameters, same list_models action,
+same HotwordDetectedEvent), so switching is a matter of just changing the configuration to point
+to the new plugin:
+
+assistant.microwakeword:
+
+models:
+
+- alexa
+
+A few design notes:
+
+Without an explicit detection_threshold, each model uses the probability_cutoff from its own
+manifest (0.9 for alexa), which is the value the model was validated against.
+
+Models already smooth their output over a sliding window, so unlike openwakeword,
+patience_frames defaults to 0 here.
+
+The audio thread never touches the TFLite models directly: it queues frames (and a reset marker)
+to the main thread, because MicroWakeWord.reset() reloads the interpreter and isn't safe to call
+concurrently.
+
+Like assistant.openwakeword, the plugin releases the audio device when another assistant plugin
+starts a conversation, and re-acquires it when the conversation ends.
+
+Speech-to-text: assistant.openai, with a much better ear
+
+assistant.openai records audio when a conversation starts and transcribes it through Whisper.
+
+The tricky part has always been end-of-speech detection: knowing when the user has finished
+talking. The previous implementation used a per-frame boolean from WebRTC VAD, and any single
+frame classified as speech would reset the silence timer. With even a bit of background noise,
+phrases would only end when the maximum conversation duration was hit.
+
+The audio preprocessing layer (AudioPreprocessor, shared by the STT integrations) has been
+reworked:
+
+Silero VAD as the primary backend (through onnxruntime, no PyTorch required), with WebRTC VAD
+and a plain RMS-based detector as fallbacks. To get an idea of Silero VAD's performance compared
+against other solutions for speech activity detection, take a look at the insightful article One
+voice detector to rule them all. The Silero model is downloaded on first use into the Platypush
+workdir and checksum-verified:
+
+assistant.openai:
+
+# auto = silero -> webrtc -> energy, depending on what's installed
+
+vad_backend: auto
+
+Hysteresis + sliding window: a frame becomes speech above the VAD threshold and stays speech
+until its score drops by a margin, and the per-frame decisions are smoothed by majority vote
+over a 0.5s window. A single noise burst can no longer keep a conversation alive.
+
+Adaptive noise floor: the background noise level is tracked over time, and frames that aren't
+louder than noise_floor_factor (default 2.0, ~6 dB) times the floor are never considered as
+speech.
+
+On a synthetic benchmark (Piper-generated phrases mixed with babble and burst noise), the old
+settings kept conversations open for 6–10 seconds after the speech had ended; the new pipeline
+ends them 1.0–1.6 seconds after the last word, which is the configured conversation_end_timeout
+plus the smoothing lag.
+
+Since the changes on Platypush have been performed directly in the AudioPreprocessor also used
+by other native speech-to-text engines, other speech-to-text plugins also benefit from them -
+e.g. if you use assistant.vosk for full on-device detection.
+
+Responses and context: the openai plugin
+
+The transcribed phrase is processed by the openai plugin, which handles both the API key and the
+conversation context. By default the assistant renders the response through the configured
+tts_plugin; if the response ends with a question mark, the conversation continues with a
+follow-up.
+
+Custom hooks can intercept phrases before the default response kicks in — for example, to handle
+home automation commands locally without an LLM round-trip:
+
+from platypush import run, when
+
+from platypush.message.event.assistant import SpeechRecognizedEvent
+
+@@when(SpeechRecognizedEvent, phrase='play (the)? music')
+
+def play_music():
+
+run('music.mpd.play')
+
+And the hotword event is wired to the conversation start with a similar hook:
+
+from platypush import run, when
+
+from platypush.message.event.assistant import HotwordDetectedEvent
+
+@@when(HotwordDetectedEvent)
+
+def on_hotword(**_):
+
+run('assistant.openai.start_conversation')
+
+Text-to-speech: tts.openai
+
+Responses are rendered by tts.openai, with volume and voice configurable. In my tests however
+tts.piper also yielded good results, and it runs entirely locally. In my tests on a RaspberryPi
+5 however it added ~3-4s of latency to process the response to audio compared to tts.openai.
+
+Since the TTS output goes to the speakers and the wake word detector listens on the microphone,
+the assistant plugins pause hotword detection while a conversation is active — otherwise the
+assistant would hear itself.
+
+The full configuration
+
+openai:
+
+api_key: YOUR_API_KEY
+
+# Or, for a custom setup using a model provider compatible with the OpenAI API,
+
+# e.g. a local Ollama instance:
+
+# base_url: http://localhost:8000/v1
+
+# model: gpt-5
+
+# Optional context that can be passed to initialize the assistant
+
+# context:
+
+# role: system
+
+# content: You are a useful assistant.
+
+assistant.microwakeword:
+
+models:
+
+- alexa
+
+assistant.openai:
+
+tts_plugin: tts.openai
+
+conversation_start_sound: ~/sounds/wake_word_detected.wav
+
+input_volume: 100
+
+# assistant.vosk:
+
+# model: /path/to/vosk/model
+
+# conversation_start_sound: ~/sounds/wake_word_detected.wav
+
+# input_volume: 100
+
+tts.openai:
+
+output_volume: 80.0
+
+# Or, for a fully local setup that uses tts.piper:
+
+# tts.piper:
+
+# output_volume: 80.0
+
+What changed on the code side
+
+New assistant.microwakeword plugin: microWakeWord hotword detection through pymicro-wakeword,
+same API as assistant.openwakeword, built-in models bundled with the package, custom models via
+JSON manifests.
+
+assistant.openwakeword fixes: frames are now 80ms (1280 samples, the size openWakeWord
+recommends) instead of 500ms — longer chunks only return the highest score over their sub-frames
+and can miss hotwords — plus a patience_frames parameter (consecutive frames above threshold)
+and an explicit detection_threshold parameter (default 0.5).
+
+Shared AudioPreprocessor rework: Silero/WebRTC/energy VAD backends with vad_backend: auto
+selection, threshold hysteresis, sliding-window majority vote, and an adaptive noise floor. Used
+by both assistant.openai and assistant.vosk.
+
+New Silero VAD wrapper: ONNX inference through onnxruntime, recurrent state carried across
+frames, checksum-verified model download into the workdir.
+
+Caveats
+
+The microphone on my RPi doesn't support 16 kHz natively, so audio is captured at 44.1 kHz and
+software-resampled — it works, but if detection feels sluggish software resampling is usually
+the first suspect.
+
+The VAD and threshold defaults were tuned on synthetic audio plus a couple of my audio
+recordings.
+
+Different rooms, microphones and acoustics may yield different results. You may want to adjust
+detection_threshold on the wake word plugin and noise_floor_factor on the STT plugins if you
+don't feel satisfied with your mileage.
+
+@chapter 23. IRA Velinsky, industrial designer for Commodore and Atari
+
+Source: https://dfarq.homeip.net/ira-velinsky-industrial-designer-of-the-commodore-64/ · Site:
+The Silicon Underground · Author: Dave Farquhar · Published: 2026-11-13 · HN activity: 6 points
+· 0 comments · Length: 737 words (~4 min read) · Language: en-US
+
+Ira Lewis Velinsky was the industrial designer for Commodore and later Atari in the 1980s. He
+was responsible for the curvy “Porsche PET” cases, as well as the case design of the short-lived
+Commodore TED machines, and later, the Atari ST. Sadly, Ira Velinsky died November 14, 2000 of a
+heart attack while returning home from Comdex in Las Vegas. He was only 46.
+
+Early life and education
+
+Ira Velinksy’s design for the Commodore Plus/4 would look right at home in a 21st century
+computer setup. Commodore released it in 1984.
+
+Ira Velinsky was born in Plainfield, New Jersey in 1954. He attended Plainfield High School
+before graduating from Rochester Institute of Technology with honors. He then taught under a
+full scholarship at Cornell University graduate school. While still an art student, he interned
+at Plainfield’s city planning department, where he created an innovative bus stop sign that
+included the routes for each stop, and attractive iconography for the bus. Other cities copied
+his design.
+
+While at Cornell, he designed a system that integrated the face mask, helmet, and backpack into
+the rest of a firefighter’s clothing to improve how they functioned together, including
+providing better air flow and visibility.
+
+But it was in the computer industry that Ira Velinsky’s design work had the biggest impact.
+
+Joining Commodore
+
+Velinsky joined Commodore in the early 1980s. His obituary credited him with the design of the
+original Commodore 64, nicknamed the breadbin, with its brown/gray/beige color scheme. But some
+Commodore historians believe it was another designer named Nishimura who designed the C-64’s
+casing. Velinsky did design the Commodore MAX case, the predecessor to the C-64, as well as the
+SX-64, the portable version of the Commodore 64.
+
+Velinsky’s most distinctive designs were arguably the cases for the final Commodore PET
+computers, nicknamed the Porsche PETs. Rumor had it Commodore commissioned the design from
+Ferdinand Porsche, but it turned out Porsche’s design was too expensive. Commodore went with a
+design from Velinsky instead. One of his final designs at Commodore was the casing for the TED
+machines such as the Plus/4. The Plus/4 design was ahead of its time, with a black case and
+white keys. The Plus/4’s design echoed would not look at all out of place in a modern computer
+setup, more than 40 years after its launch.
+
+When Commodore CEO Jack Tramiel left Commodore and bought Atari, Velinsky was one of several key
+Commodore employees who followed him. Former Commodore engineer Bil Herd has said Commodore
+hired an industrial designer from Franklin Computer to replace Velinsky, and it was this
+designer who designed the Commodore 128, Amiga 500, and Commodore 64C.
+
+Bil Herd has also said Ira Velinsky designed the case for the DEC Rainbow before joining
+Commodore.
+
+Ira Velinsky was responsible for the Atari ST’s sleek appearance.
+
+At Atari, Jack Tramiel installed Velinsky as his director of industrial design. Initially
+responsible for the design of the Atari ST and the restyling for the Atari XE computers, he also
+designed later Atari computers and game consoles. Velinsky left Atari in the late 1990s.
+
+It appears that after leaving Atari, Velinksy either worked for or consulted for Sega from about
+1996 to 1998. His name appears on 8 Sega patent filings.
+
+Sozo Design
+
+In 1998, Ira Velinsky founded Sozo Design LLC in Burlingame, California, a design consulting
+firm. One of his designs integrated a PC into an ottoman so it would blend perfectly into the
+living room. His dream had been to run his own company, but sadly, he didn’t get to live his
+dream very long. Ira Velinsky died November 14, 2000 of a heart attack while returning home from
+Comdex in Las Vegas. He was only 46.
+
+Unlike some other industrial designers of comparable talent, Velinsky was not a very public
+person and there isn’t much information online about him, nor are there many photos. Here’s a
+blog post with a couple of photos and some information about his early life.
+
+David Farquhar is a computer security professional, entrepreneur, and author. He has written
+professionally about computers since 1991, so he was writing about retro computers when they
+were still new. He has been working in IT professionally since 1994 and has specialized in
+vulnerability management since 2013. He holds Security+ and CISSP certifications. Today he blogs
+five times a week, mostly about retro computers and retro gaming covering the time period from
+1975 to 2000.
+
+@chapter 24. Nintendo takes Picofly firmware down from GitHub [video]
+
+Source: https://www.youtube.com/watch?v=-TLCGUpoD6c · Site: YouTube · Submitter: cowlevel
+(Hacker News) · Submitted: 2026-11-18 14:56 UTC (Hacker News) · HN activity: 261 points · 105
+comments · Language: en
+
+No extractable content.
+
+@chapter 25. An Oregon library ditched Dewey Decimal and got people excited about books again
+
+Source:
+https://www.fastcompany.com/91597520/oregon-library-ditched-dewey-decimal-wayfinding-system ·
+Site: fastcompany.com · Submitter: bookofjoe (Hacker News) · Submitted: 2026-11-17 19:35 UTC
+(Hacker News) · HN activity: 208 points · 145 comments
+
+Scrape failed: http 403
+
+@chapter 26. Computer Graphics from Scratch (2021)
+
+Source: https://www.gabrielgambetta.com/computer-graphics-from-scratch/index.html · Site:
+gabrielgambetta.com · Submitter: ibobev (Hacker News) · Submitted: 2026-11-17 20:37 UTC (Hacker
+News) · HN activity: 61 points · 12 comments · Length: 109 words (~1 min read) · Language: en
+
+Behind the beautiful imagery of the latest animated movie and the realistic environments of
+popular videogames lie some mysterious algorithms. Computer Graphics from Scratch aims to
+demystify these algorithms and shows you that computer graphics can be surprisingly simple.
+
+This broad introductory book gives you an overview of the computer graphics field with a focus
+on two core areas of modern graphics: raytracing and rasterization. Links to interactive demos
+throughout bring the algorithms alive. Every algorithm is built up without the use of external
+libraries or APIs and is presented with language agnostic pseudocode, allowing anyone with a
+basic understanding of programming and high school math to follow along.
+
+@chapter 27. How the European Commission rolled out Matrix to more than 40k staff
+
+Source:
+https://element.io/blog/how-the-european-commission-rolled-out-matrix-to-more-than-40-000-staff/
+· Redirected to: https://element.io/en/matrix-conference-presentations-2026 · Site: element.io ·
+Submitter: liotier (Hacker News) · Submitted: 2026-11-19 10:58 UTC (Hacker News) · HN activity:
+671 points · 327 comments · Length: 21 words (~1 min read) · Language: en-GB
+
+DINUM, NATO, European Commission, Försäkringskassan, Schleswig-Holstein
+
+Bridging private federations across borders
+
+Mathieu Velten, Kenneth Edwall, Jeroen Franssen, Sven Thomsen, Fabien Marathée
+
+@chapter 28. Do not buy RAM, compress
+
+Source: https://curiousbits.nl/blog/do-not-buy-ram-compress/ · Site: Therry van Neerven ·
+Submitter: Ecno92 (Hacker News) · Published: 2026-11-19 · HN activity: 267 points · 215 comments
+· Length: 513 words (~3 min read) · Language: en-us
+
+AI has changed a lot. We do more work in parallel. This increases the memory demand on our
+workstations. Also, memory is expensive and often not extendable. So buying more RAM is not an
+easy option. Recently I was running out of memory, I found my solution in zram, a solution to
+compress memory.
+
+Memory compression is not new. If you have a Windows or Mac device you are already using it.
+Also, many Android smartphones utilize the technique of using compression to put more data into
+the RAM. Unfortunately not all Linux environments have RAM compression enabled by default.
+Fedora, Pop!_OS do, but Ubuntu doesn’t. Amazon Linux only enables zram on smaller virtual
+machines. Most other distributions do not have it enabled.
+
+Compressing memory does come with small, but not really noticeable, downsides. It takes a little
+bit more from your CPU and adds latency to some processes. What you gain is gigantic amounts of
+extra capacity. It is not uncommon to see compression ratios up to 1:4.
+
+I remember that in the early days of writing SaaS software we would often need double the size
+of the machines when we added more features to our monolithic app. Often the CPUs were under
+little stress, so we could have avoided upgrading if we had enabled RAM compression. This could
+have cut our Cloud spend in half!
+
+How it looks in practice
+
+I opened a lot of websites in Firefox. So many, it would almost fully take all system memory. (I
+have 32GB with some reserved for the graphics)
+
+for u in nos.nl nu.nl telegraaf.nl ad.nl volkskrant.nl nrc.nl rtl.nl tweakers.net buienradar.nl
+ns.nl npo.nl \
+
+bbc.com/news edition.cnn.com theguardian.com nytimes.com reuters.com apnews.com aljazeera.com
+dw.com spiegel.de lemonde.fr washingtonpost.com bloomberg.com \
+
+theverge.com arstechnica.com techcrunch.com wired.com engadget.com phoronix.com lwn.net
+news.ycombinator.com tomshardware.com \
+
+github.com/torvalds/linux github.com/microsoft/vscode github.com/rust-lang/rust
+stackoverflow.com/questions gitlab.com developer.mozilla.org docs.python.org kernel.org
+ubuntu.com huggingface.co \
+
+youtube.com "youtube.com/results?search_query=linux" "youtube.com/results?search_query=music"
+"youtube.com/results?search_query=documentary" twitch.tv vimeo.com dailymotion.com
+soundcloud.com open.spotify.com \
+
+reddit.com reddit.com/r/linux reddit.com/r/worldnews reddit.com/r/pics reddit.com/r/technology
+x.com instagram.com linkedin.com pinterest.com tumblr.com imgur.com 9gag.com medium.com
+quora.com \
+
+bol.com coolblue.nl marktplaats.nl amazon.nl amazon.com ebay.com aliexpress.com ikea.com/nl/nl
+zalando.nl etsy.com mediamarkt.nl ah.nl \
+
+google.com/maps openstreetmap.org booking.com airbnb.com tripadvisor.com klm.nl schiphol.nl \
+
+en.wikipedia.org/wiki/Linux en.wikipedia.org/wiki/Netherlands en.wikipedia.org/wiki/Amsterdam
+en.wikipedia.org/wiki/World_War_II nl.wikipedia.org/wiki/Nederland \
+
+imdb.com rottentomatoes.com archive.org nationalgeographic.com nasa.gov flickr.com/explore
+espn.com weather.com \
+
+canva.com figma.com notion.so trello.com office.com dropbox.com wikihow.com; do
+
+firefox --new-tab "https://$u" >/dev/null 2>&1; sleep 1
+
+done
+
+If we look at the running apps, then we see it should not fit.
+
+In the memory usage we see that some demand was placed into the zram swap space.
+
+In the terminal we can check how much memory is used, and we can calculate the compression
+ratio.
+
+5.7G of data in 1.7G of RAM. That’s a compression ratio of 1:3.35.
+
+Getting started
+
+Compressing RAM is something which helps to get you more out of your own hardware, but also out
+of your cloud environment. Do more with less.
+
+The Arch Linux wiki has a good article on how to get started.
+
+Looking forward to hear about your experiences.
+
+Get in touch
+
+Looking to hire a software engineer or technical leader for your project?
+
+More contact options →
+
+@chapter 29. Reverse-Engineering Kevin J. Lang's Lost OCaml Code in Apache DataSketches
+
+Source: https://www.tisonkun.io/posts/ai-repair-program/ · Site: tisonkun.io · Author: @tison ·
+Published: 2026-11-16 · HN activity: 38 points · 2 comments · Length: 6.9K words (~30 min read)
+· Language: en
+
+It started with a routine feature in ScopeDB: implementing approx_count_distinct for approximate
+distinct counting.
+
+HyperLogLog (HLL) is the standard textbook choice. Early on, Rust’s HLL ecosystem was uneven, so
+I started with Cloudflare’s open-source cardinality-estimator. That crate leaned heavily on
+unsafe code and manual bit-packing tricks, though, so to keep things auditable and under our
+control, I forked and maintained an internal copy inside ScopeDB.
+
+While evaluating alternatives, I came across Apache DataSketches, which offered a battle-tested
+HllSketch alongside CpcSketch, an even more space-efficient design. At the time, Apache
+DataSketches only shipped Java and C++ implementations, whereas ScopeDB is written in Rust.
+
+As it turned out, the Apache DataSketches community was interested in an official Rust port.
+Starting late last year, I teamed up with a few other Rust developers well-versed in sketching
+algorithms to build and ship the initial releases of datasketches-rust, beginning with
+HllSketch. Soon after, I switched ScopeDB’s distinct counting over to our datasketches-rust
+implementation.
+
+Apache DataSketches Rust Contributors
+
+Anyone who has implemented streaming distinct counting knows how HLL works: elements are hashed
+into $K$ buckets, and each bucket keeps only the maximum leading-zero count seen so far
+(typically 4 to 6 bits), while every other hit in that bucket goes unrecorded. Once HLL enters
+dense mode, every bucket maintains a fixed-width register.
+
+In his 2017 paper Back to the Future: an Even More Nearly Optimal Cardinality Estimation
+Algorithm, Yahoo! Research scientist Kevin J. Lang proposed going back to basics: instead of
+keeping only per-bucket maxima, retain the full $K \times 64$ bit matrix of the classic FM85
+coupon collector’s process. Whenever row $r$ sees a hash with $c$ leading zeros, set bit $(r,
+c)$ to $1$. Keeping the full two-dimensional hit matrix lets CPC pair a streaming HIP estimator
+with a mergeable ICON estimator for higher statistical efficiency than HLL. On serialization, it
+adapts its layout to fill density: low cardinalities use a sparse PairTable of (row, column)
+pairs, while medium and high cardinalities combine a sliding 8-bit window, length-limited
+Huffman coding, and column permutations to pack the sketch near the information-theoretic
+entropy limit. According to the DataSketches documentation, serialized CPC shrinks storage by
+30% to 40% compared with HLL at equal accuracy.
+
+In late January, I ported CpcSketch to datasketches-rust (PR-75) and switched ScopeDB over to
+it. It has run smoothly in production for more than six months.
+
+https://github.com/apache/datasketches-rust/pull/75
+
+While porting CpcSketch from the upstream C++ and Java implementations, however, I noticed
+several hardcoded magic lookup tables in the source code:
+
+23 static Huffman encoding tables
+
+16 sliding-window column permutations
+
+23 sets of degree-19 polynomial correction coefficients
+
+4 empirical confidence-interval quantile tables
+
+These four sets of static tables live in compression_data.rs and estimator.rs. Here is a short
+excerpt:
+
+// datasketches/src/cpc/compression_data.rs
+
+pub static LENGTH_LIMITED_UNARY_ENCODING_TABLE65: [u16; 65] = [
+
+// entropy: 2.0
+
+// avg_length: 2.0249023437500000000; max_length = 12; num_symbols = 65
+
+0x1000, 0x2001, 0x3003, 0x4007, // ...
+
+];
+
+pub static COLUMN_PERMUTATIONS_FOR_ENCODING: [[u8; 56]; 16] = [
+
+[0, 1, 2, 3, 5, 6, 7, 8, /* ... */ 54, 55, 34, 14, 4],
+
+// ...
+
+];
+
+pub static ENCODING_TABLES_FOR_HIGH_ENTROPY_BYTE: [[u16; 256]; 22] = [
+
+// entropy: 4.4619200780464778333
+
+// avg_length: 4.5415773046232610355; max_length = 12; num_symbols = 256
+
+[0x9017, 0x5009, 0x7033, 0x3002, /* ... */],
+
+// ...
+
+];
+
+// datasketches/src/cpc/estimator.rs
+
+static ICON_POLYNOMIAL_COEFFICIENTS: [f64; ICON_TABLE_SIZE] = [
+
+// log K = 4
+
+0.9895027971889700513, 0.3319496644645180128, 0.1242818722715769986, // ...
+
+];
+
+static ICON_LOW_SIDE_DATA: [u16; 33] = [
+
+//1, 2, 3, kappa
+
+6037, 5720, 5328, // 4 1000000
+
+// ...
+
+];
+
+static ICON_HIGH_SIDE_DATA: [u16; 33] = [ /* ... */ ];
+
+static HIP_LOW_SIDE_DATA: [u16; 33] = [ /* ... */ ];
+
+static HIP_HIGH_SIDE_DATA: [u16; 33] = [ /* ... */ ];
+
+Whenever I port lookup tables, I prefer to derive the values from first principles in unit tests
+and check them element by element against the static array. For kxp_byte_lookup, for example, I
+kept the derivation right inside the test suite:
+
+for byte in 0u8..=255 {
+
+// expected value
+
+let expected = KXP_BYTE_TABLE[byte as usize];
+
+// computed value
+
+let mut computed = 0.0;
+
+for col in 0..8 {
+
+let bit = (byte >> col) & 1;
+
+if bit == 0 {
+
+// note the inverted logic
+
+computed += inv_pow2(col + 1); //note the "+1"
+
+}
+
+}
+
+assert_eq!(expected, computed);
+
+}
+
+For CompressionData and the ICON estimator tables, though, no generator source existed anywhere
+in the repositories, so I had no way to derive them on my own back then. Only two build commands
+remained in an upstream comment:
+
+~/ocaml-4.03.0/bin/ocamlopt -o generateHuffmanCodes columnProbabilities.ml
+generateHuffmanCodes.ml
+
+./generateHuffmanCodes > raw-encoding-tables.c
+
+I searched every Apache DataSketches repository and came up empty on those .ml files. So I
+opened ISSUE-720 on datasketches-java to ask where the generator sources lived. Lee Rhodes
+replied:
+
+Kevin did most of his math simulations and modeling in OCaml. And his code was on his computer,
+which no longer exists. And his personal code died with him … even if they have a copy of his
+old computer it might be trying to find a needle in a haystack.
+
+Kevin passed away in April 2019, and any code left on his personal machine is effectively lost
+to history.
+
+I was saddened to hear that. Kevin’s research in sketching algorithms underpins many of the core
+sketches in Apache DataSketches:
+
+A Framework for Estimating Stream Expression Cardinalities (Theta Sketch)
+
+Optimal Quantile Approximation in Streams (KLL Sketch, the “L” in KLL)
+
+A High-Performance Algorithm for Identifying Frequent Items in Data Streams (Frequent Items
+Sketch)
+
+Back to the Future: an Even More Nearly Optimal Cardinality Estimation Algorithm (CPC Sketch and
+HLL estimators)
+
+Still, with the runtime decoders and detailed header comments sitting right there in the source
+files, it seemed possible to reverse-engineer the offline generators from the artifacts alone. I
+asked Lee whether the CPC paper explained how the tables were derived, and he answered:
+
+You should definitely read the paper. But it won’t tell you any details on the Huffman codings.
+As I recall, in his paper he used a more standard compression scheme. He finished his work on
+the code after he had finished his paper — and in the process came up with the modified Huffman
+coding idea, which is quite a bit more efficient than what he discussed in the paper.
+
+That placed the derivation well beyond what I could work out on my own in an afternoon.
+
+Since CpcSketch worked fine in datasketches-rust as long as the lookup arrays were copied
+faithfully, I left the mystery aside for the time being.
+
+Then Gemini 4 Carbon came out just as I was preparing the next release of datasketches-rust.
+Since the checked-in tables and 20-digit header comments already acted as a strict numerical
+oracle, any candidate generator could be tested immediately in code: either it reproduced every
+codeword, permutation entry, and floating-point diagnostic within IEEE-754 precision, or it was
+wrong. That made the problem well suited to an agentic workflow built around executable checks
+and adversarial review.
+
+Over several iterations, I steered three models against that oracle and against one another:
+
+Initial synthesis (Gemini 4 Carbon): Starting from the static arrays and source comments, it
+wrote executable probes and built the first constructive test harness, reproducing the Huffman
+codewords and column permutations bit-for-bit and fitting the ICON polynomials to matching
+accuracy.
+
+Mathematical falsification (Claude Opus 5.5): Tasked with breaking those initial claims, it ran
+controlled ablations that disproved an early “left-edge truncation” explanation, isolated an f64
+cancellation trap, mapped out where the polynomial fits stop being identifiable, and re-ran the
+million-trial Monte Carlo statistics.
+
+Mutation and analytical audit (GPT 6 Astra): Auditing both the tests and the derivations, it
+used mutation testing to expose two tautological assertions, caught several mathematical
+overstatements in earlier drafts, and derived a closed-form expression matching the trailing
+digits of the asymptotic exponential constant.
+
+None of the models got everything right on the first try, and several plausible-looking
+explanations collapsed as soon as we tested perturbations in code. What survived that filter
+became PR-355, which checks the reconstructed generators and derivations into datasketches-rust
+as unit tests, following the same approach we took for kxp_byte_lookup.
+
+https://github.com/apache/datasketches-rust/pull/355
+
+The rest of this post focuses on the mathematics and numerical forensics behind those four sets
+of tables: how each structure works, which wrong turns looked convincing until an ablation broke
+them, and where the surviving artifacts cannot tell two models apart. Formal derivations sit in
+the appendix at the end; if you spot an error, feel free to leave a comment or open a PR on
+datasketches-rust.
+
+The Blind Spot of Discrete Codewords, and a 20-Digit Fingerprint
+
+We begin with the 23 Huffman coding tables in compression_data.rs.
+
+Why hardcode 23 static Huffman tables at all? Building trees dynamically per sketch would force
+the serializer to write tree headers into the compressed stream, wiping out the tens of bytes
+saved on small sketches. Meanwhile, the probability that column $j$ of the coupon matrix is set
+depends mainly on the fill ratio $C / K$ (collected coupons $C$ over row count $K$). Finite-$K$
+corrections enter only at order $1 / K$, a tiny difference that turns out to be the key clue
+below. Precomputing optimal tables offline across representative $C / K$ checkpoints lets
+determine_pseudo_phase select the right table solely from lg_k and num_coupons without storing a
+table ID.
+
+The first 22 tables encode 8-bit sliding-window bytes ($0$ through $255$). Given the per-column
+bit probabilities $q_0$ through $q_7$ for the 8 adjacent columns in the window (treated as
+independent), byte $b$ has theoretical probability equal to the product of eight Bernoulli
+terms: $q_d$ if bit $d$ is $1$, and $1 - q_d$ if bit $d$ is $0$.
+
+Upstream decoders use a $2^{12} = 4096$-entry lookup table, immediately revealing a hard 12-bit
+cap on codeword length. Feeding the byte probabilities into Larmore and Hirschberg’s 1990
+Package-Merge algorithm yields the length-limited code lengths; assigning canonical codewords
+sorted by length and symbol value, then bit-reversing each codeword for CPC’s LSB-first
+bitstream, reproduces all 5,697 codewords across all 23 tables bit-for-bit.
+
+The next question is which occupancy model columnProbabilities.ml actually used for column $j$:
+
+Finite-$K$ binomial model: each item hits column $j$ with single-trial probability $p_j = 1 / (K
+\cdot 2^j)$, giving $q = 1 - (1 - p_j)^N$ after $N$ insertions.
+
+Infinite-$K$ Poisson limit: letting $K \to \infty$ with fixed density $N / K = \lambda$,
+occupancy converges to $q = 1 - \exp(-\lambda / 2^j)$.
+
+Comparing integer codewords alone immediately runs into a blind spot: across the six midrange
+tables (array indices 16..21), sweeping $K$ from $2^{16}$ all the way to infinity yields the
+exact same 256 codewords. Huffman lengths are discrete step functions, so tiny shifts in
+probability rarely flip tree merge decisions.
+
+What actually acts as a continuous fingerprint to pin down $K$ are the two 20-digit
+floating-point comments that generateHuffmanCodes.ml printed above each table. Here is table 16
+(the first midrange byte table):
+
+// entropy: 2.1627885076675394949
+
+// avg_length: 2.2704182849800043087; max_length = 12; num_symbols = 256
+
+Shannon entropy $H = -\sum P(b) \log_2 P(b)$ and average code length $\sum P(b) L_b$ vary
+continuously with the underlying distribution. Holding the $C / K$ checkpoints fixed, we swept
+$K$ from $2^{28}$ to infinity across all 22 byte tables. Here are the worst-case errors across
+the six midrange tables:
+
+Candidate Parameter $K$ Max Entropy Error $\max \lvert \Delta H \rvert$ Max Avg Code Length
+Error
+
+$K = 2^{28}$ $7.38 \times 10^{-10}$ $7.25 \times 10^{-10}$
+
+$K = 2^{30}$ $1.48 \times 10^{-10}$ $1.45 \times 10^{-10}$
+
+$K = 2^{31}$ $4.92 \times 10^{-11}$ $4.84 \times 10^{-11}$
+
+$K = 2^{32}$ $6.22 \times 10^{-15}$ $6.22 \times 10^{-15}$
+
+$K = 2^{33}$ $2.46 \times 10^{-11}$ $2.42 \times 10^{-11}$
+
+$K = 2^{34}$ $3.69 \times 10^{-11}$ $3.63 \times 10^{-11}$
+
+$K \to \infty$ (Poisson) $4.92 \times 10^{-11}$ $4.84 \times 10^{-11}$
+
+At $K = 2^{32}$, the residual drops by four orders of magnitude, right down to IEEE-754
+double-precision rounding noise.
+
+Look at the clean symmetry in that table: $K = 2^{31}$ produces the exact same error as $K \to
+\infty$, while $K = 2^{33}$ has half the error. That happens because, to first order, the
+finite-$K$ departure from the Poisson limit scales linearly with $1 / K$ (derived in the first
+appendix section). When the true parameter is $K_0 = 2^{32}$, both $2^{31}$ and $\infty$ sit one
+step of $1 / 2^{32}$ away on the $1 / K$ axis, whereas $2^{33}$ sits half a step away.
+Fittingly, comments in the upstream ICON estimator also put the maximum number of table rows at
+$2^{32}$ slots.
+
+Steady-State Tables: The “Left-Edge Truncation” Mirage
+
+Moving to the 16 steady-state tables, which cover phases $\text{phase} = (2m + 1) / 32$ at fill
+ratios $C / K = B + \text{phase}$, we ran into a convincing false lead.
+
+The column permutation tables (covered next) establish that the steady-state integer baseline is
+$B = 6$. Yet plugging our newly recovered $K = 2^{32}$ and $B = 6$ into the 16 steady-state
+tables leaves a $6.1 \times 10^{-12}$ entropy residual in the 12th decimal place.
+
+At first glance, “left-edge truncation” looks like the obvious explanation: around $C / K
+\approx 6$, column 1 of the coupon matrix is not quite 100% saturated, and its probability of
+still being $0$ is roughly $5.3 \times 10^{-12}$, right on the order of the residual. Sure
+enough, keeping $K = 2^{32}$ fixed and pushing the working point out to $B = 32$ ($C / K = 32 +
+\text{phase}$) drops the entropy error to $10^{-15}$. Everything seemed to line up to the order
+of magnitude.
+
+Two controlled ablations quickly ruled that hypothesis out:
+
+Holding $B = 6$ fixed while switching from the $K = 2^{32}$ binomial model to the $K \to \infty$
+Poisson limit drops the error across all 16 steady-state tables to $\sim 10^{-14}$, right down
+to double-precision rounding noise.
+
+Holding $K = 2^{32}$ fixed while stepping $B = 6, 7, 8$ gives maximum entropy errors of $6.1
+\times 10^{-12}$, $3.1 \times 10^{-12}$, and $1.5 \times 10^{-12}$, halving with every $+1$ step
+in $B$.
+
+Why does it halve every time? Incrementing $B$ by $1$ shifts the 8-bit sliding window one column
+to the right, where the binomial correction relative to the Poisson limit decays as $1 / (2K
+\cdot 2^j) \propto 2^{-B} / K$. Pushing $B$ to $32$ did nothing to left-edge truncation; it
+merely pushed the window out near column 29, shrinking the in-window finite-$K$ correction
+$2^{-29} / 2^{32} = 2^{-61}$ below f64 machine epsilon and inadvertently faking the $K \to
+\infty$ Poisson limit with deep columns.
+
+How much effect can the left edge actually have? Even though the generator solves for $\lambda$
+using the expectation over all 128 columns before computing window probabilities (so column 1
+does enter indirectly through $\lambda$), the shift identity bounds its magnitude cleanly. For
+the infinite-column Poisson expectation $f(\lambda)$, doubling $\lambda$ shifts the series index
+by one and adds a single leading term $1 - \exp(-\lambda)$. For the truncated 128-column sum
+$f_{128}(\lambda) = E[C] / K$ evaluated by the code, cutting off at column 128 subtracts the
+right-edge tail term as well:
+
+$$
+
+f_{128}(2\lambda) = f_{128}(\lambda) + \left(1 - e^{-\lambda}\right) - \left(1 - e^{-\lambda /
+2^{128}}\right)
+
+$$
+
+In other words, incrementing $B$ by $1$ doubles $\lambda$ and shifts the window one column
+right, keeping in-window distributions nearly shift-invariant up to the left- and right-edge
+truncation terms. At $C / K = 6 + 1/32$ ($\lambda \approx 51.93$), the left-edge term
+$\exp(-\lambda)$ is roughly $2.8 \times 10^{-23}$ (a $\sim 2 \times 10^{-23}$ relative effect on
+$\lambda$), and the right-edge term $1 - \exp(-\lambda / 2^{128})$ is roughly $1.53 \times
+10^{-37}$. Both sit more than ten and twenty orders of magnitude below the $10^{-12}$ residual.
+The discrepancy came from finite $K$, not the left edge.
+
+This also draws a sharp identifiability boundary. On the 16 steady-state tables alone, under the
+test’s $3 \times 10^{-14}$ tolerance, both the Poisson limit for $6 \le B \le 84$ and the $K =
+2^{32}$ binomial model for $14 \le B \le 84$ match every entropy and average-length header
+within tolerance. They are not bit-identical (still differing by $\sim 10^{-14}$), only
+indistinguishable within double-precision arithmetic and that tolerance. Right at $B = 84$, the
+128-column right-edge term has already grown exponentially to $\sim 4.61 \times 10^{-14}$; by $B
+= 85$, table 7’s average-length error hits $3.11 \times 10^{-14}$ and breaks tolerance; further
+right, right-edge truncation takes over completely, reaching $7.4 \times 10^{-10}$ at $B = 100$.
+We chose the ”$B = 6$ Poisson limit” model because it shares the exact working point of the
+column permutations without inventing an arbitrary $B = 32$, though the static tables by
+themselves cannot rule out the equivalent finite-$K$ shifted interval.
+
+Column Permutations: A Rounding Trap at Phase 19/32
+
+In the steady-state regime, columns left of the sliding window are nearly all $1$, while columns
+to the right are nearly all $0$. The remaining 56 out-of-window columns therefore store only
+surprising bits, namely zeros left of the window or ones right of the window, encoded via column
+index deltas. Putting higher-probability surprising columns first keeps unary deltas short,
+which is what the 16 56-byte tables from generatePermutationsForSLIDING.ml accomplish.
+
+First, their indexing scheme:
+
+Let the window offset be $\omega = \lfloor C / K - 2.375 \rfloor$. Physical 0-based column col
+maps to canonical index canon = (col + 56 - offset) % 64, putting right-side columns first and
+the $\omega$ left-side columns at the tail.
+
+The 56 canonical slots are ranked in descending order of surprising-bit probability.
+
+Each static array stores encode_perm[canon] = rank, rather than listing columns in sorted order.
+
+That layout alone pins down $B$: in the first six tables (phase indices 0..5), three trailing
+slots correspond to columns left of the window and get interleaved upward; in the last ten
+tables, that count jumps to four. Since $\omega$ steps from $B - 3$ to $B - 2$ at phase 3/8,
+jumping from 3 to 4 settles $B = 6$. Testing candidates confirms it directly: $B = 5, 6, 7$
+match $6, 16, 10$ tables out of 16, respectively. Unlike the byte tables, sweeping $K$ from
+$2^8$ to $\infty$ leaves all 16 permutation tables byte-for-byte identical: column permutations
+are completely insensitive to $K$.
+
+Once $B = 6$ is fixed, a subtle numerical trap waits in $p_0$, the probability that a column
+left of the window remains $0$. If you lazily compute 1.0 - q from the already-computed 1-bit
+probability $q$, both $B = 6$ and $B = 7$ match 15 out of 16 tables, missing just 4 entries in
+the single table for phase 19/32. At that phase ($\omega = 4$), look at the four trailing slots:
+
+Canonical Index canon Physical Column (1-based) Surprising Probability Rank
+
+49 62 $1.6630 \times 10^{-17}$ 53
+
+50 63 $8.3150 \times 10^{-18}$ 54
+
+51 64 $4.1575 \times 10^{-18}$ 55
+
+52 1 $2.2211 \times 10^{-17}$ 52
+
+Physical column 1 has surprising probability $p_0 = \exp(-\lambda / 2) \approx 2.22 \times
+10^{-17}$, strictly larger than column 62’s $1.66 \times 10^{-17}$. Sorted by descending
+probability, the trailing canonical sequence must be 48, 52, 49, 50, 51, putting [53, 54, 55,
+52] at slice encode_perm[49..=52]. Computing 1.0 - q instead pushes slot 52 to last place,
+yielding [52, 53, 54, 55].
+
+The root cause is floating-point cancellation. Although $2.22 \times 10^{-17}$ is easily
+representable in IEEE-754 f64 (nowhere near underflow), $q = 1 - p_0$ lands right below $1.0$,
+where adjacent doubles are spaced by $2^{-53}$. Under round-to-nearest-even, whenever $p_0 \le
+2^{-54} \approx 5.55 \times 10^{-17}$, $q$ rounds up to $1.0$, turning 1.0 - q into $0.0$ and
+wiping out $p_0$ completely before subtraction even happens.
+
+Evaluating the exponential directly (such as (-lambda / 2^j).exp() in Rust) avoids catastrophic
+cancellation and reproduces all 16 permutation tables bit-for-bit at $B = 6$. This single
+comparison simultaneously rules out $B = 7$ and 1.0 - q, though strictly speaking, it only
+proves Kevin’s generator did not use 1.0 - q, not the exact syntax he wrote.
+
+Degree-19 Polynomials and the Exponential Constant
+
+Next comes the ICON cardinality estimator in estimator.rs. Rather than running Newton’s method
+across all 128 columns at query time, Kevin designed a two-piece approximation:
+
+For $C \le 5.7K$ (tightened to $5.6K$ for lg_k $\ge 14$), evaluate a degree-19 polynomial
+preconditioned with a cubic leading factor
+
+Beyond that splice point, switch to an asymptotic exponential formula
+
+$$
+
+\hat{N}_{\text{poly}}(K, C) = C \left(1 + \frac{(C/K)^3}{66.774757}\right) \sum_{m=0}^{19}
+a_m(K) \left(\frac{C}{2K}\right)^m
+
+$$
+
+$$
+
+\hat{N}_{\text{exp}}(K, C) = 0.7940236163830469 \cdot K \cdot 2^{C/K}
+
+$$
+
+Factoring out $1 + (C / K)^3 / 66.774757$ keeps the polynomial’s target ratio within $[0.89,
+1.48]$, instead of letting $N / C$ expand more than $8\times$ over $[0, 6]$. Scaling the
+variable as $x = C / (2K)$ maps $[0, 6K]$ onto $[0, 3]$, keeping $x^{19}$ at $3^{19} \approx
+1.16 \times 10^9$ rather than $6^{19} \approx 6.09 \times 10^{14}$.
+
+Fitting Interval and Identifiability
+
+If runtime switches branches at $5.6K$ or $5.7K$, what domain were the 23 polynomials originally
+fitted over? Evaluating the checked-in polynomials past the runtime cutoff reveals a clear
+pattern:
+
+Every row holds relative error within $5 \times 10^{-7}$ all the way out to $C = 6K$, then
+diverges rapidly just past $6K$; by $6.25K$, errors jump to between $4 \times 10^{-6}$ and $1.3
+\times 10^{-4}$ across the board.
+
+For lg_k $= 4$ ($K = 16$), the cliff is razor-sharp: across $C = 2\text{..}96$, maximum relative
+error is $8.7 \times 10^{-8}$ (at $C = 95$), dips to $1.3 \times 10^{-8}$ at $C = 96$, and
+spikes two orders of magnitude to $2.2 \times 10^{-6}$ at $C = 97$.
+
+At larger $K$, however, a single integer step barely moves $C / K$, smoothing out any sharp
+break: at lg_k $= 8$, relative error at $C = 6K + 1$ is still $-6.6 \times 10^{-8}$, even
+slightly smaller than at $C = 6K$.
+
+Our confidence that fitting stopped right at $6K$ therefore relies on the coefficient regression
+below rather than error cliffs alone. Extending the fit slightly past the $5.6K / 5.7K$
+threshold makes intuitive sense as a buffer against Runge boundary oscillations, though no
+upstream note confirms that intent.
+
+Attempting to reconstruct the coefficients exposes a sharp identifiability boundary between
+small and large sketches:
+
+For lg_k $\le 7$ ($6K \le 768$ integer points), unweighted least squares on every integer point
+from $C = 1$ to $6K$ recovers all 20 coefficients within 0.07% to 1.4% of upstream values.
+Dropping $C = 1$ or shifting either endpoint by $1$ degrades coefficient agreement by $4\times$
+to $59\times$. While that strongly supports an all-integer $[1, 6K]$ grid, it still leaves
+details unpinned: relative-error weighting actually fits slightly closer at lg_k $= 4$, and the
+original solver details are lost.
+
+For lg_k $\ge 8$, both all-integer grids and boundary-weighted grids yield coefficients 14% to
+65% off from upstream, even while predicted values track the reference curve within $3 \times
+10^{-7}$ in-range and within $\max(2.5 \times 10^{-6},\, 1 / (80K))$ past the splice point.
+Recovering high-degree monomial coefficients from samples is severely ill-conditioned: the
+unscaled degree-19 Vandermonde matrix on $[1, 6K]$ has an $L_2$ condition number around
+$10^{17}$ ($1.19 \times 10^{17}$ at lg_k $= 4$), still hovering around $10^{14}$ after column
+normalization. Two coefficient vectors far apart in Euclidean space can produce virtually
+identical curves.
+
+Three Constants Behind the Exponential Branch
+
+The exponential constant and upstream test bounds used to look like pure empirical tuning. In
+reality, all three fall straight out of the Poisson model (derived in the appendix):
+
+Leading constant: Taking the Mellin transform of the infinite-column Poisson expectation and
+computing the residue at the double pole $s = 0$ yields $E[C] / K = \log_2 \lambda + \gamma /
+\ln 2 - 1/2 + \mathcal{P}(\log_2 \lambda) + R(\lambda)$, where $\mathcal{P}$ is 1-periodic and
+$R(\lambda) = \sum \exp(-2^r \lambda)$ drops below $2 \times 10^{-17}$ on the exponential branch
+($\lambda \ge 38.5$). Neglecting $\mathcal{P}$ and $R$ gives $\lambda \approx D \cdot 2^{C/K}$
+with closed form $D = \sqrt{2}\,e^{-\gamma} = 0.7940236163832829\dots$, differing from the
+hardcoded runtime constant only in the 13th decimal place by $\sim 2.36 \times 10^{-13}$.
+
+Part-per-million periodic ripple: The oscillatory series $\mathcal{P}$ arises from simple poles
+on the imaginary axis; its fundamental harmonic adds a periodic ripple of relative amplitude $a
+= 2\lvert\Gamma(2\pi i / \ln 2)\rvert \approx 1.0904 \times 10^{-6}$, setting the exact accuracy
+floor observed at large $K$.
+
+Why 1 / (80 * K) in upstream tests: Java’s IconEstimatorTest uses an error bound of max(2e-6,
+1.0 / (80 * k)). Finite-$K$ effects make the Poisson formula slightly overestimate cardinality,
+reaching peak relative bias $1 / (2K\lambda) \approx 1 / (82.6K)$ at the $C = 5.7K$ ($\lambda
+\approx 41.3$) splice point. Rounding $82.6$ down to $80$ covers that peak with roughly a 3%
+margin, though whether Kevin picked 80 this way is undocumented.
+
+Pinning Down the Trailing Digits
+
+That $2.36 \times 10^{-13}$ gap between $D$ and the runtime constant has a remarkably crisp
+mathematical explanation down to the last bit. Suppose $A$ was chosen so that $A \cdot K \cdot
+2^{C/K}$ has zero mean relative error over one period relative to the exact Poisson inverse. By
+the appendix derivation on period-mean relative error, $A$ must satisfy:
+
+$$
+
+\begin{aligned}
+
+A &= \frac{D}{\left\langle e^{(\ln 2)\mathcal{P}(t)} \right\rangle} \approx D \left(1 -
+\frac{a^2}{4}\right) \\
+
+&= D \left(1 - \left\lvert\Gamma\!\left(\frac{2\pi i}{\ln 2}\right)\right\rvert^2\right) =
+0.79402361638304686\dots
+
+\end{aligned}
+
+$$
+
+Replacing $\langle e^{(\ln 2)\mathcal{P}(t)} \rangle$ with the second-order expansion of the
+modified Bessel function $I_0(a)$ omits only $\sim 5 \times 10^{-26}$, far below double
+precision. Rounded to f64, this closed form matches 0.7940236163830469 bit-for-bit. Our unit
+test queries the production constant directly at runtime and verifies an exact match (and agrees
+within 2 ULPs against numerical harmonic integration over a full cycle). Still, the
+epistemological caveat holds: showing that an optimality criterion reproduces a constant
+bit-for-bit does not prove Kevin wrote that exact criterion.
+
+A Million Monte Carlo Trials and the Discrete Staircase Effect
+
+The remaining pieces are the four confidence-bound tables: ICON_{LOW,HIGH}_SIDE_DATA and
+HIP_{LOW,HIGH}_SIDE_DATA. Upstream comments note that they record empirical quantiles from $\sim
+10^6$ Monte Carlo trials per row at true cardinality $N = 1000K$: each cell stores $(10^4
+\sqrt{K} \cdot \varepsilon) / \kappa$ rounded to an integer, where $\varepsilon$ is the
+one-sided relative-error quantile corresponding to normal tail probability $\Phi(-\kappa)$.
+
+Stochastic tables cannot be reconstructed bit-for-bit like Huffman codes; they have to be
+checked statistically against independent simulations. Two practical hurdles arise immediately:
+how to run $10^6$ trials across lg_k = 4..=14 on a single machine, and why today’s numbers match
+Kevin’s original integers as closely as they do.
+
+Simulating individual insertions naively at lg_k $= 14$ ($K = 16384$) takes $1.6 \times 10^7$
+steps per trial ($1.6 \times 10^{13}$ iterations across $10^6$ trials), which is impractical on
+a single machine. Our fast simulator builds on the exponential-skip coupon process Kevin
+sketched in Appendix B of his paper: maintain just 64 empty-cell counters $m_j$, the running HIP
+accumulator, and processed element count. Note one essential catch: HIP values cannot be
+reconstructed from final column counts alone, because HIP is strictly path-dependent on
+discovery order. As a minimal counterexample at $K = 16$, hitting column 1 and then column 2
+yields 2.0323, whereas hitting column 2 and then column 1 yields 2.0159, even though the final
+column counts are identical. At each step, total new-cell probability is $p_{\text{hit}} = \sum
+m_j / (K \cdot 2^j)$, so waiting steps between hits follow an exact geometric distribution
+sampled via a single logarithm; on each hit, add $1 / p_{\text{hit}}$ to HIP and sample column
+$j$ proportionally to $m_j \cdot 2^{-j}$.
+
+One subtle implementation boundary also belongs on the record: the fast simulator assigns
+explicit weight $2^{-64}$ to physical column 64 (index 63) with initial kxp $= K$ absorbing the
+remaining tail mass, whereas sketch.rs folds all hashes with $\ge 63$ leading zeros into column
+64 (actual hit probability $2^{-63}$) while still deducting $2^{-64}$ from kxp and calling
+refresh_kxp every 8 shifts to limit floating-point drift. Ideal and sketch processes therefore
+match strictly only as long as column 64 goes unhit and refresh_kxp drift stays negligible.
+Across over $4 \times 10^{13}$ simulated insertions in our runs, expected column-64 hits total
+roughly $4.5 \times 10^{-6}$, making it irrelevant in practice. Skipping empty draws reduces
+per-trial cost from $O(N)$ to $O(C)$ (roughly $10K$ coupons at $N = 1000K$), cutting runtime by
+two orders of magnitude so all 11 rows ($10^6$ trials each in simA) finished in ~11 minutes
+across 14 threads.
+
+We also had to avoid a statistical pitfall. Because all six quantiles in a row ($-3\sigma$ to
+$+3\sigma$) come from the same $10^6$ trials, they are correlated; simply summing squared
+per-cell z-scores against a $\chi^2$ distribution is invalid. We saved full raw trial vectors
+$C$ and $\text{HIP} / N$ to disk across three runs:
+
+simA: $10^6$ trials per row across all 11 rows (lg_k = 4..=14)
+
+Real CpcSketch control: $10^6$ trials per row with MurmurHash3 across lg_k = 4..=7, with
+independent stream seeds per lg_k
+
+simB: a second independent seed of the fast simulator across lg_k = 4..=12 (9 rows)
+
+We estimated each row’s $6 \times 6$ quantile covariance matrix in two independent ways, using
+2,000 nonparametric Bootstrap resamples and Siddiqui’s order-statistic asymptotic variance
+formula, and formed joint Mahalanobis $T^2$ statistics across independent rows.
+
+Both sanity-check controls held cleanly and agreed closely between both covariance estimators:
+
+Same-simulator null control: Comparing simA vs. simB across all 54 shared degrees of freedom
+(lg_k = 4..=12) yields $T^2 = 62.58$ ($p = 0.198$) under Bootstrap covariance and $T^2 = 63.77$
+($p = 0.171$) analytically, showing textbook agreement between two independent $10^6$-trial
+batches.
+
+Real CpcSketch control: Comparing real sketches against simA over 24 DoF (lg_k = 4..=7) yields
+$T^2 = 36.72$ ($p = 0.047$) Bootstrap and $T^2 = 36.20$ ($p = 0.052$) analytic; comparing
+against the average of simA and simB gives $T^2 = 34.65$ ($p = 0.074$) and $T^2 = 33.96$ ($p =
+0.085$). Zero of the 24 cells exceeded $3\sigma$, and only one exceeded $2\sigma$, showing no
+sign of systematic bias.
+
+Comparing against Kevin’s checked-in tables revealed a clear divide between ICON and HIP:
+
+ICON tables: Across all 66 cells, simA reproduces 59 of Kevin’s integers verbatim, with every
+underlying float sitting inside the $\pm 0.5$ rounding interval. In simB, 51 of 54 shared cells
+match verbatim, with 49 exact matches overlapping across Upstream, simA, and simB.
+
+HIP tables: Under row independence, uniform $1/12$ rounding variance, and upstream trial-count
+covariance, Upstream vs. simA over 66 DoF yields $T^2 = 103.97$ ($p = 1.99 \times 10^{-3}$;
+analytic $T^2 = 102.27$, $p = 2.81 \times 10^{-3}$); Upstream vs. simB over 54 DoF yields $T^2 =
+73.46$ ($p = 0.040$; analytic $T^2 = 73.04$, $p = 0.043$); and Upstream vs. the average of simA
+and simB gives $T^2 = 87.29$ ($p = 2.77 \times 10^{-3}$; analytic $T^2 = 86.36$, $p = 3.39
+\times 10^{-3}$). Most of the signal concentrates in lg_k $= 7, 9, 11$: in simA their single-row
+$p$-values are $5.4 \times 10^{-3}$, $0.014$, and $9.5 \times 10^{-4}$, yielding Holm-adjusted
+$p$-values across 11 rows of $0.010$ (lg_k $= 11$), $0.054$ (lg_k $= 7$), and $0.13$ (lg_k $=
+9$), whereas in independent simB their single-row $p$-values are $0.092$, $0.066$, and $0.167$.
+So while a mild aggregate discrepancy exists, row-level evidence is too uneven to pin down those
+three rows conclusively. In absolute terms, the largest difference across all 66 cells is just
+$83.74$ table units (at lg_k $= 9$, $-3\sigma$), changing error factor $\varepsilon$ by at most
+1.49% and one-sided confidence width by roughly 1.61%. That shift is minor in practice, though
+we did not re-measure empirical coverage rates directly.
+
+Why do nearly 90% of stochastic ICON quantile cells match Kevin’s original integers down to the
+last digit? Because ICON depends solely on the integer coupon count $C$, confining estimates to
+discrete “stair steps”. In a million-trial batch, as long as a target quantile does not straddle
+an integer-$C$ transition and trigger sample interpolation — and inspecting all 66 target
+quantiles confirms none did — the sample quantile lands cleanly on a single integer $C$ step.
+Each $+1$ step in $C$ raises the scaled table entry by:
+
+$$
+
+\Delta_{\text{atom}}(C) = \frac{10^4 \sqrt{K}}{\kappa} \frac{\hat{N}(C)}{N} \left(2^{1/K} -
+1\right) \approx \frac{10^4 \ln 2}{\sqrt{K}\,\kappa}
+
+$$
+
+At lg_k $= 4$, $\kappa = 1$, adjacent steps sit roughly 1,733 units apart. Step widths vary
+slightly with $\hat{N}(C) / N$, yet whenever two independent Monte Carlo runs fall on the same
+integer $C$, their unrounded floats agree to the last bit and round to the same integer.
+Inverting the 7 mismatched cells shows that every upstream entry also sits within $\pm 0.5$ of
+an exact integer-$C$ step, just 1 to 3 counts away (5 cells differ by $1\,C$, and one cell each
+by $2\,C$ and $3\,C$). At lg_k $= 7$, $+1\sigma$, for example, our run hits $C = 1329$
+(6806.33), while Kevin’s 7458 rounds neighboring $C = 1330$ (7457.61). Streaming HIP, by
+contrast, spans a vastly denser set of values even at finite $N$, so independent runs never lock
+onto the same integers across years the way ICON does.
+
+To be clear, the million-trial Monte Carlo simulator and raw trial outputs were kept locally as
+an independent verification record rather than checked into the PR.
+
+What the Evidence Can and Cannot Prove: Six Open Questions
+
+The reconstructed generators, closed-form constants, and hardened tests have been merged
+upstream in PR-355.
+
+Writing those unit tests underscored an important engineering lesson: never write tautological
+tests. An earlier draft verified the asymptotic constant against a second hardcoded copy inside
+the test file, and checked confidence bounds only by testing whether they bracketed the point
+estimate. Simple mutation testing exposed both gaps immediately: changing the production
+constant to a coarse 0.794024 or zeroing out all 132 confidence-table entries still passed every
+test. We hardened the merged tests in two ways: the constant test calls production code directly
+to compare the runtime constant against the closed form, and the confidence-table test asserts
+strict monotonicity of interval width with kappa while stating its verification limits
+explicitly in comments. Today, all 23 Huffman tables and 16 permutation tables have bit-exact
+constructive tests, whereas the Monte Carlo confidence tables clearly document that unit tests
+do not verify empirical cell values or true coverage.
+
+When reverse-engineering legacy numerical code, the biggest trap is thinking, “all tests pass,
+so we recovered what the author wrote.” Proving a model reproduces the artifacts is not proving
+the author coded that model. Throughout code comments and this report, we drew a bright line
+between parameters uniquely pinned by data and equivalence classes that observations cannot tell
+apart, leaving six open questions for the community:
+
+Steady-state byte table model: Did Kevin’s script evaluate the Poisson limit directly, or a $K =
+2^{32}$ binomial model shifted out to $14 \le B \le 84$? Under f64 arithmetic and a $3 \times
+10^{-14}$ tolerance, both pass indistinguishably.
+
+Package-Merge tie-breaking: One 65-symbol merge hits an exact weight tie $P(62) = P(63) + P(64)
+= 2^{-63}$, yet leaf-first and package-first tie-breaking produce identical code lengths across
+all 23 tables.
+
+Origin of the cubic denominator: Why the leading cubic factor uses 66.774757 remains unexplained
+analytically or in upstream notes.
+
+Polynomial fitting grid and weights: An all-integer $[1, 6K]$ grid has strong ablation support
+for lg_k $\le 7$, though weighting details remain unpinned; for lg_k $\ge 8$, sampling grids are
+completely unidentifiable beneath $\sim 10^{17}$ condition numbers.
+
+Selection criterion for 0.7940236163830469: Zero period-mean relative error reproduces the
+constant down to the last bit, but whether Kevin explicitly solved that optimization problem
+cannot be confirmed.
+
+Mild HIP confidence-table scatter: Under row independence and continuous order-statistic
+approximations, our $10^6$-trial runs show a mild overall divergence concentrated in lg_k $= 7,
+9, 11$ (varying per-row strength; max cell diff $83.7$ units / 1.49% relative error-factor
+shift). Existing artifacts cannot separate historical sampling noise, batch details, and tiny
+implementation quirks; bit-exact reproduction would require the original PRNG and seed.
+
+When I first spotted those two orphaned ocamlopt lines while porting CpcSketch back in January,
+they looked like a dead end. After chasing 12th-decimal floating-point residuals, falsifying
+intuitive guesses with ablations, tracing poles on the complex plane, running million-trial
+Monte Carlo sweeps with full covariance matrices, and pinning down test boundaries with mutation
+testing, almost every piece of mathematics Kevin J. Lang built into production code without
+publishing in his paper has been reconstructed — and where exact reconstruction stops, we now
+know the exact boundary of what the artifacts can tell us.
+
+Appendix: Analytic Derivations
+
+First-Order Expansion of Finite-K Entropy Error
+
+In column $j$, letting $x = 1 / (K \cdot 2^j) \ll 1$, the log-survival probability in the
+finite-$K$ binomial model expands via Taylor series as:
+
+$$
+
+\ln(1 - q_{\text{bin}}) = N \ln(1 - x) = -N\left(x + \frac{x^2}{2} + O(x^3)\right) = -\frac{N}{K
+\cdot 2^j}\left(1 + \frac{1}{2K \cdot 2^j} + O(K^{-2})\right)
+
+$$
+
+Comparing this with the Poisson limit $\ln(1 - q_{\text{poi}}) = -\lambda / 2^j$, finite $K$
+multiplies each column exponent by a perturbation factor $1 + 1 / (2K \cdot 2^j)$. Since that
+factor decays as $2^{-j}$ across columns, tuning a single global scalar $\lambda$ cannot cancel
+deviations across all 8 window columns simultaneously, leaving residual perturbations $\delta
+q_j = O(2^{-j} / K)$ that shift Shannon entropy linearly in $1 / K$: $\Delta H = \alpha / K +
+O(K^{-2})$.
+
+Mellin Transform Derivation of the Leading Term and Periodic Ripple
+
+Taking the Mellin transform $f^*(s) = \int_0^\infty f(\lambda)\,\lambda^{s-1}\,d\lambda$ of the
+infinite-column expectation sum $f(\lambda) = \sum_{j \ge 1} (1 - e^{-\lambda / 2^j})$ in the
+fundamental strip $-1 < \operatorname{Re}(s) < 0$ using $\int_0^\infty (1 - e^{-x}) x^{s-1}\,dx
+= -\Gamma(s)$ (sanity-checking the sign at $s = -1/2$: a positive integrand matches
+$-\Gamma(-1/2) = 2\sqrt{\pi} > 0$) yields the transform and oscillatory Fourier series:
+
+$$
+
+f^*(s) = -\Gamma(s) \sum_{j=1}^{\infty} 2^{js} = -\Gamma(s) \frac{2^s}{1 - 2^s}
+
+$$
+
+$$
+
+\mathcal{P}(t) = -\frac{1}{\ln 2}\sum_{k \neq 0} \Gamma\!\left(\frac{2\pi i k}{\ln 2}\right)
+e^{-2\pi i k t}
+
+$$
+
+$$
+
+a = 2\left\lvert\Gamma\!\left(\frac{2\pi i}{\ln 2}\right)\right\rvert = 2\sqrt{\frac{\pi}{y
+\sinh(\pi y)}} \approx 1.0904 \times 10^{-6}, \quad y = \frac{2\pi}{\ln 2}
+
+$$
+
+Shifting the inversion contour rightward past all poles along $\operatorname{Re}(s) = 0$
+produces the large-$\lambda$ asymptotic expansion $f(\lambda) = \log_2 \lambda + \gamma / \ln 2
+- 1/2 + \mathcal{P}(\log_2 \lambda) + R(\lambda)$, where $R(\lambda) = \sum_{r \ge 0} \exp(-2^r
+\lambda) < 2 \times 10^{-17}$ on the exponential branch ($\lambda \ge 38.5$):
+
+Double pole at $s = 0$: Multiplying $\Gamma(s) = 1/s - \gamma + O(s)$ by $2^s / (1 - 2^s) = -1 /
+(s \ln 2) - 1/2 + O(s)$ yields the logarithmic leading term $\log_2 \lambda + \gamma / \ln 2 -
+1/2$. Equating this to $C / K$ gives $\lambda \approx \sqrt{2}\,e^{-\gamma} \cdot 2^{C/K}$.
+
+Simple poles at $s_k = 2\pi i k / \ln 2$: Nonzero integers $k \neq 0$ contribute the 1-periodic
+ripple $\mathcal{P}(t)$, dominated by its $k = \pm 1$ fundamental harmonic. Converting to
+relative amplitude in $\lambda$ (multiplying by $\ln 2$) yields $a \approx 1.0904 \times
+10^{-6}$.
+
+Period-Mean Relative Error and the Exponential Constant
+
+Dropping $R(\lambda)$ and writing $t = \log_2 \lambda$, inverting $C / K \approx \log_2 \lambda
++ \gamma / \ln 2 - 1/2 + \mathcal{P}(t)$ gives $\lambda \approx D \cdot 2^{C/K} e^{-(\ln
+2)\mathcal{P}(t)}$, so $A \cdot 2^{C/K}$ has relative error $(A / D) e^{(\ln 2)\mathcal{P}(t)} -
+1$. Setting its period mean to zero requires the harmonic mean $A = D / \langle e^{(\ln
+2)\mathcal{P}(t)} \rangle$.
+
+Representing the fundamental harmonic of $(\ln 2)\mathcal{P}(t)$ as $a \cos(2\pi t + \varphi)$
+(mean square $a^2 / 2$) integrates to the modified Bessel function $\langle e^{(\ln
+2)\mathcal{P}} \rangle \approx I_0(a) = 1 + a^2/4 + a^4/64 + \dots$, yielding $A \approx D(1 -
+a^2 / 4)$. Because $a^2 / 4 \approx 3 \times 10^{-13}$, $D / I_0(a)$ and $D(1 - a^2 / 4)$ differ
+by only $\sim 5 \times 10^{-26}$ (and higher harmonics are negligible). Moreover, averaging over
+$C / K$ gives the exact same result as averaging over $t$: in $d(C / K) = (1 +
+\mathcal{P}'(t))\,dt$, the derivative integral $\int_0^1 e^{(\ln 2)\mathcal{P}(t)}
+\mathcal{P}'(t)\,dt = 0$ vanishes identically over $[0, 1]$.
+
+Finite-K Overestimation at the Splice Point
+
+At fixed $C / K$, finite $K$ requires a slightly lower true density $\lambda$ than the
+infinite-$K$ limit, so the Poisson-derived exponential branch slightly overestimates cardinality
+near the splice point $C = 5.7K$. Plugging $\lambda_{\text{splice}} \approx 0.794 \times 2^{5.7}
+\approx 41.3$ into the first-order finite-$K$ correction gives the peak relative bias:
+
+$$
+
+\frac{\Delta \hat{N}}{N} \approx \frac{1}{2 \lambda_{\text{splice}} K} \approx \frac{1}{82.6 K}
+
+$$
+
+Asymptotic Relative Standard Errors of ICON and HIP
+
+For $\lambda \gg 1$, matrix cells are independent in the Poisson limit, so total coupon variance
+sums across columns as $\operatorname{Var}(C) \approx K \sum \exp(-\lambda / 2^j)\left(1 -
+\exp(-\lambda / 2^j)\right)$. Approximating the sum by a continuous integral over one dyadic
+decade yields a standard Frullani integral:
+
+$$
+
+\frac{\operatorname{Var}(C)}{K} \approx \frac{1}{\ln 2}\int_0^\infty \frac{e^{-u} -
+e^{-2u}}{u}\,du = 1 \implies \operatorname{sd}(C) \approx \sqrt{K}
+
+$$
+
+$$
+
+\operatorname{Var}(\hat{N}_{\text{HIP}}) \approx \int_0^N \left(\frac{1}{p} - 1\right) dn
+\approx \frac{\ln 2}{2} \frac{N^2}{K} \implies \operatorname{RSE}(\hat{N}_{\text{HIP}}) \approx
+\sqrt{\frac{\ln 2}{2}} \frac{1}{\sqrt{K}}
+
+$$
+
+ICON estimator: Propagating $\operatorname{sd}(C)$ through the exponential branch
+$\hat{N}_{\text{ICON}} \propto 2^{C/K}$ gives $\operatorname{RSE}(\hat{N}_{\text{ICON}}) \approx
+(\ln 2 / K)\operatorname{sd}(C) = \ln 2 / \sqrt{K}$, matching ICON_ERROR_CONSTANT $= \ln 2$ in
+source code.
+
+HIP estimator: At arrival density $\lambda = n / K$, a new item flips an empty cell with
+probability $p \approx 1 / (\lambda \ln 2)$. Integrating conditional step variance $(1 / p - 1)$
+from $0$ to $N$ yields $\operatorname{RSE}(\hat{N}_{\text{HIP}}) \approx \sqrt{(\ln 2) / 2} /
+\sqrt{K}$, whose constant evaluates to 0.5887050112577373 in source code.
+
+@chapter 30. What's New in PHP 8.6
+
+Source: https://www.php.net/releases/8.6/en.php · Site: php.net · Submitter: netol (Hacker News)
+· Submitted: 2026-11-19 09:27 UTC (Hacker News) · HN activity: 281 points · 128 comments ·
+Length: 1.9K words (~9 min read) · Language: en
+
+Released November 19, 2026
+
+Faster, Safer, More Powerful.
+
+PHP 8.6 is a major update of the PHP language, with new features including Partial Function
+Application, a new Duration class, a Polling API, and a new clamp() function
+
+Key Features in PHP 8.6
+
+More expressive code, stronger types, and scalable I/O.
+
+Partial Function Application
+
+Allows some of a function's arguments to be provided in advance, returning a Closure that
+accepts the rest.
+
+New \Time\Duration Class
+
+The Duration class represents elapsed time as measured by a stopwatch.
+
+Polling API
+
+Scalable I/O multiplexing using epoll, kqueue, and other native mechanisms, available to event
+loop libraries like ReactPHP and AMPHP.
+
+New clamp() Function
+
+Ensures that a given value (numeric or otherwise) falls within a specified range.
+
+New SortDirection Enum
+
+A standard, type-safe way to express sort order that can be shared across libraries.
+
+Readonly Property Defaults
+
+Allows readonly properties to declare default values, so fixed values no longer have to be
+assigned in the constructor.
+
+Partial Function Application
+
+Allows some of a function's arguments to be provided in advance, using ? and ... placeholders
+for the rest. The result is a Closure, and the function is only called once the remaining
+arguments are passed to it.
+
+$versions = ['8.4', '8.5', '8.6', '8.7', '9.0'];
+
+$supportsPfa = array_filter(
+
+$versions,
+
+fn ($version) => version_compare($version, '8.6', '>='),
+
+);
+
+$versions = ['8.4', '8.5', '8.6', '8.7', '9.0'];
+
+$supportsPfa = array_filter(
+
+$versions,
+
+version_compare(?, '8.6', '>='),
+
+);
+
+New \Time\Duration Class
+
+The Duration class represents elapsed time as measured by a stopwatch. Its representation is
+independent of any time and timezone and can represent a range of more than 250 years with
+nanosecond precision. This makes it well-suited to represent timeouts or benchmark timings in an
+expressive way.
+
+/**
+
+* All delays are in microseconds.
+
+*/
+
+function backoff(
+
+int $baseDelay,
+
+int $step,
+
+int $attempt,
+
+): void {
+
+$delay = $baseDelay + ($step * (2 ** $attempt));
+
+// Wait at most 30 seconds.
+
+usleep(min($delay, 30_000_000));
+
+}
+
+// 1 second base delay, plus 100 milliseconds
+
+// doubling with each attempt.
+
+backoff(1_000_000, 100_000, $attempt);
+
+use Time\Duration;
+
+function backoff(
+
+Duration $baseDelay,
+
+Duration $step,
+
+int $attempt,
+
+): void {
+
+$delay = $baseDelay->add($step->multiplyBy(2 ** $attempt));
+
+// Durations are comparable, so min() works directly.
+
+$delay = min($delay, Duration::fromSeconds(30));
+
+time_nanosleep($delay->seconds, $delay->nanoseconds);
+
+}
+
+backoff(
+
+Duration::fromSeconds(1),
+
+Duration::fromMilliseconds(100),
+
+$attempt,
+
+);
+
+// Preconfigure the delays using Partial Function Application.
+
+$waitBeforeRetry = backoff(
+
+Duration::fromSeconds(1),
+
+Duration::fromMilliseconds(100),
+
+attempt: ?,
+
+);
+
+$waitBeforeRetry($attempt);
+
+Polling API
+
+The new Io\Poll API efficiently monitors many streams at once using the best mechanism available
+on each platform (epoll, kqueue, event ports, or WSAPoll), without the scalability limits of
+stream_select(). It is designed as a common foundation that event loop libraries such as
+ReactPHP and AMPHP can build on.
+
+$server = stream_socket_server('tcp://0.0.0.0:8080');
+
+$clients = [];
+
+while (true) {
+
+$read = [$server, ...$clients];
+
+$write = $except = null;
+
+// Based on select(), which typically can't handle
+
+// more than 1024 connections
+
+stream_select($read, $write, $except, null);
+
+foreach ($read as $stream) {
+
+if ($stream === $server) {
+
+$clients[] = stream_socket_accept($server);
+
+continue;
+
+}
+
+$data = fread($stream, 8192);
+
+if ($data === '' || $data === false) {
+
+$key = array_search($stream, $clients, true);
+
+unset($clients[$key]);
+
+fclose($stream);
+
+} else {
+
+fwrite($stream, $data);
+
+}
+
+}
+
+}
+
+use Io\Poll\{Context, Event};
+
+$server = stream_socket_server('tcp://0.0.0.0:8080');
+
+// Automatically uses epoll, kqueue, event ports, or WSAPoll
+
+$poll = new Context();
+
+$poll->add(new StreamPollHandle($server), [Event::Read]);
+
+while (true) {
+
+foreach ($poll->wait() as $watcher) {
+
+$stream = $watcher->getHandle()->getStream();
+
+if ($stream === $server) {
+
+$client = stream_socket_accept($server);
+
+$poll->add(
+
+new StreamPollHandle($client),
+
+[Event::Read],
+
+);
+
+continue;
+
+}
+
+$data = fread($stream, 8192);
+
+if ($data === '' || $data === false) {
+
+$watcher->remove();
+
+fclose($stream);
+
+} else {
+
+fwrite($stream, $data);
+
+}
+
+}
+
+}
+
+Stream Error Handling
+
+Stream operations can now be configured to throw a StreamException or to fail silently instead
+of emitting warnings. Errors are reported as structured StreamError objects with a
+StreamErrorCode enum case, the wrapper name, and the affected path or URL, and can also be
+retrieved later with stream_last_errors() or passed to a custom error handler.
+
+$config = @file_get_contents('/etc/app/config.json');
+
+if ($config === false) {
+
+// Only an unstructured message string is available
+
+$error = error_get_last();
+
+log_error($error['message']);
+
+}
+
+$context = stream_context_create([
+
+'stream' => [
+
+'error_mode' => StreamErrorMode::Exception,
+
+],
+
+]);
+
+try {
+
+$config = file_get_contents(
+
+'/etc/app/config.json',
+
+context: $context,
+
+);
+
+} catch (StreamException $e) {
+
+foreach ($e->getErrors() as $error) {
+
+// $error->code is a StreamErrorCode enum case
+
+log_error(
+
+$error->code->name,
+
+$error->message,
+
+$error->wrapperName,
+
+);
+
+}
+
+}
+
+New clamp() Function
+
+Ensures that a given value (numeric or otherwise) falls within a specified range. Otherwise, the
+nearest boundary value is returned.
+
+var_dump(max(0, min(-10, 100)));
+
+// int(0)
+
+var_dump(max(0, min(50, 100)));
+
+// int(50)
+
+var_dump(max(0, min(110, 100)));
+
+// int(100)
+
+var_dump(clamp(-10, 0, 100));
+
+// int(0)
+
+var_dump(clamp(50, 0, 100));
+
+// int(50)
+
+var_dump(clamp(110, 0, 100));
+
+// int(100)
+
+// Any comparable value works with clamp(). This
+
+// includes the new Duration class.
+
+var_dump(clamp(
+
+\Time\Duration::fromSeconds(30),
+
+min: \Time\Duration::fromMinutes(1),
+
+max: \Time\Duration::fromMinutes(10),
+
+)->seconds);
+
+// int(60)
+
+New SortDirection Enum
+
+The SortDirection enum provides a shared, type-safe way to express sort order with its Ascending
+and Descending cases. Previously, every library had to define its own way of representing sort
+direction, resulting in a mix of incompatible integers, strings, booleans, and custom enums.
+Since SortDirection is built into PHP, libraries can accept it in their public APIs without
+needing adapter code.
+
+Learn more about this feature in The PHP Foundation’s blog.
+
+class QueryBuilder
+
+{
+
+private array $orderBy = [];
+
+public function orderBy(
+
+string $column,
+
+int $direction = SORT_ASC,
+
+): static {
+
+$this->orderBy[] = $column . ' ' . match ($direction) {
+
+SORT_ASC => 'ASC',
+
+SORT_DESC => 'DESC',
+
+};
+
+return $this;
+
+}
+
+}
+
+$qb->orderBy('name', SORT_DESC);
+
+$qb->orderBy('name', SORT_STRING);
+
+// Accepted by the signature, then fails inside the method:
+
+// UnhandledMatchError: Unhandled match case 2
+
+class QueryBuilder
+
+{
+
+private array $orderBy = [];
+
+public function orderBy(
+
+string $column,
+
+SortDirection $direction = SortDirection::Ascending,
+
+): static {
+
+$this->orderBy[] = $column . ' ' . match ($direction) {
+
+SortDirection::Ascending => 'ASC',
+
+SortDirection::Descending => 'DESC',
+
+};
+
+return $this;
+
+}
+
+}
+
+$qb->orderBy('name', SortDirection::Descending);
+
+$qb->orderBy('name', SORT_STRING);
+
+// TypeError: QueryBuilder::orderBy(): Argument #2 ($direction)
+
+// must be of type SortDirection, int given
+
+Function and method parameters can now have their own DocComments, which are available via the
+new ReflectionParameter::getDocComment() method. This allows each parameter to be documented
+right next to its declaration, without repeating its name and type in a @param tag.
+
+class DB
+
+{
+
+/**
+
+* Returns up to $limit items matching the $query.
+
+*
+
+* @param string $query Terms to search
+
+* @param int $limit Maximum number of results
+
+*/
+
+public function search(string $query, int $limit = 10): array
+
+{
+
+return [];
+
+}
+
+}
+
+// Parameter descriptions can only be extracted
+
+// by parsing the function's DocComment.
+
+class DB
+
+{
+
+/**
+
+* Returns up to $limit items matching the $query.
+
+*/
+
+public function search(
+
+/** Terms to search */
+
+string $query,
+
+/** Maximum number of results */
+
+int $limit = 10,
+
+): array {
+
+return [];
+
+}
+
+}
+
+var_dump(
+
+new ReflectionParameter([DB::class, 'search'], 'query')
+
+->getDocComment(),
+
+);
+
+// string(22) "/** Terms to search */"
+
+New ReflectionProperty::isReadable() and ReflectionProperty::isWritable() Methods
+
+With readonly properties, asymmetric visibility, and property hooks, checking whether a property
+is public is no longer enough to know whether it can be read or written. The new methods answer
+this directly for a given scope, and optionally for a specific object, taking into account
+visibility, initialization state, hooks, and magic methods.
+
+class NewsEntry
+
+{
+
+public string $title = 'PHP 8.6 released!';
+
+public private(set) string $slug = 'php-86-released';
+
+}
+
+$entry = new NewsEntry();
+
+foreach (['title', 'slug'] as $item) {
+
+$property = new ReflectionProperty(NewsEntry::class, $item);
+
+printf(
+
+"%s: isReadable=%s isWritable=%s\n",
+
+$item,
+
+$property->isReadable(null, $entry) ? 'yes' : 'no',
+
+$property->isWritable(null, $entry) ? 'yes' : 'no',
+
+);
+
+}
+
+// title: isReadable=yes isWritable=yes
+
+// slug: isReadable=yes isWritable=no
+
+Readonly Property Defaults
+
+Instance readonly properties, including those in readonly classes, can now declare a default
+value. This makes it simple to implement get-only interface properties with fixed values, which
+previously required assigning them in a constructor. The default counts as the property's
+initialization, so the constructor cannot overwrite it.
+
+interface Rule
+
+{
+
+public string $parser { get; }
+
+}
+
+final readonly class SlugRule implements Rule
+
+{
+
+public string $parser;
+
+public function __construct()
+
+{
+
+$this->parser = SlugParser::class;
+
+}
+
+}
+
+interface Rule
+
+{
+
+public string $parser { get; }
+
+}
+
+final readonly class SlugRule implements Rule
+
+{
+
+public string $parser = SlugParser::class;
+
+}
+
+Additional Features and Improvements
+
+The #[\Override] attribute can now be applied to class constants and enum cases.
+
+Enums can now implement the __debugInfo() magic method.
+
+Properties of objects stored in constants can now be modified directly, e.g.
+Config::DEFAULTS->timeout = 30.
+
+New Uri\Rfc3986\UriBuilder and Uri\WhatWg\UrlBuilder classes build URIs from their components,
+along with new methods for detecting URI and host types and a Uri\WhatWg\url_percent_encode()
+function.
+
+The Sodium extension adds post-quantum key encapsulation (X-Wing and ML-KEM-768), IP address
+encryption, and the SHAKE and TurboSHAKE extendable-output functions.
+
+TLS streams now support session resumption, external pre-shared keys, and TLS 1.3 early data
+(0-RTT).
+
+New mysqli::quote_string() method escapes a string and wraps it in quotes, matching
+PDO::quote().
+
+pack() and unpack() now accept the < and > endianness modifiers on integer and float format
+codes.
+
+JSON error messages now include the location of the error in the input.
+
+The new error_include_args INI setting consistently includes function arguments in error
+messages.
+
+New grapheme_strrev() function reverses strings by grapheme cluster, and the new
+IntlNumberRangeFormatter class formats ranges of numbers.
+
+New ZipArchive::openString() and ZipArchive::closeString() methods work with in-memory archives.
+
+Performance improvements include compiling array_map() with first-class callable or partial
+application callbacks into loops, faster printf() calls, caching of stateless closures, and
+faster JSON encoding.
+
+Deprecations and Backward Compatibility Breaks
+
+Using return inside a finally block is now deprecated, as it silently discards exceptions and
+overrides values returned from the try or catch block.
+
+Returning a value from __construct() or __destruct() is now deprecated, as is making them
+generators. Declaring a nullable return type for __debugInfo() is also deprecated.
+
+Using let or is as the name of a class, function, or constant is now deprecated. Using _ as a
+constant name, namespace as a class constant name, or readonly as a function name is also
+deprecated.
+
+The mbstring regular expression functions such as mb_ereg() and mb_split() have been deprecated,
+as the underlying Oniguruma library is no longer maintained. PCRE functions with the u modifier
+can be used instead.
+
+The is_double(), is_long(), is_integer(), and doubleval() aliases have been deprecated. Use
+is_float(), is_int(), and floatval() instead.
+
+spl_object_hash() has been deprecated in favor of spl_object_id(), and spl_classes() in favor of
+ReflectionExtension::getClassNames().
+
+Passing an object where an array is expected to array_walk(), array_walk_recursive(),
+http_build_query(), mb_convert_variables(), and compression functions and filters is now
+deprecated. Use get_object_vars() to convert the object first.
+
+strcoll() and the SORT_LOCALE_STRING sort flag have been deprecated. Use the Collator class from
+the intl extension instead.
+
+Passing a third argument to define() is now deprecated, as is calling is_a() or is_subclass_of()
+with a class name string when $allow_string is false.
+
+Using more than 16 filters in a php://filter URL without setting the filter.max_filter_count
+context option is now deprecated.
+
+Sessions are now more secure by default: session.use_strict_mode and session.cookie_httponly are
+enabled, and session.cookie_samesite is set to Lax.
+
+Custom session handlers that do not implement both create_sid() and validateId() are now
+deprecated.
+
+The metaphone(), mysqli_get_charset(), and mysqli_stmt_init() functions are now deprecated,
+along with the CSV methods of SplFileObject and the sorting, flag, and serialization methods of
+ArrayIterator.
+
+trim(), ltrim(), and rtrim() now also strip form feed (\f) characters by default.
+
+fclose(), file_put_contents(), and copy() now return false when flushing or closing the stream
+fails, instead of silently ignoring the failure.
+
+Many functions now throw a ValueError for out-of-range values, invalid flags, or strings
+containing NUL bytes, instead of silently truncating or ignoring them.
