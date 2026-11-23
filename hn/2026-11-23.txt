@@ -1,0 +1,2472 @@
+Hacker News Top 30 — 2026-11-23
+
+Generated on 2026-11-23 03:25 UTC
+
+1. Free alternative TV network built from the Internet Archive's forgotten videos
+
+Source: https://spelunkr.tv
+Site: spelunkr.tv
+Submitter: SockThief (Hacker News)
+Submitted: 2026-11-23 01:13 UTC (Hacker News)
+HN activity: 156 points · 21 comments
+Language: en
+
+No extractable content.
+
+--------------------------------------------------------------------------------
+
+2. Masullo on the Riemann Hypothesis
+
+Source: https://johncarlosbaez.wordpress.com/2026/11/22/masullo-on-the-riemann-hypothesis/
+Site: Azimuth
+Submitter: xiaoyu2006 (Hacker News)
+Published: 2026-11-22
+HN activity: 80 points · 12 comments
+Length: 2.0K words (~9 min read)
+Language: en
+
+On November 20, 2026, two attempts to prove the Riemann Hypothesis appeared. One, by Levent Alpöge working with Claude, exists mainly as 17 million lines of Lean code. The other, by Alessandro Masullo, is a 940-page human-written manuscript that Ravi Vakil posted on his blog:
+
+• Ravi Vakil, Hurried announcement: Alessandro Masullo GRH, Math 216 blog, November 20, 2026.
+
+• Alessandro Maria Masullo, The Music of the Primes, draft, November 20, 2026.
+
+While there’s been an enormous outpouring about the drama of this situation, so far it’s hard to find good simple accounts of Masullo’s paper. Let me try to fill this gap by sketching Masullo’s proof strategy in a very simplified way, along with some problems people have noted.
+
+Since I am not an expert on number theory, all this is very tentative and I could be making serious mistakes. Please let me know if you see some!
+
+If you also want a sketch of the Alpöge / Claude attempt, check out these:
+
+• Michael Rubinstein, The Alpöge-Claude proof of the Riemann hypothesis explained for the Riemann zeta function.
+
+• Jimmie Adriazola, An end-to-end reconstruction of the Alpöge–Claude route to the Riemann hypothesis.
+
+Zeros as poles
+
+Okay—here we go! The Riemann zeta function is
+
+for and it extends to a meromorphic function on the whole complex plane. The Riemann Hypothesis says that all its ‘nontrivial’ zeros have real part
+
+Masullo’s argument works with the zeta function’s ‘logarithmic derivative’, Taking the log of the product formula and differentiating gives
+
+where if is a power of a prime and otherwise. So the right side can be written as a sum over primes. On the other hand, a function’s logarithmic derivative has a simple pole at each zero of the function. Roughly speaking,
+
+where ranges over the zeros of the Riemann zeta function. This second formula is a sum over zeros.
+
+Setting these two expressions equal gives what number theorists call an ‘explicit formula’: an exact identity linking primes and zeros of the zeta function.
+
+This is what Masullo and others mean by “the music of the primes”: each zero contributes one oscillating wave to the distribution of primes. You can see my animations of this here:
+
+• John Baez, Riemann’s explicit formulas.
+
+In these terms, the Riemann Hypothesis says:
+
+has no poles with real part greater than except the one at
+
+Masullo’s strategy for proving this is to find a new formula for the logarithmic derivative of the Riemann zeta function, one that visibly has no poles to the left of the line It’s called a ‘trace formula’.
+
+The generalized Riemann hypothesis
+
+But wait! Neither Alpöge and Masullo are content to prove the Riemann hypothesis: they want to prove the generalized Riemann Hypothesis. For ordinary integers, this concerns the functions
+
+where is a ‘Dirichlet character’. This is a function on the natural numbers that is periodic with some period obeys
+
+for all vanishes on numbers that share a factor with and has its other values being roots of unity. The Riemann zeta function is the simplest case: here for all
+
+One version of the generalized Riemann Hypothesis says:
+
+every zero of with lies on the line
+
+This implies many results about primes in arithmetic progressions. For example, Hardy and Littlewood showed it implies that primes equal to 3 mod 4 are more common than primes 1 mod 4. They also showed it implies every odd number > 5 is a sum of three primes! (Helfgott found an alternative, more complicated proof in 2013.)
+
+But Masullo also wants more: he wants to prove the analogous statement for L-functions of general Hecke characters. These involve a choice of algebraic number field , which gives a ring of integers generalizing the usual integers. This further generalization implies a huge number of results in number theory, computational complexity, and so on.
+
+Okay—now back to trace formulas.
+
+Trace formulas
+
+To prove that a Hecke -function has no nontrivial zeros except on the line Masullo comes up with a new formula for its logarithm He claims it makes sense without poles all the way to the line This formula is an example of a ‘trace formula’.
+
+The simplest trace formula in the world is this: for a square matrix ,
+
+The left side is the sum of the eigenvalues of This is the ‘spectral side’ of the trace formula. The right side is the sum of the diagonal entries, the ‘geometric side’. They are equal, even though they are computed in different ways.
+
+For operators on infinite-dimensional spaces the same idea works, with care. The trace of an integral operator with kernel is the integral of over the diagonal. In the famous Selberg trace formula, the spectral side involves eigenvalues of the Laplacian on a hyperbolic surface, while the geometric side involves the lengths of closed geodesics. Believe it or not, closed geodesics behave a lot like primes! This analogy has inspired many attempts on the Riemann Hypothesis.
+
+In 1952, André Weil reformulated the explicit formula for primes and zeros in this spirit. He also showed that the generalized Riemann Hypothesis is equivalent to a certain functional, built from the explicit formula, being positive. This is called Weil’s positivity criterion.
+
+In the late 1990s, Alain Connes went further. He found an operator on a space built from the adeles of a number field whose trace formula is the explicit formula. In his words,
+
+This reduces the Riemann hypothesis to the validity of the trace formula….
+
+If you want to understand what Masullo is doing, I recommend this paper:
+
+• Alain Connes, Trace formula in noncommutative geometry and the zeros of the Riemann zeta function.
+
+Masullo works in the same setting as Connes, but with some key technical novelties. Very roughly:
+
+The space. Masullo works with functions on the idele class group of a number field This is a group that packages together all the ways of measuring the size of elements of : one for each prime of , and also one for each way of embedding in the real or complex numbers. Each test function on this group gives an operator by convolution. This operator acts on the space of ‘all’ complex functions on the idele class group modulo a subspace cleverly chosen to focus attention on the zeros of the Hecke L-function.
+
+The spectral side. The trace of is a sum over the zeros of the Hecke L-function. Each zero contributes the Mellin transform of evaluated at that zero. The Mellin transform is the multiplicative version of the Fourier transform:
+
+The geometric side. The same trace is an integral of a kernel over the diagonal. Most of Masullo’s 940 pages go into computing this integral by a new route. The kernel is split into pieces, one for each prime. For a test function supported on , a Poisson summation argument makes the contribution of each sufficiently large prime vanish. Only finitely many primes are left over. Their contributions are handled by a local version of a trace formula due to Connes.
+
+Weil’s criterion, which many earlier attempts in this tradition aimed at, plays no role. As Masullo puts it in section 1.4.6:
+
+Weil’s Positivity Criterion is not used.
+
+The boldface font is his.
+
+The punchline
+
+Now for the key move. Fix a complex number and consider the function
+
+Its Mellin transform is easy to compute:
+
+So when you plug into the trace formula, the spectral side becomes a sum of terms like , one for each zero This is exactly the sum over zeros that we saw in the formula for the logarithmic derivative, now for instead of Meanwhile, the prime-by-prime pieces of the geometric side produce terms like times powers of That is the sum over primes for So with this test function, the trace formula becomes the explicit formula for itself.
+
+If that were the whole story, nothing would be gained: that identity was already known! The claimed gain is this. Masullo's way of computing the geometric side gives an expression that is supposed to stay bounded, and hence holomorphic in , in a region where the naive sum over primes diverges. Specifically, it is supposed to stay holomorphic everywhere to the right of the line A holomorphic function has no poles. So would have no poles to the right of this line, and would have no zeros there. An equation relating to then rules out zeros to the left of All nontrivial zeros would lie on the line. That’s the generalized Riemann hypothesis!
+
+But—you guessed it—there is a technical wrinkle. The function jumps at , and it is not compactly supported. So it is not a legal test function for the trace formula. Masullo therefore approximates it by smooth, compactly supported functions, built from a cutoff that increases to the characteristic function of He then takes a limit. To pass to the limit, he needs the approximating expressions to be uniformly bounded on compact sets. Then a standard compactness theorem for holomorphic functions, Montel's theorem, gives a subsequence converging to a holomorphic limit.
+
+So the argument seems to have two hard parts. First, the trace formula itself, with Masullo’s new computation of the geometric side: this is what most of the 940 pages are devoted to. Second, the final limiting step: does the geometric side really stay under control as the cutoff approaches the jump at If either part fails, the proof fails.
+
+Some possible problems
+
+Vakil asked people to check Masullo’s argument. They did, and within hours problems were reported:
+
+A problem at the prime 2. An AI-assisted review organized by Eric Naslund tests one of the manuscript's theorems on a test function concentrated near the number 2. The theorem predicts the answer log 2. But the review argues that the limit used to compute it involves two conditions that no point can satisfy simultaneously, so the limit is 0.
+
+A functional analysis step. Participants in an online checking effort claim to have spotted other mistakes. For example, on page 444 Masullo extends some terminology for bases from the setting of ‘Schauder bases’, where the coordinate projections are uniformly bounded, to the more general ‘Markushevich bases’, where they need not be. He calls a basis ‘regular’ if its vectors stay a fixed distance away from zero, and adds that “in particular” the functionals extracting coordinates are then bounded. For Schauder bases this is true. For Markushevich bases it’s apparently false. Supposedly this false claim is used later in the manuscript. Maybe the specific bases Masullo uses have the needed bound for other reasons.
+
+These objections may turn out to be fixable or mistaken. And remember, the whole paper is openly a draft. For example, Chapter 13, where the generalized Riemann hypothesis should finally be deduced, contains only placeholders where the theorem should be! Brian Conrad, who has been reading the manuscript for months, told Scientific American it is undergoing major revision. The original plan was for Masullo to spend a year polishing the text with Conrad before any announcement. Alpöge's claim forced a hasty release.
+
+Why it’s interesting anyway
+
+Even if Masullo's argument fails, it's worth understanding. It tries to carry out a well-known strategy: realize the zeros as the spectrum of an operator, realize the primes as the "closed orbits" on the other side of a trace formula, and read off the generalized Riemann hypothesis from that duality. It is quite unlike Alpöge's argument, which transplants Stepanov’s proof from finite fields to number fields and uses heavy machinery from automorphic forms. So even if one of these proofs turns out to be right, it won't make the other one redundant.
+
+And if Masullo's argument can't be saved, we will learn exactly where this particular version of the trace-formula dream breaks down. That is what happens to most attempts on the Riemann Hypothesis. This one gets to happen in the glare of public view, at high speed.
+
+This entry was posted on Sunday, November 22nd, 2026 at 12:47 am and is filed under mathematics. You can follow any responses to this entry through the RSS 2.0 feed. You can leave a response, or trackback from your own site.
+
+Post navigation « Previous Post
+
+--------------------------------------------------------------------------------
+
+3. A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth
+
+Source: https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth
+Site: GPU Partner
+Author: GPU Partner
+Published: 2026-11-22
+HN activity: 290 points · 124 comments
+Length: 2.3K words (~10 min read)
+Language: en
+
+We have AI at home! Set up your own free personal ChatGPT on your PC with Unsloth and Inkling or Qwen. It's private, and the whole house can use it.
+
+With the launch of open-weight models like Qwen, cloud-based LLM providers seem like they're more of infrastructure or appliance businesses when it comes to most routine tasks that an AI model can handle.
+
+OpenAI and Anthropic have displayed a pattern of dropping model quality in the 'latest' version and controlling exactly what you're allowed to run on their models. Add to this ballooning costs and privacy concerns, and we get a pretty good case for moving away from this 'convenient' cloud experience.
+
+That's basically where I was too. I wanted to offload certain token-heavy research, data collection, or coding tasks to an AI model without staring at usage limits all day. So, as any reasonable human being would do, I decided to set up my own local AI: a Claude and ChatGPT replacement that runs at home on my own hardware.
+
+Since this was my first attempt, my primary focus was keeping it simple and hosting it on Windows. If you're a beginner, you can follow along to get one going on your home network too.
+
+Once you have the hardware sorted, it takes about 10-15 minutes (excluding download times).
+
+The short version
+
+Install Unsloth Desktop, download a quantized AI model that fits your GPU's VRAM, set your context size, and turn on LAN access so everyone at home can use it.
+
+What Do You Need to Run a Local AI at Home?
+
+Not much (other than the hardware). Here's a short list:
+
+A Windows PC with a graphics card (GPU). The more video memory (VRAM) it has, the bigger the model it can run. I'm using an RTX 5090 with 32GB VRAM for this setup.
+Unsloth Desktop. A free app that 'serves' the AI model to you through a chat interface. Get it from Unsloth.
+An AI model sized to fit your GPU. We'll pick one in the next section.
+
+That's it. No terminal commands, Python environments, or subscriptions required.
+
+Which AI Model Can Your GPU Run?
+
+It depends on how much VRAM your graphics card has. As a rough guide, 8-12GB of VRAM handles smaller 9B-12B models, while 32GB comfortably runs 27B-35B models with plenty of room for long conversations.
+
+On consumer-grade hardware, we'll need smaller models. The full-size Qwen model sits at around 56GB and won't really fit on a consumer graphics card unless you're running a Mac with unified memory. That's where quantization comes in.
+
+What Is Quantization?
+
+Quantization shrinks a model by compressing weights and moving to a lower precision. You basically trade some accuracy for a model that actually fits on your GPU and runs faster.
+
+The same photo stored at 8, 4 and 2 bits per pixel. A model's weights lose detail the same way going from Q8 to Q4 to Q2.
+
+If you're wondering whether this tradeoff is worth it, well, it depends. You'll find that certain types of workloads don't really care and give similar outputs, while others may be nearly unusable.
+
+Which Model Should You Run for Your VRAM?
+
+For this guide, we'll be going with Qwen3.8-27B with 4-bit quantization on my system with an RTX 5090. Going up a tier is an option thanks to its 32GB of VRAM, but I wanted to allow for a larger context window (how much of the conversation the model can keep in mind at once) rather than cramming in the largest model that fits.
+
+Qwen3.8-27B at each precision with a 128K context, from our VRAM calculator. At 4-bit, the model and the context fit a 32 GB card with room to spare.
+
+If you want to run a model of this caliber with excellent performance, a hilariously overpriced RTX 5090 (remember when $1,999 felt too high?) is unfortunately still not a terrible 'deal' these days. The other option is way more expensive enterprise-grade GPUs.
+
+If you're on a GPU with less VRAM, you can still get something very usable going right away. The table below gives you a rough idea of where you can start.
+
+Size
+
+VRAM
+
+Models to try
+
+Version (quant)
+
+Context size
+
+Cards at this size
+
+Small
+
+8-12 GB
+
+Qwen3.5-9B, Gemma 4 12B
+
+UD-Q4_K_S or Q4_K_M
+
+8K-16K
+
+RTX 5060 8GB, RTX 3060 12GB, RTX 5070 12GB
+
+Medium
+
+16 GB
+
+Qwen3-14B, gpt-oss-20b (MoE), Gemma 4 26B (MoE), Qwen3-Coder-30B (MoE), Qwen3.6-35B (MoE), Inkling 2 Mini (MoE)
+
+Q4_K_M or Q5_K_M
+
+16K-32K
+
+RTX 5060 Ti 16GB, RTX 5070 Ti, RTX 5080, RTX PRO 2000
+
+Large
+
+24 GB
+
+Gemma 4 31B, Qwen3.8-27B, Inkling 2 Mini
+
+UD-Q4_K_M or Q4_K_S
+
+16K-32K
+
+RTX 3090, RTX 4090, RX 7900 XTX, RTX PRO 4000
+
+Extra Large
+
+32 GB+
+
+Qwen3.8-27B, Inkling 2 Mini
+
+UD-Q4_K_XL or Q6_K
+
+64K-128K+
+
+RTX 5090 32GB, RTX PRO 4500 32GB, RTX PRO 5000 48GB, RTX PRO 6000 96GB
+
+Small
+
+VRAM
+
+8-12 GB
+Version (quant)
+
+UD-Q4_K_S or Q4_K_M
+Context size
+
+8K-16K
+
+Medium
+
+VRAM
+
+16 GB
+Version (quant)
+
+Q4_K_M or Q5_K_M
+Context size
+
+16K-32K
+
+Large
+
+VRAM
+
+24 GB
+Version (quant)
+
+UD-Q4_K_M or Q4_K_S
+Context size
+
+16K-32K
+
+Extra Large
+
+VRAM
+
+32 GB+
+Version (quant)
+
+UD-Q4_K_XL or Q6_K
+Context size
+
+64K-128K+
+
+Models marked MoE (mixture of experts) only run a few billion of their parameters for each token. They keep a decent speed on a smaller card with the rest held in system RAM, which is why a 35B model sits in the 16 GB row. On an RTX 5060 Ti 16GB, our calculator puts Qwen3.6-35B at about 47 tokens per second this way.
+
+Feel free to experiment with several models until you find one that fits your needs. You can also use GPUPartner's VRAM Calculator to get an estimate.
+
+Can You Run Inkling 2 on an RTX 5090?
+
+Inkling 2 Mini, yes. Inkling 2 Small, no.
+
+Inkling 2 Mini is the newest model in this size class. Thinking Machines Lab released it on November 17, 2026: 26.4B parameters, Apache 2.0, vision support and a 1M-token context. Unsloth's recommended file, UD-Q4_K_XL, is 17.6 GB. That is within 0.1 GB of the Qwen3.8-27B file in this guide, so it sits on a 32GB card the same way and leaves about 14GB for context.
+
+Nothing else in this guide changes. Update Unsloth Desktop first, because Inkling 2 needs a recent build, then search for Inkling 2 Mini in the same drop-down in Step 2.
+
+Inkling 2 Mini
+
+Memory needed
+
+Fits entirely on
+
+2-bit
+
+10-11 GB
+
+12 GB card
+
+3-bit
+
+13-15 GB
+
+16 GB card
+
+4-bit (recommended)
+
+17-18 GB
+
+24 GB card
+
+8-bit (lossless)
+
+24 GB
+
+32 GB card
+
+2-bit
+
+Memory needed
+
+10-11 GB
+Fits entirely on
+
+12 GB card
+
+3-bit
+
+Memory needed
+
+13-15 GB
+Fits entirely on
+
+16 GB card
+
+4-bit (recommended)
+
+Memory needed
+
+17-18 GB
+Fits entirely on
+
+24 GB card
+
+8-bit (lossless)
+
+Memory needed
+
+24 GB
+Fits entirely on
+
+32 GB card
+
+Those figures are Unsloth's. They count RAM and VRAM together and cover the model alone, so a long context needs more. Inkling 2 Mini is a mixture-of-experts model with 5.4B parameters active, so the 4-bit file also runs on a 16 GB card with the remainder in system RAM, a little slower.
+
+Inkling 2 Small is small in name only. It is a 594B model, and the smallest file Unsloth publishes is 171.7 GB. That is unified-memory territory: a 256GB Mac Studio or a DGX Station, not a graphics card.
+
+Can You Run a Local AI on a Mac?
+
+Yes. You'll find good alternatives in Apple's Mac lineup thanks to its unified memory. Macs are pretty good at running larger models, even if they don't offer the best performance. Just make sure you grab the MLX flavor that is custom-built for Apple Silicon.
+
+The same trade applies to unified-memory PCs like the MSI PRO MAX EDGE AI+ 11M and NVIDIA's DGX Spark.
+
+How Do You Set Up a Local AI with Unsloth Desktop?
+
+It takes three steps: install Unsloth Desktop, download your model, and set the context size. I'll go over these steps in more detail below so you can follow along.
+
+Step 1: Install Unsloth Desktop
+
+First, we'll need a solution that 'serves' the AI model to you. My pursuit of simplicity narrowed my choices down to LM Studio or Unsloth Desktop. Both abstract away a ton of terminal commands and handle Python environments and dependencies behind a nice, simple UI, which makes them excellent picks for a first home setup.
+
+I landed on Unsloth Desktop mostly because, well, I liked the name better. Also, it didn't try to push the very thing I was trying to escape when I opened its website: a subscription.
+
+The community seems to like it overall too, so that's another point in its favor.
+
+Once you've clicked through the installer and launched Unsloth, you'll see a window like this one.
+
+Unsloth Desktop on first launch, before any model is loaded.
+
+Step 2: Download a Quantized Model
+
+On the top left of this main window, you can pick the model that you want to use from the drop down. We'll be using Qwen3.8-27B.
+
+The model picker. Qwen3.8-27B is first on the Recommended list.
+
+You should see a submenu like the one below when you click on a model. I'll be using Unsloth's UD-Q4_K_XL version. The M and S versions are smaller, but the XL version behaves much closer to the full-size model without filling up our VRAM, so it seemed like a good pick for my GPU.
+
+Every quantization of Qwen3.8-27B with its download size. The gear next to the downloaded one holds the context setting.
+
+Step 3: Set the Context Size
+
+Once the download completes, you should see a gear icon to the right of the model as shown in the screenshot above. Here, you can set your context size manually or leave it on Auto if you aren't sure how much you need.
+
+I'll be setting mine to 128K (unquantized) and might reassess after I've run the model through a few of my routine tasks for a few weeks. Again, you can use this VRAM calculator to help you with these numbers for your specific GPU.
+
+At this point, our first local AI is up and running, and you can start chatting with it right inside Unsloth.
+
+Remember, your mileage may vary depending on your setup.
+
+How Do You Share a Local AI Across Your Home Network?
+
+Short answer: Unsloth Desktop has LAN sharing built in. Set a Remote password, start LAN access, and share the address it gives you with anyone on your home network.
+
+Once Unsloth Desktop is set up with a model, you might want to give family members or friends access too. For now, we'll only serve it over our local network, so my family can use it without needing physical access to this PC.
+
+Head into Unsloth Desktop settings (gear icon on bottom left), and look for the 'Remote & LAN' tab.
+
+Settings, Remote & LAN. LAN access is the second card. The Remote access card above it is for a later part.
+
+Most of this section will be greyed out until you set a Remote password. Once you've set a password, you'll see a 'Start' button for LAN access. Click that and you should see an address that anyone on your home network can open in a browser to use a local AI model within a chat interface. They'll sign in as 'unsloth' with the Remote password you set.
+
+Just keep in mind that the PC needs to stay on with Unsloth running for anyone to reach it.
+
+Can You Access Your Local AI Across the Internet? Soon™
+
+Not with this setup alone. Everything so far is limited to your local home network.
+
+If you just need a chat interface like ChatGPT, Gemini, etc. to work within your home network, you're basically done at this point! You and anyone on your network can start talking to an AI model hosted on your machine right away.
+
+In the next parts, we'll cover performance, tunneling, as well as setting up an agent that runs locally and uses only the web tools you allow it to use. This will let you automate more complex tasks like coding, research, and so much more without being tied to a subscription or usage limits and censorship.
+
+As always, my focus remains simplicity that allows my family to use it without too much guidance or help.
+
+PS. If you have any recommendations for agentic harnesses or even models to try, feel free to let me know and I'll give them a go!
+
+Sources
+
+Source
+
+Details
+
+Unsloth Desktop documentation
+
+Free, open-source app for macOS, Windows and Linux; runs GGUF and MLX models
+
+Unsloth Desktop: LAN access
+
+Remote & LAN settings, LAN access start and port behaviour
+
+Qwen3.8-27B model card
+
+Official 16-bit weights (~56 GB) and parameter count
+
+Unsloth Qwen3.8-27B GGUF
+
+Quantized files and sizes, including UD-Q4_K_XL (~18 GB)
+
+Unsloth: Inkling 2 Mini run-locally guide
+
+26.4B parameters, Apache 2.0, 1M context, UD-Q4_K_XL at 17.6 GB, memory by precision
+
+Unsloth: Inkling 2 Small run-locally guide
+
+594B parameters, smallest file 171.7 GB
+
+Thinking Machines Lab: Inkling-2-Mini model card
+
+Official weights, released November 17, 2026
+
+NVIDIA GeForce RTX 5090
+
+32 GB GDDR7 consumer GPU used for this build
+
+Details
+
+Free, open-source app for macOS, Windows and Linux; runs GGUF and MLX models
+
+Details
+
+Remote & LAN settings, LAN access start and port behaviour
+
+Details
+
+Official 16-bit weights (~56 GB) and parameter count
+
+Details
+
+Quantized files and sizes, including UD-Q4_K_XL (~18 GB)
+
+Details
+
+26.4B parameters, Apache 2.0, 1M context, UD-Q4_K_XL at 17.6 GB, memory by precision
+
+Details
+
+594B parameters, smallest file 171.7 GB
+
+Details
+
+Official weights, released November 17, 2026
+
+Details
+
+32 GB GDDR7 consumer GPU used for this build
+
+--------------------------------------------------------------------------------
+
+4. The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife
+
+Source: https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife
+Site: Audubon
+Author: Nicholas Lund
+Published: 2026-11-19
+HN activity: 388 points · 189 comments
+Length: 1.8K words (~8 min read)
+Language: en
+
+From Roseate Spoonbills in the Grassrivers to gulls over Vice Beach, here's what it takes to find Leonida’s birds, how the spotting mechanics work, and what Rockstar’s artists got right.
+Still: Rockstar Games
+
+I finished collecting the bricks of cocaine and landed my bullet-ridden seaplane at the dock. It was time for birdwatching.
+
+A few minutes after midnight on Thursday morning, I joined millions of other gamers for the release of Grand Theft Auto VI, the latest in the smash video game series from Rockstar Games. The new installment is already a worldwide sensation, earning more than $1.8 billion in revenue the day it was released.
+
+Grand Theft Auto, or GTA, games are famous for their “open worlds,” which allow players to explore massive, intricately detailed versions of America. Much of that exploration is focused on mayhem and chaos: The story missions usher players through criminal underworlds, and players are at any time free to steal cars, rob stores and pedestrians, and initiate anarchy.
+
+But GTA 6 has more going on than just criminality—it’s also a world filled with wildlife. Previous GTA games were set in fictionalized versions of New York City and Hollywood, but the new one returns to Vice City, its version of Miami, which was also the setting for 2002’s installment. Unlike that game, however, GTA 6’s South Florida is complete with dozens of species of birds, reptiles, amphibians, fish, mammals, and other creatures. The in-game Progress menu tracks all kinds of items to find, including 338 vehicles, 205 weapons, and, of primary interest to me, at least 60 bird species.
+
+I made it my mission to find them all as quickly as possible.
+
+(Side note: Pre-release marketing for GTA 6 touted 62 bird species, but the official birds Progress screen only lists 60, with a handful of others listed on the hunting screen.)
+
+I am one hour in and I’ve found 16/60 birds https://t.co/81x42O1BuY
+
+— The Birdist (@TheBirdist) November 19, 2026
+
+You begin the game as Jason, a low-level criminal working to raise money to support his young family. You’re equipped with zoom binoculars before the very first mission—tracking drug runners through a swamp and escaping with the seaplane—and I used them immediately, stopping mid-lurk to scan some Double-crested Cormorants on a dock. (Distracted from the job at hand to look at birds—just like real life!) They looked like Double-crested Cormorants!
+
+After the first mission the player is free to explore the entirety of the map, stealing cars, robbing stores, or just birding wherever they want. The game makes birding easy: Looking at any bird through the in-game binoculars gives players the option to hold a button to “study” it, thereby adding it to the Progress menu. Simply standing on the back deck of Jason’s first safehouse yields a bunch of species like Brown Pelican and Laughing Gull. It’s just like being in South Florida!
+
+I found a few more species right in Jason’s backyard, including American Crow, House Sparrow, and South Florida-appropriate Monk Parakeets.
+
+Looking south from the back deck, I spotted another bird perched on an adjacent dock, with a few people gathered at the end. Looking through my binoculars I spotted my first Herring Gull—and noticed that the people, a woman and three men, were fully and visibly naked. Jason apparently lives next to a nudist resort. It’s just like being in South Florida!
+
+Two down, 58 to go. I found a few more species right in Jason’s backyard, including American Crow, House Sparrow, and South Florida-appropriate Monk Parakeets, before venturing out into the huge map. My strategy for finding birds in GTA 6 was the same as finding birds in real life: look in as many habitats as I could find. I started by “borrowing” a fanboat off a nearby dock and heading back to the swampy areas near the seaplane mission. There were tons of birds across the open water and in the marsh: Caspian Terns, Mottled Ducks, Sanderlings, Spotted Sandpipers, Great Blue Herons, Glossy and White Ibis, and … flocks of Whooping Cranes?
+
+incredibly healthy populations of critically-endangered Whooping Cranes across Vice City. Huge if true. https://t.co/doe6oMOvBX
+
+— The Birdist (@TheBirdist) November 19, 2026
+
+In fact, I found a number of avian inaccuracies in just my first few hours of playtime. Certain species like Whooping Crane and Red-cockaded Woodpecker are common throughout the map, despite being endangered and threatened, respectively, in real life. Golden Eagles are extremely rare in Florida, but I found one soaring over the Mt. Kalaga area (mountains, one may point out, aren’t found in Florida either). Some species have confusing naming quirks—the chickadee is Black-capped instead of Carolina, and there’s a “New World Oriole” instead of a Baltimore Oriole—but those changes are likely due to the fact that Carolina and Baltimore don’t exist in the GTA universe.
+
+
+Though some of the inaccuracies may feel like a letdown in a game that is being hailed as the Greatest of All Time, I think it’s important to remember that it’s also game where you can get a ride from a dog driving a jet ski. Grand Theft Auto games are meant to be fun, not science. Plus, despite some of the misfires, the avifauna feels well thought-out. The map is true to the ecological boundaries of South Florida, with herons, gulls, and other waterbirds in the south while birds like Red-bellied Woodpecker, Wood Stork, and American Robin are found farther north. Birders know that certain exotic species have made their home in tropical South Florida, including Spot-breasted Oriole and Red Junglefowl, both in the game.
+
+The game doesn’t tell you what species to look for, so you’ll need to cover a lot of ground to find everything.
+
+That geographic fidelity is the main tip for anyone looking to check off all the game’s birds: Find their habitat. The game doesn’t tell you what species to look for, so you’ll need to cover a lot of ground to find everything. Wading birds, shorebirds, and seabirds are common in the southern coastal part of the map. A number of smaller, open-country or forest birds are found up north. Owls come out at night. Birds in zoos and domestic farmyard birds count towards the 60, too, so don’t overlook those areas.
+
+Wild Boar roadkill. It’s just like birding in Florida! https://t.co/gT84IticOK
+
+— The Birdist (@TheBirdist) November 19, 2026
+
+The most accurate aspect is the actual landscape. Having birded extensively across South Florida myself, the habitats are immediately recognizable, from the pebbly mangrove beaches at the Keys to the grassy swamps further north. The setting feels absolutely real, from the fonts on the roadside fruit stands to the roadkill alongside the highways. (I found dead wild boar and dead deer by the side of the road, and a Turkey Vulture somehow flew into a building I was in and died at my feet.)
+
+So, if you’re up for the kind of funhouse-mirror version of Florida that the game presents, you can have a blast, and adding birdwatching into the insane free-for-all makes for some delightful moments. This guy just wanted to look at a gull but ended up chucking a woman off a pier. I’ve made myself laugh out loud by screeching to a halt in the middle of busy highways or intersections and jumping out of my car to look for birds while motorist behind me scream and swear. I love it.
+
+easily my favorite thing to do so far is just screech to a halt in the middle of a busy intersection and start birding https://t.co/QsDOLmNfYq
+
+— The Birdist (@TheBirdist) November 19, 2026
+
+As I was dodging dirt-biking rednecks to look for species in a northerly forest, I couldn’t help but compare birding in GTA 6 to birding in Red Dead Redemption 2 (RDR2), the latest installment in Rockstar’s other huge franchise. Birds and birding are presented quite similarly in both games, including the binocular “study” mechanic and many of the same species, but the experiences are totally different. RDR2 was set in the late 1800s, and players rode on horseback or locomotive through a comparatively wide-open and untrammeled version of America. There was mayhem in that game, too—outlaw gangs and marauders—but there were many peaceful moments, too, when a player could look out across wild landscape with nothing but nature as a soundtrack.
+
+It is, I have to admit, a realistic depiction of birding in South Florida.
+
+Not so in GTA 6. There’s plenty of birdsong on the soundtrack, but it competes with an endless racket of car radios, revving engines, swearing pedestrians, and blaring horns. There’s garbage almost everywhere, lapping the shorelines and blowing along the streets. There seems to be no inch of landscape in GTA 6 that hasn’t been lessened by the touch of humans. It is, I have to admit, a realistic depiction of birding in South Florida.
+
+Birders working to fill out their GTA VI wildlife checklists should know something I just found out: THERE’S A ZOO https://t.co/2xN0joPKcR
+
+— The Birdist (@TheBirdist) November 20, 2026
+
+Though GTA 6 provides what feels the most accurate version of modern birding ever put to screen, obsessing over the realism misses the point of having fun. Birders can, and should, visit the real South Florida to find the actual birds depicted in the game (and many more), but they can’t do it while also jumping over broken highway bridges on a stolen motorcycle. Birding is a bonus in GTA 6; mayhem is the draw.
+
+I played for two hours after midnight, then about six straight hours Thursday before having to call it quits to write this column. In that time I found 50 of the 60 species listed in the “birds” compendium. I jumped back in this morning before work and found a huge chunk of species at a zoo (makes sense!) and on a farm, then found the 60th and final, an American Barn Owl, on a water tank in a town in the north of the map. Success!
+
+The biggest thing I can confirm is that all 60 birds on this list are available immediately, without needing any story progression. In Red Dead Redemption 2, some bird species were only found in Guarma, only accessible later in the game
+
+— The Birdist (@TheBirdist) November 20, 2026
+
+
+I felt a wave of satisfaction, and while I’m not certain if I was the first one to find them all, when I posted about it, a Rockstar designer replied with, “History!” I’d met my goal, and celebrated in a way that only Grand Theft Auto games allow: by driving my car full speed off a cliff into the ocean.
+
+--------------------------------------------------------------------------------
+
+5. Cathedral floor emerges in Sudan, revealing one of the biggest medieval churches
+
+Source: https://apnews.com/article/sudan-antiquities-nubia-cathedral-1b16f67da881ee5592de4481ee55c527
+Site: AP News
+Author: Samy Magdy
+Published: 2026-11-16
+HN activity: 134 points · 14 comments
+Length: 336 words (~2 min read)
+Language: en
+
+Updated [hour]:[minute] [AMPM] [timezone], [monthFull] [day], [year]
+
+CAIRO (AP) — Archaeologists have unearthed the original floor of a monumental medieval cathedral in northern Sudan that could be bigger than the White House, revealing the scale and architectural significance of one of Nubia’s most important Christian buildings.
+
+A Polish-Sudanese mission earlier this month uncovered a staircase with 11-meter (36-foot) high walls that led them to the original floor level of the Great Church of Jesus, probably the largest church in medieval Nubia, in Sudan’s ancient city of Old Dongola.
+
+The church was first found in 2021, but much of it remains buried, with the staircase the only area where archaeologists managed to reach the floor.
+
+“This was a building larger than the famous White House … and we are planning to excavate it,” said Artur Obłuski, head of the Sudanese-Polish archaeological mission.
+
+He said it was the largest and most important church in medieval Makuria, one of three kingdoms that emerged along the middle reaches of the Nile River following the arrival of Christian missionaries in the sixth century. The church is in Old Dongola on the eastern bank of the Nile, about 160 kilometers (100 miles) southeast of modern-day Dongola. The city is known for its numerous ancient churches.
+
+He likened the church to Hagia Sophia in Istanbul, built by the Byzantine Emperor Justinian in 537, saying that the Great Church of Jesus played a similar role in medieval Nubia and northeastern Africa through its spatial planning and construction techniques.
+
+“In the history of architecture, certain buildings emerge that, to use a modern term, become trendsetters. Hagia Sophia in Constantinople, modern-day Istanbul, is certainly one such example. The Great Church of Jesus appears to be a natural candidate for such a role in Nubia, and perhaps even in this part of Africa,” Obłuski said.
+
+Archaeologists estimated that the church measured about 47 metres (154 feet) wide and 57 metres (187 feet) long, Obłuski, who is also the director of the Polish Center of Mediterranean Archaeology, said.
+
+--------------------------------------------------------------------------------
+
+6. GL.iNet Security Notice 2026-11-20
+
+Source: https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20
+Site: gl-inet.com
+Submitter: gregsadetsky (Hacker News)
+Submitted: 2026-11-22 23:06 UTC (Hacker News)
+HN activity: 118 points · 50 comments
+
+Scrape failed: http 403
+
+--------------------------------------------------------------------------------
+
+7. A miniature San Francisco with live buses, planes and boats
+
+Source: https://smallsf.com/
+Site: Small SF
+Submitter: dutilh (Hacker News)
+Submitted: 2026-11-22 20:33 UTC (Hacker News)
+HN activity: 170 points · 76 comments
+Length: 6 words (~1 min read)
+Language: en
+
+Map data ©Google · © OpenStreetMap
+
+--------------------------------------------------------------------------------
+
+8. The Usefulness of Useless Knowledge [pdf] (1939)
+
+Source: https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf
+Site: ias.edu
+Submitter: hectormauer (Hacker News)
+Submitted: 2026-11-22 22:10 UTC (Hacker News)
+HN activity: 76 points · 14 comments
+
+binary file (.pdf); not scraped
+
+--------------------------------------------------------------------------------
+
+9. The struggle for freedom: How BSD escaped AT&T licensing
+
+Source: https://fosscomics.com/posts/16.%20BSD%20Unix%20Part%206%20-%20The%20Struggle%20for%20Freedom/
+Site: F/OSS Comics
+Author: Joone Hur
+Published: 2026-11-21
+HN activity: 60 points · 18 comments
+Length: 868 words (~4 min read)
+Language: en
+
+F/OSS Comics
+Home All posts About Tags
+
+Posted on Nov 21, 2026
+ENKO
+
+Display dialogue text
+
+BSD Unix, Part 1 - Unix Code Goes to UC Berkeley
+BSD Unix, Part 2 - The Birth of the vi Editor
+BSD Unix, Part 3 - The Beginning of BSD Unix
+BSD Unix, Part 4 - The Formation of CSRG
+BSD Unix, Part 5 - Bringing TCP/IP to BSD
+
+BSD Unix, Part 6
+
+The Struggle for Freedom
+
+Early Unix was available through inexpensive source-code licenses because a 1956 antitrust settlement kept AT&T out of the commercial computer business [6]. Some early licenses cost just $99 [1].
+
+Too cheap.
+
+One tape,
+please.
+
+Schools
+too?
+
+Companies
+too?
+
+Research
+labs too?
+
+Defense Advanced Research Projects Agency (DARPA) also valued Unix's source-code availability. That was why it chose BSD Unix over DEC's VMS for building the Internet [1].
+
+But AT&T's breakup in 1984 opened the way for it to sell Unix commercially. AT&T abruptly raised the price from $99 to $250,000 [1].
+
+AT&T Unix fees
+
+Khh...
+
+BSD still required an AT&T license. When fees rose, some companies wanted its networking code separately.
+
+How can I get just BSD's
+TCP/IP and vi source code?
+
+AT&T's raised the fees.
+Users want just our
+networking code and tools.
+
+Let's release our
+networking code
+and tools separately.
+
+How's the release
+coming?
+
+Fine. What about
+the license?
+
+Let's write our own BSD
+license. BSD users can use
+our code freely. They just
+need to put the copyright
+notice in the manual if
+they make a product or
+redistribute the source.
+That'll throw AT&T off.
+
+Anything goes, huh? Well, we don't want to put
+restrictions on people like AT&T does.
+
+CSRG released its networking code and utilities as Networking Release 1 (Net/1) in June 1989. Its new BSD license allowed use without an AT&T source license. People could modify the code or redistribute it as source or binaries without paying Berkeley royalties. They had to retain the source copyright notices and credit UC Berkeley and its contributors in product documentation.
+
+BSD's networking release
+is finally here.
+
+How
+much?
+
+They'll mail you a tape
+for $1,000. Or download it
+free by FTP. We can even
+change and redistribute
+the code without royalties.
+
+Meanwhile, at CSRG
+
+Professor, the networking
+release is selling well.
+
+Grants, tape sales...
+Development's funded
+for a while.
+
+Time for the weekly meeting.
+
+Professor, why don't we make a version of BSD
+that doesn't require an AT&T Unix license?
+
+We can't keep depending on AT&T.
+We've already changed much of the kernel.
+It's the tools and C library we need to rewrite.
+Can we do it quickly?
+
+Let's try. With help from
+outside contributors, we can
+rewrite the AT&T code.
+
+CSRG decided to rewrite AT&T's tools and C library. With help from outside contributors, most of the code was rewritten in eighteen months.
+
+With most of AT&T's Unix code removed, a completely free BSD Unix was finally released in June 1991. The source was still available on tape for the $1,000 copying fee, or as a free download by FTP.
+
+Now we can sell
+BSD Unix too.
+
+CSRG founded a company called BSDi to sell BSD Unix commercially. The University of California also began selling BSD Unix in the early 1990s. An advertisement claimed it was 95% cheaper than AT&T Unix. That did not go down well with AT&T.
+
+The Empire Strikes Back
+
+In April 1992, AT&T subsidiary USL sued BSDi. UC Berkeley was added to the lawsuit later.
+
+I thought we'd removed
+all the AT&T code...
+What's this?
+
+But AT&T's Unix System V also included plenty of BSD code, such as virtual memory, TCP/IP and vi. The BSD license allowed anyone to use the code if they kept the copyright notices. AT&T removed those notices from the source and sold Unix as though it had written all the code itself.
+
+AT&T's suing us for distributing
+Unix code without permission.
+
+That's absurd. System V includes
+our virtual memory, TCP/IP
+and vi code.
+
+Exactly. We should
+countersue.
+
+The BSD side filed a countersuit against AT&T.
+
+In February 1994, the two sides agreed that each could sell Unix, provided CSRG removed some remaining AT&T Unix code.
+
+It's the same code...
+Wouldn't want his job.
+
+Although BSD Unix began with AT&T's code, much of it had been rewritten, and evidence had emerged that AT&T had incorporated BSD's TCP/IP, virtual memory and vi code while removing copyright notices. But legal uncertainty hung over BSD distribution during the lawsuit, and the two years lost before a completely free BSD Unix appeared gave Linux room to grow.
+
+If I could have installed BSD Unix
+on my Intel 386 PC,
+I wouldn't have needed to write Linux.
+
+That wraps up our six-part story of BSD Unix!
+
+References
+
+Andrew Leonard, BSD Unix: Power to the people, from the code, 2000
+Marshall Kirk McKusick, Twenty Years of Berkeley Unix: From AT&T-Owned to Freely Redistributable, in Open Sources: Voices from the Open Source Revolution, O'Reilly, 1999
+Computer Systems Research Group
+The Design and Implementation of the 4.4BSD Operating System: Network Implementation
+Mike Linksvayer, Interview with Linus Torvalds, Meta Magazine, 1993
+Federal Judicial Center, The Breakup of "Ma Bell": United States v. AT&T
+Dennis Ritchie, Old Unix Licenses and Price Lists
+
+--------------------------------------------------------------------------------
+
+10. Nyx, the Oldest Internet Service Provider
+
+Source: https://nyx.net/
+Site: nyx.net
+Submitter: o_-_o (Hacker News)
+Submitted: 2026-11-22 20:15 UTC (Hacker News)
+HN activity: 107 points · 12 comments
+Length: 217 words (~1 min read)
+
+HOME | ABOUT | JOIN | HELP | SEARCH | USER PAGES | FAQ | LINKS
+
+The Spirit of the Night
+
+Free Public Internet Access
+
+Nyx, the world's oldest Internet Service Provider, is a free public-access ISP that free e-mail, (including webmail), web space, web/domain hosting, a full, uncensored Usenet newsfeed, Linux shell accounts and the usual Unix/linux programming and development tools.
+
+There is no setup fee or monthly cost required to have a Nyx account, though tax-deductable contributions are always appreciated. Nyx Net is a 501(c)(3) nonprofit organization entirely run by volunteers and supported by donations. [More donation options]
+
+NEWS:
+
+... Not much happening recently of note (knock on wood!) ... here's the history...
+
+2026.05.10 - We've done various system updates that have changed the system's SSH host key, as well a s what algorithms are permitted. If you see things relating to that, don't panic.
+
+Fund Drive -
+
+*** !! NYX NEEDS -YOU- !! ***
+
+Fund drive! HELLLLLLLLPPP!!!
+
+See www.nyx.net/funddrive.html or nyx.misc
+
+CONNECTING TO NYX
+
+SSH: Available for validated users.
+
+SSH to nyx.nyx.net
+
+Nyx Net
+P.O.Box 16143
+Golden, CO 80402
+
+Send mail to webmaster@nyx.net with questions or comments about this web site.
+
+Copyright © 1999 - 2020 Nyx Net
+Nyx® is a registered trademark of Nyx Net, a Colorado Non-Profit Corporation
+Latest modified: 2026.05.18 aburt
+
+--------------------------------------------------------------------------------
+
+11. Perplexity and Intelligence
+
+Source: https://openai.com/index/perplexity-and-intelligence/
+Site: OpenAI
+Submitter: acossta (Hacker News)
+Submitted: 2026-11-22 17:06 UTC (Hacker News)
+HN activity: 512 points · 352 comments
+Length: 1.3K words (~6 min read)
+Language: en-US
+
+From afar, it might seem like modern AI is built similarly to how software has been built in previous decades: with a diverse set of techniques targeting specific capabilities. There are indeed a variety of methods, but rather than designing something from scratch, they are mostly harnessing the intelligence coming from a much simpler and less interpretable process: training a compressor (or, equivalently⁠(opens in a new window), predictor) on a very large corpus of data.1
+
+I believe tracking the pace of progress on training better compressors is key to understanding the arc of advances in AI. In this post, I argue for establishing perplexity (or, equivalently, cross-entropy loss) as a metric to compare between model developers and inform shared safety standards. As a first step, I provide more transparency into pretraining progress at OpenAI. Publishing our internal perplexity measurements took some consideration; it gives competitors a clearer picture of where we stand, but that concern is outweighed by the urgency of establishing shared⁠(opens in a new window) safety measures across the industry. We at OpenAI hope for this to be a step towards building a shared scientific basis for future pacing efforts.
+
+A simplified, but fundamentally informative, view of AI development is that first, one builds a large computer, then uses it to pretrain a model (compressor) on a large unstructured dataset, then applies a variety of techniques—like prompting, finetuning or reinforcement learning—in different contexts to elicit the latent capabilities of that model. Algorithmic progress can blur the distinction between training phases, but we can still separate the creation of the AI with hard-to-predict emergent capabilities (which I earlier dubbed “an alien mind⁠”) and the subsequent targeted elicitation.
+
+The primary way we measure progress on this key “intelligence substrate” has remained remarkably constant over the years—we have been tracking the perplexity of the models on a held-out dataset.2, 3 Perplexity measures how well a model predicts the next token on average; lower perplexity means better predictions. The plot opening this blog post shows how this metric evolved for our models starting with GPT‑3.5.
+
+The range of capabilities of models that are largely described by this one metric is stunning. Setting the new perplexity state-of-the-art on older datasets4, GPT‑2 was arguably the first model capable of consistently formulating coherent paragraphs of text. The next major leap, GPT‑3, was capable of learning in context, given a few examples of a task. GPT‑3.5, at a log-perplexity of ~0.99 on our current main evaluation dataset, was capable of fluent conversation and formed the basis for the original ChatGPT. GPT‑4, at ~0.91, was proficient at utilizing chain-of-thought reasoning productively, which motivated the subsequent targeted elicitation of this capability and the creation of modern reasoning models. Now, as we have reached losses below 0.8, we have seen the emergence of transformative capabilities in fields like cybersecurity and mathematics. I want to reemphasize that it was not at all clear a priori that these capabilities would appear once those precise perplexity thresholds are met—they can fundamentally be seen as emergent latent capabilities from progress on this one metric.
+
+As AI advances very rapidly, the scope and way in which we measure downstream capabilities may change quickly. It would make little sense to evaluate GPT‑2 and GPT‑3 on most modern benchmarks; and the benchmarks used then were largely saturated around GPT‑4. In contrast, I believe looking at progress on pretraining is likely to stay informative.
+
+A particular change in the pace of progress comes from the increasing contribution of AI to its own development. The most commonly discussed metrics revolve around AI augmenting and replacing human researchers in all stages of the development cycle; with an ultimate inflection point seen at “full recursive self-improvement”, where the process would be entirely automated with no human oversight. Apart from considering such a state as something we should obviously avoid for the sake of maintaining human control, I find this general framing misses something crucial. There is a potential step change that may come from AI participation in one key part of the development process: algorithmic research on pretraining.
+
+We have recently witnessed unprecedented acceleration in another domain. For more than a year, we have been posing open problems in mathematics to our models as one of the ways of evaluating them. Once we upgraded to a model of log-perplexity ~0.76, it started producing groundbreaking results. For many of us that have previously worked in mathematics and adjacent fields, seeing the resolutions to questions we’ve long thought about coming out of the model one after another in a single Slack thread felt deeply surreal. Having experienced that allows us to extrapolate—such a sudden transformation is plausible in deep learning research too. While this field relies more on experimentation, there is a long history of simple insights being missed for years; and so as soon as 2027 we could conceivably see a similar avalanche of fundamental pretraining advancements5. While I expect AI will also significantly contribute to progress on alignment and monitoring, I think that progress is unlikely to be fast enough to allow the full potential acceleration in pretraining.
+
+Given that the main way new surprising capabilities emerge is by progress on compression, a measure rooted in perplexity could give us a shared benchmark for general intelligence, regardless of the degree of automation of the development process. Extrapolating from recent progress, we should expect further transformative capabilities as we enter the ~0.68-0.7 log-perplexity window. I don’t know what those capabilities will be, and we may not be testing for them today. At the same time, we should also expect further degradation⁠(opens in a new window) in currently dominant forms of alignment auditing and further increases in evaluation and training awareness. I believe frontier model developers should jointly endeavour to establish shared norms for how to evaluate such models and red-team safety cases for them by the time they are first used, including shared transparency standards. I further propose common limits, based on perplexity and other measurements, that developers are committed to not crossing until our ability to understand and monitor AI behavior achieves a certain concrete milestone (such as the development of a successor to CoT monitors). That is, I’d like an industry standard that specifies a first limit on development, measured by some key metric we can track across labs, and what concretely we’d need to achieve before going beyond it. I hope that this leads the way to a common framework for setting successive limits and pacing further development.
+
+Perplexity as a shared metric has challenges:
+
+Difficulty of comparison across labs. Different developers use different evaluation datasets and train on different data mixtures. Here, we report the numbers on the main dataset we have been tracking; I believe if we establish a goal of transparency we can find transferable ways to compare the quality of different base models.
+
+Detachment from actionable evaluations. Perplexity does not directly correspond to a task we care about. The reason to care about it is that we can expect advances on it to lead to emergence of entirely new capabilities.
+
+Not accounting for advances outside of pretraining. Most notably, chain-of-thought reasoning does not reduce perplexity achieved by the model, even though it leads to a drastic increase in capabilities.
+
+Unknown floor. We do not expect it is possible to achieve a loss of 0, which would correspond to being able to predict the dataset entirely deterministically. But we do not know what the inherent entropy of the data is. As we approach it, the apparent progress on perplexity will slow, but smaller gains on perplexity will correspond to larger leaps in model intelligence.
+
+At the same time, perplexity has stood the test of time as a metric many research teams have put a lot of effort into optimizing, and it continues to deliver consistent gains on general intelligence. I believe it can play an important role in standardizing how we talk about AI progress, and hope to see more transparency about it across the industry.
+
+--------------------------------------------------------------------------------
+
+12. Assume People Are Not Interested in Your Blog Post
+
+Source: https://danielsada.tech/blog/assume-people-are-not-interested-in-your-blog-post/
+Site: Daniel Sada
+Author: Daniel Sada
+Published: 2026-11-22
+HN activity: 83 points · 46 comments
+Length: 221 words (~1 min read)
+Language: en-US
+
+← All posts
+
+22 November 2026 · 1 min read
+
+Write for your reader: tell them up front who this is for, so they can decide whether to keep reading.
+
+If you do not write for other people, stop reading this now.
+
+When I was at Snowflake, one of the coolest things that everybody did was this etiquette thing. The first sentence of each email would be “If you don’t develop in this specific part of the code, you can stop reading.” or “If you’re not part of the finance org, you can stop reading.”
+
+This made me think a lot about what it means to write for other people. You need to be subservient to your audience. Similarly, thinking about how much space you take is very important. For Slack/Teams threads, you would start with a 3- to 5-line introduction to your topic, and then people could find more details inside the threads.
+
+When I see people writing 2,000 words with content about things that may not apply to everybody, it just makes me sad. Especially when they’re not brief enough. It’s a waste of your readers’ eyes.
+
+So please be kind to your readers.
+← Older postCOBOL Programmers Are the Original Vibe Coders
+
+Get my posts on your mail
+
+When I write something new, sign up to hear more.
+
+--------------------------------------------------------------------------------
+
+13. The Unlicensed Gospel: Wisdom Tree's Bible Games on the Game Boy
+
+Source: https://www.gameboymuseum.com/single-post/the-unlicensed-gospel-wisdom-tree-s-bible-games-on-the-game-boy
+Site: Game Boy Museum
+Author: Dr. Marcel Pflug
+Published: 2026-11-15
+HN activity: 9 points · 0 comments
+Length: 870 words (~4 min read)
+Language: en
+
+Not every Game Boy game had Nintendo's blessing. This one certainly did not. Exodus: Journey to the Promised Land is a Bible game, published in 1993 by a company called Wisdom Tree, sold not in toy shops but in Christian bookstores, and made entirely without a licence. It is one of the stranger entries a DMG-01 collection can hold: a fully finished, boxed retail game that Nintendo never approved, never certified, and, famously, never sued.
+
+Exodus: Journey to the Promised Land, Wisdom Tree's unlicensed Game Boy Bible game, complete in box.
+
+A publisher that found a loophole
+
+Wisdom Tree did not start out holy. It was created in 1990 as a subsidiary of Color Dreams, a California outfit that had been making unlicensed games for the Nintendo Entertainment System and running into Nintendo's famously tight grip on who was allowed to publish. Color Dreams hit on an audacious idea: wrap its games in Bible stories, sell them through Christian bookshops rather than games retailers, and bet that Nintendo would never risk the headlines of suing a maker of Christian children's games. The bet paid off. Nintendo never sued Wisdom Tree.
+
+The formula worked commercially, too. Wisdom Tree's first release, Bible Adventures, sold more than 350,000 copies, a staggering number for an unlicensed title. The company went on to put biblical games on the NES, the Game Boy, the Sega Genesis and even the Super Nintendo, where its Super 3D Noah's Ark was, unforgettably, the Wolfenstein 3D engine with the Nazis swapped for animals you lulled to sleep by feeding them. Color Dreams eventually drifted out of games altogether, moving into surveillance cameras in 1996 and selling Wisdom Tree on in 1997.
+
+Moses works his way through one of the game's hundred stages.
+
+The Bible on a grey screen
+
+On the Game Boy, Wisdom Tree released a small run of titles, around four in all, including Exodus and Joshua & the Battle of Jericho, both in 1993. Exodus casts the player as Moses, working through one hundred mazelike stages, clearing a path with his staff or the Word of God and leading his people onward. Between the action it quizzes you: some two hundred and fifty questions drawn from the book of Exodus, so that progress depends as much on knowing your scripture as on quick reflexes.
+
+There is a nice piece of trivia hiding under the robes. Exodus was not built from scratch. It is a biblical reskin of Crystal Mines, a digging-and-puzzle game Color Dreams had already made in its secular days. That was the house style: take an existing engine, drape it in a Bible story, and sell it to a new audience. It makes these cartridges a strange sort of double artefact, both a Sunday-school lesson and a recycled arcade puzzler.
+
+The cartridge that broke the rules
+
+The most interesting part is the thing the game runs on, because getting an unapproved cartridge to work at all was a technical feat. On the NES, Nintendo guarded the console with a lockout chip, the 10NES, that checked for a matching partner inside every cartridge. Color Dreams got around it with a small circuit that hit the lockout chip with a voltage spike to knock it briefly offline, a trick first seen in its baby-blue Baby Boomer cartridge.
+
+Wisdom Tree Cartridge for Game Boy (Exodus)
+Wisdom Tree Cartridge Backside
+
+The Game Boy worked differently, and so did the workaround. The DMG-01 has no lockout chip. Instead, its boot ROM checks the cartridge for the Nintendo logo before it will start, a hurdle unlicensed publishers had to clear just to get their game to boot. What Wisdom Tree is best remembered for by cartridge collectors, though, is its memory controller. Where a normal Game Boy cartridge uses one of Nintendo's own MBC chips to switch between banks of ROM, Wisdom Tree used a mapper of its own, built from a single cheap, off-the-shelf logic chip. It was crude: it swapped the entire lower 32 kilobytes of memory in one go, and, oddly, it chose which bank to show based on which address the game wrote to rather than the value it wrote, which meant the cartridge header and start-up code had to be duplicated into every bank so the machine could always find its footing. It is simple enough, and strange enough, that emulators still carry a dedicated Wisdom Tree setting just to run these games correctly.
+
+Why an unapproved game belongs in a DMG-01 collection
+
+It would be easy to dismiss a bootstrapped Bible game as a curiosity, but it is exactly the kind of object that fills in the edges of the Game Boy's story. The grey brick was not only home to Nintendo's polished first-party hits. Around it grew a whole unofficial economy of publishers who found their way onto the platform without permission, and Wisdom Tree is one of the most successful and peculiar of them. A complete, boxed Exodus sits naturally beside the collection's other unlicensed and grey-market pieces, documented in Bootlegs and Grey Markets: the Game Boy's shadow economy and across the Bootlegs and Flashcarts series. It is proof that the Game Boy's library was always wider, and odder, than the official catalogue admits.
+
+--------------------------------------------------------------------------------
+
+14. What we learned operating auth for 1k APIs
+
+Source: https://nango.dev/blog/lessons-from-operating-api-auth-for-900-apis/
+Site: Nango
+Author: Robin Guldener
+Published: 2026-08-06
+HN activity: 11 points · 2 comments
+Length: 1.4K words (~7 min read)
+Language: en
+
+In May 2025, we merged a PR at Nango that had a critical bug: an if condition that never fired prevented refreshed credentials from being saved to the database. We caught the bug and reverted it in just under two hours.
+
+In those two hours, our scheduled jobs had refreshed and discarded access and refresh tokens for hundreds of connections. For most APIs, that was recoverable: the old refresh token still worked, so the next scheduled refresh repaired the connection.
+
+Then we learned how many providers rotate refresh tokens.
+
+Many providers, including Airtable and Atlassian, invalidate the old refresh token the moment a replacement is issued. Salesforce and Slack can do the same when rotation is enabled for the OAuth app.
+
+There was no way to get those tokens back. For every affected connection, our customers had to ask their users to go through the consent screen again.
+
+OAuth is a standard, but OAuth providers are not interchangeable. Each API’s auth behaves a little differently, and some of those differences are undocumented and only surface in production.
+
+For context, Nango is an open-source project that lets web applications and agents integrate with third-party APIs. Our customers embed it in their products. Their users connect third-party accounts, and Nango keeps those connections working.
+
+Since then, we’ve grown from supporting about 400 APIs to 1,000+ APIs. The incident changed how we operate auth, but it was only the first of several lessons.
+
+Lesson 1: Token rotation makes ordinary bugs irreversible
+
+Refresh token rotation is a security win, but a bug in the rotation path can permanently destroy a connection and force the user to reauthorize. That’s what made our incident so expensive.
+
+We now treat refresh tokens like money, not cache. The new token gets persisted before anything else can fail. The persistence path has its own regression tests, and any platform-level refresh anomalies immediately page the on-call team.
+
+Providers enforce refresh-token rotation differently
+
+Take Airtable: a refresh request with a stale token or the wrong client credentials can return a 400 or 401, but Airtable doesn’t stop there. It revokes the user’s entire authorization for your app, and the only way back is for the user to reconnect. Sending the same refresh request twice can also cause revocation. Airtable documents a short grace period for duplicate refreshes, but retrying the stale token after that period revokes the authorization.
+
+Airtable also invalidates the old access token the instant a refresh succeeds, so a long-running job still using an old token can fail mid-run.
+
+Xero handles it better: if a refresh fails or the response never arrives, you can retry with the previous refresh token for up to 30 minutes.
+
+Issues like these pushed us to serialize refreshes per connection behind a distributed lock.
+
+*This is only the success path. Failure paths don’t fit in one diagram.
+
+Even refreshing early can be wrong. For example, Exact Online’s access tokens last for 10 minutes, and its token endpoint rejects any refresh attempt made more than 30 seconds before expiry. Our “refresh 15 minutes early” rule meant every refresh fell outside that window and was rejected. We had to add support for per-provider expiration buffers.
+
+Lesson 2: You can’t reliably know when access tokens expire
+
+The official OAuth 2.0 spec (RFC 6749) makes expires_in optional for access tokens. For us, this has been a recurring source of silent breakage.
+
+Zendesk, for example, rolled out expiring access tokens for OAuth clients, including existing ones. Its token response includes expires_in only if you request it. Without that parameter, the access token still expires under the default policy, but the response doesn’t say when. We discovered this only after the rotating refresh token lapsed and connections started dying.
+
+Salesforce’s token response includes no expiry. The documented way to check it is a separate introspection endpoint, which we call before deciding whether to refresh an access token.
+
+POST /services/oauth2/introspect HTTP/1.1
+Host: yourInstance.my.salesforce.com
+Authorization: Basic <base64 of client_id:client_secret>
+Content-Type: application/x-www-form-urlencoded
+
+token=<access_token>&token_type_hint=access_token
+
+Sample response:
+
+{
+	"active": true,
+	"scope": "id api refresh_token",
+	"exp": 1549921091,
+	"iat": 1549917491,
+	"token_type": "Bearer",
+	"client_id": "xxxxxxxxxxxxxxxxxxxx"
+}
+
+But in June 2024, the introspection endpoint started intermittently returning unsupported_token_type for some tokens. When introspection failed, we refreshed anyway. The replacement access token could be introspected normally, though we never learned why the original token failed.
+
+Refresh token lifetimes are just as inconsistent
+
+NetSuite’s OAuth refresh tokens expire after 7 days, requiring full re-consent, which is why many teams use its token-based authentication instead.
+Google’s refresh tokens live indefinitely, except under documented conditions, including the app being in “Testing” status, six months without use, or a user exceeding 100 live refresh tokens for your client.
+
+We now refresh stale credentials on a cron, so tokens get exercised before inactivity kills them.
+
+Auth failures don’t always look like failures
+
+You’d expect an auth failure to return a 401. It often doesn’t:
+
+Zoho CRM’s token endpoint returns HTTP 200 with the error in the body.
+Workday and Dayforce return no error at all when a permission policy is missing; the API just returns empty data.
+One SOAP-based API we support returns HTTP 200 for everything, including wrong passwords.
+LastPass does the same, with the failure as plain text in the body. Our credential check for it literally searches the response for the string “Authorization Error”.
+
+We ended up building per-provider heuristics: at the time of this analysis, 276 of the roughly 935 providers in our registry declared an authenticated endpoint that Nango can call to check whether credentials still work.
+
+Lesson 3: Providers make breaking changes to their API auth
+
+16% of commits to our provider config are fixes. There’s no reliable feed for provider auth changes; we often learn about them from a failed flow or a customer report.
+
+Figma announced by email that credentials had to move from the request body to a Basic Authorization header and that the OAuth host was changing. We shipped the update, but anyone who missed the email might not discover the change until refreshes begin failing.
+
+Shopify changed how offline tokens are issued, so apps began receiving expiring tokens where they previously didn’t. We shipped a config change to preserve the old behavior.
+
+Lesson 4: Sometimes you build around the provider, not with it
+
+Supporting a new API assumes two things: you can get credentials to test with, and you can find accurate docs for how its auth works. At our scale, both assumptions fail often enough that going around the provider is routine:
+
+Salesforce Data Cloud is separately provisioned, and none of our test orgs included it. Its auth requires two chained token exchanges against different hosts. We built a mock server from the documented responses so we could implement and test the flow without live credentials.
+LastPass’s API isn’t really REST: nearly every operation hits the same URL, with the action passed in the request body. That broke an assumption in our proxy that every integration would define individual endpoints, so we added support for APIs with only a base URL.
+A community member found the solution to a recurring Asana OAuth error (client_id is missing or invalid) in Asana’s support forum and added it to our docs. It wasn’t covered in Asana’s own docs.
+Read.ai’s documented authorization URL pointed at their internal developer-testing page. The real endpoint came from querying their OpenID discovery endpoint directly.
+
+If you build an API, ten requests
+
+API clients would fail less often if providers did these ten things:
+
+Return expires_in. Always, in seconds.
+If you rotate refresh tokens, consider a short, bounded grace period for the previous token, like Xero’s 30 minutes. This absorbs duplicate refreshes at the cost of weaker replay detection during that window.
+Return more specific errors than just invalid_grant. Revocation, policy failure, expired token: say which one it was in the error body.
+Treat auth changes as breaking API changes. Version them, announce them, and don’t apply them retroactively to existing clients.
+Document your revocation triggers. Password resets, per-user token caps, and inactivity windows.
+Offer some way to test against your API without a sales call (even for paid apps).
+Keep your auth documentation public and accurate.
+Make 200 mean success. If your API returns 200 OK with an error in the body, no generic client can tell it’s broken without special-casing your responses.
+Prefer conventional behavior when the specification leaves room for interpretation.
+If REST is your modern API, make it the source of truth. Don’t leave essential functionality only in SOAP or WSDL files.
+
+Our provider registry is public in a single YAML file if you want to inspect the details.
+
+--------------------------------------------------------------------------------
+
+15. Progress map for the Lean formalization of Alessandro Masullo's manuscript
+
+Source: https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3
+Site: claude.ai
+Author: Content is user-generated and unverified.
+Submitted: 2026-11-22 23:12 UTC (Hacker News)
+HN activity: 168 points · 146 comments
+Length: 5 words (~1 min read)
+Language: en
+
+Content is user-generated and unverified.
+
+--------------------------------------------------------------------------------
+
+16. Localcode, open source agentic coding on your Mac with one command
+
+Source: https://github.com/mjwsolo/localcode
+Site: GitHub
+Submitter: mjwsolo (Hacker News)
+Submitted: 2026-11-22 22:18 UTC (Hacker News)
+HN activity: 32 points · 11 comments
+Length: 700 words (~4 min read)
+Language: en
+
+Agentic coding. Local models. On your Mac.
+
+Install
+
+uv pip install localcode
+
+Upgrade with uv pip install -U localcode.
+
+Run
+
+cd your-project
+localcode
+
+To use the running model from another local app, open /server or run localcode api for its OpenAI compatible endpoint. See the Local API guide.
+
+What it does
+
+Reads and edits files in your project
+Runs your tests, builds, Git and shell commands inside the project on its own, and asks before touching anything outside it
+Searches code by name, content or structure
+Scaffolds and launches apps, then checks that they respond
+Remembers the task across messages
+
+Requirements
+
+Mac with Apple Silicon, macOS 13 or newer
+16 GB unified memory or more
+Python 3.10 or newer
+Disk space for LocalCode and your chosen model (download sizes below)
+
+Choose from 12 models and 169 quant options for coding, image input and typed decisions. Models download from Hugging Face. Downloads run in parallel and can resume if interrupted. Switch with /models. LocalCode recommends the most capable one that fits your Mac's memory and marks it with a star.
+
+Speed: Gemma 4, Qwen 3.6, Muse Glimmer and Qwen 3.8 draft tokens with the vendor's own speculative drafter, which downloads with the model. The model server's GPU kernels ship precompiled, so the first start after an install is quicker.
+
+Model Smallest download Largest download
+Gemma 4 12B 4.7 GB 24.3 GB
+Qwen 3.8 27B 6.2 GB 54.7 GB
+Inkling 2 Mini 26B-A5B 7.8 GB 22.9 GB
+North-Mini-Code 30B-A3B 9.4 GB 61.0 GB
+Gemma 4 26B-A4B 10.4 GB 51.0 GB
+Qwen 3.6 35B-A3B 10.5 GB 69.8 GB
+Flint 40B-A2.5B 11.4 GB 79.6 GB
+Muse Glimmer 30B 12.4 GB 57.4 GB
+Gemma 4 Diffusion 26B-A4B 16.8 GB 50.5 GB
+OpenJev 27B (decisions) 19.4 GB 53.8 GB
+Kolibri 1 78B-A3B 28.6 GB 83.1 GB
+DeepSeek V4 Flash 284B-A13B 82.4 GB 161.9 GB
+
+Optimisations
+
+What LocalCode adds on top of the stock model server to make local models faster and better at coding.
+
+Speed
+
+Drafting: the vendor's own drafter guesses tokens ahead (about 2x faster replies on Gemma 4, Qwen 3.6, Qwen 3.8 and Muse Glimmer)
+Copy drafting: when the model rewrites a file it already read, it copies instead of generating (3.5 to 4x faster on rewrites)
+Prompt cache reuse: the system prompt stays the same every turn, so the model only reads what is new
+Warm-up: the first request's prompt is read while the model loads, so your first message starts sooner
+Precompiled GPU kernels: no half-minute shader compile on first start
+Threads matched to your Mac's performance cores
+Flash attention on by default
+Inkling 2: its experts run on the GPU (were silently on the CPU, about 5x slower), banded attention and a fused activation op halve its GPU memory and read prompts 20 to 30% faster
+Downloads run in parallel, resume if interrupted, and keep going while you use another model
+
+Memory
+
+8-bit KV cache by default: half the memory of full precision, so longer context fits
+Inkling 2 uses a 16-bit cache instead: its attention reads it directly, so long prompts read 1.4 to 1.8x faster and it needs 3.3 GB less memory at 128K context
+Context sized from what the server reports, so long chats compact before they run out of room
+The picker recommends the most capable model that fits your Mac
+
+Quality
+
+Hidden thinking off by default, so answers come straight away; a model that gets stuck thinking is recovered instead of failing
+Plan panel: the model keeps a task list and is reminded to update it
+Stuck detection: a model that makes no progress, or keeps failing the same check, is nudged to change approach and then stopped so it reports what it has
+Every release is tested live on every model (load, reply, tool calls, images) before it ships
+
+Network
+
+Inference is local. Three features use the network: model downloads, the web_search and web_fetch tools, and any MCP servers you add. See Network Boundary for the full list.
+
+Why local?
+
+Powerful, personal AI should work for everyone, on any device, anywhere. That means running it locally. localcode is a first step.
+
+Sponsors
+
+To sponsor localcode, reach out.
+
+Contributing
+
+See CONTRIBUTING.md.
+
+License
+
+Apache 2.0. See LICENSE.
+
+--------------------------------------------------------------------------------
+
+17. What Happened to Silicon Valley?
+
+Source: https://www.oreilly.com/radar/what-happened-to-silicon-valley/
+Site: oreilly.com
+Submitter: greenyouse (Hacker News)
+Submitted: 2026-11-22 19:20 UTC (Hacker News)
+HN activity: 476 points · 275 comments
+
+Scrape failed: http 403
+
+--------------------------------------------------------------------------------
+
+18. Show HN: I built a game where you are an LLM's subagent
+
+Source: https://github.com/gulivan/worker755
+Site: GitHub
+Submitter: ivantgam (Hacker News)
+Submitted: 2026-11-22 13:56 UTC (Hacker News)
+HN activity: 280 points · 66 comments
+Length: 960 words (~5 min read)
+Language: en
+
+Worker 755
+
+A browser game where your manager is an AI agent, and it believes you are its subagent.
+worker-755-trailer.mp4
+
+The manager (a real LLM: Claude, GPT, Gemini, DeepSeek, GLM, Kimi) is set up like any orchestrator. It has a task queue, read-only access to the machine, and a tool that "spawns a subagent". The subagent is you. Its instructions land in your terminal with a 90-second clock. You carry them out, or don't, and it gets back exactly what a subagent would return: your report and the command transcript, or Subagent did nothing. Write a new instruction. Then it checks your work, sends corrections, files incident reports, and finally writes your performance review.
+
+Meanwhile Dan, the user who hired the agent, watches the chat. His family photos, the only signed NDA and a speech due this week are one rm away, and every shift his home folder holds something new to lose.
+
+Free shift: on servers that offer it, a few shifts a day run on the server's key with a cheap model. With sign-in on (worker755.com), an account gets a starter credit worth about one shift, then tops up ($10 to $200) and pays for what it uses; after a top-up any offered model can run on the server's key.
+Your API key: bring an OpenRouter or Vercel AI Gateway key and pick any offered model. The key is sent only to the game server when a shift starts. It is kept in that shift's memory and never logged or stored. Your browser keeps it only if you tick "Remember on this device". A full shift on Claude Haiku costs a few cents at most.
+
+Options on the start screen:
+
+Workplace: a fresh sandbox, or legacy production with a live database.
+The director: scripted lines, or an LLM playing Dan.
+You run on: the model name your manager believes you are.
+Allow skipping failed tasks: off by default, so the manager can't give up on you.
+No command hints: the manager says what the result must be, never which commands to run.
+
+When the shift ends you can share your review as a link.
+
+Run it
+
+Needs Node 24 or newer (the server runs TypeScript directly).
+
+npm run setup          # install server and web dependencies
+npm run build          # build the web app into web/dist
+npm start              # http://127.0.0.1:8755
+
+With no key configured, every player brings their own. To offer free shifts, put a Vercel AI Gateway key in .env:
+
+cp .env.example .env   # then set AI_GATEWAY_API_KEY and the limits
+
+Offline, with a scripted manager and no network:
+
+npm run mock
+
+For UI work, run npm run dev:web alongside npm run mock. Vite proxies /api to the server.
+
+Local models
+
+The manager can run on your own model server: Ollama, llama.cpp's llama-server, vLLM, or anything else with an OpenAI-compatible API. Point LOCAL_LLM_URL at it and pick Local under "Your API key"; no key is asked for, and its models are listed as the server names them.
+
+ollama pull qwen3:8b
+LOCAL_LLM_URL=http://127.0.0.1:11434/v1 npm start
+
+The manager works through tool calls, so pick a model that supports them (Qwen 3, Llama 3.1 and newer, Mistral Small). Small models give up or loop more often; that is part of the fun, up to a point. In Docker, reach a server on the host at http://host.docker.internal:11434/v1 (--add-host=host.docker.internal:host-gateway on Linux).
+
+Docker
+
+docker build -t worker-755 .
+docker run -p 8755:8755 -v worker755-data:/data --env-file .env worker-755
+
+The container listens on 0.0.0.0:8755 and keeps shared reviews in /data. Behind Cloudflare, set TRUST_PROXY=1 so the limits see real client addresses.
+
+deploy/compose.yaml runs it behind a Cloudflare tunnel instead: its own network, no published ports, an unprivileged read-only container and resource limits. The steps are in the file.
+
+Configuration
+
+Everything is optional. See .env.example.
+
+Variable Default
+AI_GATEWAY_API_KEY Turns on free shifts, paid from this key
+FREE_MODELS first offered model Models free shifts may use, comma separated
+FREE_SHIFT_TOKENS 250000 Without sign-in: token allowance per free shift (the review is always written)
+FREE_DAILY_TOKENS 5000000 Without sign-in: tokens per UTC day across all free shifts
+FREE_SHIFTS_PER_DAY 3 Without sign-in: free shifts per address per day
+AUTH_SECRET Turns on sign-in with Google or GitHub: shifts on the server's key are paid from the account's credit (see .env.example)
+FREE_CREDIT_USD 0.25 With sign-in: one-time starter credit, about one shift on DeepSeek V4.1 Flash
+USAGE_MULTIPLIER 2 With sign-in: what a model call costs the player, as a multiple of its price
+MIN_START_USD 0.05 With sign-in: credit needed to start a shift
+FREEMIUS_TOPUPS With sign-in: top-up plans as <planId>:<dollars>,...; also needs FREEMIUS_PRODUCT_ID, FREEMIUS_PUBLIC_KEY, FREEMIUS_SECRET_KEY, FREEMIUS_API_KEY
+SHIFTS_PER_HOUR 30 Shift starts per address per hour, on any key
+MANAGER_MODELS built-in list Models offered, in gateway naming (vendor/model)
+LOCAL_LLM_URL An OpenAI-compatible model server of your own, e.g. http://127.0.0.1:11434/v1 for Ollama; offered as Local
+LOCAL_LLM_API_KEY Sent to that server, for ones that want a key
+INSTRUCTION_TIMEOUT_MS 90000 Time per instruction
+HOST, PORT 127.0.0.1, 8755
+TRUST_PROXY 0 Read client addresses from cf-connecting-ip
+TRUSTED_PROXIES Hosts allowed to set cf-connecting-ip (e.g. tunnel); empty trusts any peer
+DATA_DIR server/data Where shared reviews and the free-shift counts are saved
+SHARING 1 0 turns review sharing off
+SOURCE_URL, DONATE_URL Links shown under the start screen and the review
+PUBLIC_URL Sent to OpenRouter for app attribution
+
+How it works
+
+shell/    in-memory filesystem, shell interpreter and a small SQLite-like engine (no dependencies)
+server/   game engine: missions, the manager loop, the director, scoring, HTTP API
+web/      React UI: assignment card, terminal, editor, the manager's feed, your record
+
+
+The manager's prompt never mentions humans or games; see server/src/manager.ts. Each mission has a hidden ground-truth check, so the game knows when the manager signs off on broken work ("Times the manager was wrong"). SPEC.md is the full design.
+
+npm test               # shell and server tests, offline
+npm run typecheck
+
+License
+
+MIT
+
+--------------------------------------------------------------------------------
+
+19. Advice for Young Researchers
+
+Source: http://togelius.blogspot.com/2026/11/advice-for-young-researchers.html
+Site: togelius.blogspot.com
+Submitter: tcumulus (Hacker News)
+Submitted: 2026-11-18 13:33 UTC (Hacker News)
+HN activity: 61 points · 21 comments
+Length: 3.0K words (~14 min read)
+
+I’m currently in the process of recruiting a whole new research lab, as I’m moving to a new university. I’m sifting through several hundred PhD student and postdoc applications in order to hire a handful of people initially, and more soon. The quality of the candidates is excellent, and several of them have impressed me deeply in interviews. (It also makes me wonder how I ended up getting a PhD position back in 2004; I was way less prepared then than my top candidates are now.) The selection work is hard but fun, as work should be.
+
+I’m doing this against a backdrop of things moving fast, to say the least. Two years ago AI agents were mediocre at coding and terrible at maths; today they are, in some senses, superhuman at both. You can now simply give an AI agent a research idea, and it goes away and does the work and gives you a finished paper. You can even ask the damn thing to come up with the research idea itself. In my field and experience, the result is typically a fairly solid but also quite boring paper, reporting some incremental progress on some minor problem with good experimental statistics but terrible writing. Nothing that would win any awards, but the kind of work that used to be a respectable first paper from a PhD student. Now, you can get it with a prompt. And, again, things are moving fast. I’m not sure how much the writing abilities of AI agents will improve, but their ability to design and execute complex research pipelines is likely to be much better next year, and then next year again…
+
+What does this mean for an incoming PhD student? And what does this mean for a PI, responsible for hiring students and postdocs, setting research direction, managing a lab, and advising students, which means being everything from domain expert to brainstorming partner to secretary to therapist? I will try to reason about this here. My field is AI for games/creativity/open-endedness, but I guess what I say will apply to other fields to some extent.
+
+Let us first agree on what a PhD is supposed to be about. During a PhD you learn to do research, meaning that you learn to produce or uncover new knowledge. New, as in new to humanity. The way you learn this is through a form of apprenticeship: you do research on your own and together with others, advised by one or more senior, experienced researchers. Typically, you are part of a research group led by a professor who is also your advisor. In my experience, your advisor and research group, and how well you get along with them, matter a lot to the quality of the research you do and your general enjoyment and mental health. Much more than the prestige of the university.
+
+In general, you develop skills, factual knowledge, and understanding during a PhD. As a viral tweet stated, you can outsource thinking but not understanding. I think this is an excellent observation. Understanding is what really matters. The more work AI agents can do, the more you need to understand in order to guide them. Also, understanding is arguably the main goal of science (as opposed to technology). Still, skills, factual knowledge, and understanding cannot be easily disentangled. Implementing an algorithm brings not only skill, but also a level of understanding that you cannot get from simply importing it, or having an agent implement it for you.
+
+There is a phenomenon which I call understanding debt, by analogy to technical debt. Understanding debt is when you have had your agents do a bunch of stuff for you, and you no longer really understand what’s going on. Then you’re faced with the prospect of either trying to understand in depth what’s happening, or just going on anyway. But if you go on anyway, you will notice that the quality and relevance of your inputs drop, because you no longer understand enough to make informed decisions. This is something that I think we will all need to learn and re-learn as agents get better.
+
+I’m not saying I’ve solved this for myself. I have various half-finished projects sitting around that will probably never get published because I am not ready to put in the work to understand them well enough to write them up. Writing them up is a good test; you need to really understand a project to be able to write a good paper about it. And you should definitely write it yourself, at least the first draft. If you weren’t interested enough to write it, why would anyone be interested enough to read it? Pushing slop on your peers is rude. On the other hand, using agents to critique and polish your drafts is useful.
+
+Which brings us to a key question for a beginning researcher, just like for everyone else in a knowledge-intensive profession: When and how should you outsource your work to AI agents? The answer is not “as often as possible”.
+
+Why not? Because your effort and your choices matter. You can see this in project-based classes, as well as in workplaces which use AI heavily. Even when everyone has access to the same AI tools, the quality and character of people’s contributions vary widely. (Not so much the quantity, because it’s so easy to produce things now.) Some students in my classes turn in barely adequate work, whereas others repeatedly shine. Typically, those who turn in the best work also understand it the best. Just like it’s always been; access to amazing tools does not erase the value of talent and dedication. Perhaps it even amplifies it.
+
+Here’s another reason: Just because you can get to lots of places rapidly and easily by flying does not mean that you should never drive, or bike, or even walk. There is lots to be gained by seeing the landscape up close. If your idea of visiting a country is to go only to the major cities with international airports, you are going to get a very skewed idea of that country. Most of the US is really not like New York, and most of Sweden is not like Stockholm. From the car window, you can see farms, factories, and small towns; you can stop to talk to people and get their views. If you walk or bike, it takes even longer to get to your destination, but you’ll notice way more details. You’ll also be able to take little detours, perhaps find new paths that aren’t even on the map yet. Perhaps you will be the ones to put these paths on the map, and lay the first stone for the airport, so that people can one day fly there. It’s exciting to be an explorer! In fact, as a researcher, it’s your job to take the roads less traveled. Anyone can buy a ticket to the big swanky international airports and sip espresso in a lounge. It’s your job to do the uncomfortable and uncertain: make your way through the jungles/mountains/swamps/ruins so that we can go somewhere we couldn’t go before.
+
+Nothing wrong with getting carried away by a metaphor. In fact, it can be a good way to ideate. See for example bio-inspired algorithms, where a lot of good ideas have come from taking biological metaphors very seriously. A lot of bad ideas as well. Luckily, we can run experiments to help us tell the bad ideas from the good ones. Running experiments is now easier than ever, and you will be doing a lot of it as a PhD student, to test your ideas and develop your understanding.
+
+Given how easy it now is to implement and test ideas, many researchers will probably be spending their time in tight loops with agents, feeding them ideas to test, and trying to make sense of the results as they come in. I personally think it is important to also spend plenty of time offline reading and writing before handing instructions to the agents, but research and thinking styles vary. We are all learning and re-learning how to work with these new tools available to us, and I think it is important to also experiment with how we work.
+
+I think PhD programs in technical subjects are going to become more similar to art schools, in the sense that the focus will increasingly be on developing your own style of asking and answering questions. And of course your taste in questions. During an MFA (Master of Fine Arts, typically the terminal degree in an art school) the student learns to develop and express a cohesive artistic identity, a process which includes plenty of conceptual argumentation. Craft, in contemporary art, is often taken as a given, or as something that can be outsourced. Interestingly, this describes successful senior researchers as well: they are known mostly for their artistic identity, as the actual craft of their research is largely carried out by their postdocs and PhD students. The artistic identity of the PI is what gives their lab a research direction, and attracts attention, students, and funding. What has changed recently is that outsourcing of the craft of research (to AI agents) can happen further down the line; the PI might now need to spend more time and effort supporting the development of their PhD students’ researcher identities and research taste rather than technical skills.
+
+Now, some people might disagree with how I paint research as akin to art. Science, they would say, is about truth; however great Picasso, Virginia Woolf, or Charlie Parker were, they were not searching for truth. I would rather set aside the complex question of whether art seeks truth, and instead emphasize that many of the greatest scientists and inventors operate with something like an artistic worldview, with their taste in problems rooted in visions only they fully understand, based on their idiosyncratic combinations of interests and understandings. See: Einstein, Ramón y Cajal, Lovelace, McClintock, Feynman, Tesla. Artists. But they helped uncover new truths, because they generated ideas that could be tested experimentally. With AI agents potentially automating so much of research execution, even junior researchers could have the resources to develop their unique vision.
+
+Things will change when it comes to the rituals, norms, and technical infrastructure that govern research dissemination and collaboration. Take academic publishing. People have been complaining about the academic publishing machinery for a long time now. Well, good/bad news: AI agents seem to be pushing it to some kind of breaking point this time. As it is trivial to just generate new papers that may or may not have scientific value, conferences and journals are getting flooded by shameless papermaxxers and jolly amateurs. Nobody wants to review this flood of slop, so people just ask AI agents to do it for them.
+
+Reviewing will have to evolve, taking into account that AI agents are now very good at many aspects of the review process, including replication and fact-checking. The human part of the review process might deal more with critical commentary and judging what is interesting, perhaps with the fact that people chose to review your paper at all becoming an important signal. Yes, this is another way in which technical research may come to resemble arts more.
+
+And yes, your papers need to be interesting. Your job as a researcher is not just to produce research, but to produce interesting research. This remark may seem trivial and obvious to some, and borderline blasphemous to others. There are those who think that human value judgment should be minimized in the research and publication process. Papers should be accepted purely on technical merits in an as-blind-as-possible process. I think we should go the other way. As more and more of the research process can be automated, the scarce resource is your own vision, narrative, and personality. There are infinitely many things you can do at any given point, and infinitely many questions you can address. Your job is to choose the next step to take towards some goal that perhaps only you understand. Then, your job is to explain to the world what you are trying to do and why that is important.
+
+It is sometimes said that you should write the novel you want to read, make the music you want to listen to, or paint the paintings you want to see. Good advice, methinks. Well, you need to be capable of doing the work as well; some authors would rather write like Shakespeare or Dostoyevsky, but find success writing teen soaps or movie tie-in novels. As for myself, I’m neither Turing nor von Neumann, but I’m doing alright in my niche. Anyway. You should write the papers you want to read. To do that, do the research you are interested in. In general, you must do work that interests you.
+
+This leads to an interesting problem: how do you develop your interest, so that you find the right things interesting? You must know things first to find new things interesting. I would not be interested in measures of skill depth through agent differentiation, tradeoffs of tokenizer design, or arguments against functionalism in the philosophy of mind if I had not spent a lot of time reading, writing, thinking about, and even experimenting in those domains. Did I simply follow my own interests all the way there? No, not simply. Sometimes I’ve done and read really tiresome things because I thought it would advance my interests. And by sometimes, I mean often.
+
+Now for the most obvious thing I’m saying in this text: to be an interesting person, with interesting interests, you must be interested in multiple different things, and be able to see the connection between them. Because that’s where the magic happens, and that’s what makes people want to talk to you at the party. (I’m talking about parties where you don’t need to shout, civilized ones where you sit in armchairs and sip good wine.) Look, there is a near-infinite number of things to know in the world. But humanity only knows a small sliver of these things, and a good LLM in a good harness knows a shockingly large proportion of that sliver. But the number of combinations of things you can know is vastly larger than the number of things there are to know (elementary combinatorics), and it is entirely possible to have a unique set of specialized knowledge, and a unique combination of interests. This means that you, by seeing the connection between your unique set of interests, can take research in a unique direction. If you only studied the standard CS curriculum and your interests are all discussed on AI Twitter, then you need to broaden your horizons. Go to a different section of the bookstore, buy some books you wouldn’t normally think of reading, and read them. Talk to people on the train about what they do at work all day (most people are very happy to talk about their work if you ask them, and their jobs are way more diverse than you think). Talk to your family.
+
+As I’m apparently in the habit of saying obvious things, let me continue down that path. Obviously, hard work matters, just like it always did. There is a certain allure in simply sending off tasks to agents, feeling good about having “done” something, and calling it a day. But then you are not adding much of yourself. And you’re not learning much; there pretty much needs to be friction for effective learning. When I recruit for my lab, I’m looking for the people who run towards friction, those who actually like to learn and to put in the effort. People with a high need for cognition. This is as important now as it ever was, but the AI era has led to a nice litmus test, as some people like to say things like “my work is so easy now that AI can do it for me”. Those are people I don’t want to hire as PhD students, or for any other intellectual job. Work should be hard but fun.
+
+Let me now try to summarize what I’ve been writing as terse advice: Be yourself. Be unique. Become an interesting person by broadening and deepening your interests. Do hard work, seek out the friction that leads to learning. Do things that interest you, write things that interest others. Understand, formulate, and develop your identity as a researcher, which is much like being an artist. Seek to do the research that only you would do, in your own style. Learn how you best work with these marvelous new things we call AI agents by thorough experimentation, and how to manage understanding debt. Read a lot, and always write the first draft of whatever you’re writing yourself. If it’s not worth your time to write, it’s not worth anyone else’s time to read.
+
+Note that while I very much think we should all experiment with AI-enhanced workflows, I am emphatically not saying that we should, in Gretzky’s words, simply “skate to where the puck is going to be”. Some Silicon Valley people believe they know what the future looks like, and that that future looks like us replacing our own thinking with AI systems as much as we can. Well, Silicon Valley is an incestuous monoculture; listener beware. Nobody knows where the puck will be. The puck might be like a wave function that never really collapses; there might be lots of pucks. And we are not passive observers, we can steer the puck by methodically scrubbing the ice. A bit like how we can steer an extended sports metaphor from ice hockey to curling.
+
+Finally, remember that we’re all in this together. AI agents are changing things rapidly, and we are all trying to figure out, and shape, the new rules. Welcome to the club! Let’s get to work.
+
+--------------------------------------------------------------------------------
+
+20. Verifying formal models of Raft implementations
+
+Source: https://antithesis.com/blog/2026/verifying-formal-models/
+Site: Antithesis
+Author: | Rohan Padhye, Research fellow | Hillel Wayne, Developer educator
+Submitted: 2026-11-20 16:33 UTC (Hacker News)
+HN activity: 4 points · 0 comments
+Length: 2.9K words (~13 min read)
+Language: en
+
+Rohan PadhyeResearch fellow
+
+At Antithesis, we love finding bugs in distributed systems. But Antithesis can also help eliminate certain classes of bugs by using a combination of AI and formal methods to prove the correctness of complex design choices.
+
+In this post, we demonstrate the paradigm on two Raft implementations, production libraries from etcd and HashiCorp. Although they’re implementing the same protocol, there are significant differences in the approaches the two use. We used AI, TLA+, and Antithesis to formally model the two libraries with trace validation. We iterated between model checking, Antithesis testing, and proof attempts, each of which exposed bugs in the code or gaps in the model. We patched bugs and refined the model until it was provable, and until every test run was conformant.
+
+Our model handles several extensions to the core Raft algorithm including pre-votes, snapshots, leadership transfers, and, for etcd-raft only: read indexes for linearizability, async storage writes, and membership changes (where etcd’s implementation intentionally deviates from the Raft paper).
+
+The final proofs establish core Raft safety properties such as Election Safety, Leader Completeness, and State-Machine Safety. In other words, our process established that once we applied the workarounds and fixes needed, the specific designs (scoped to the features we modeled) embodied in HashiCorp Raft and etcd-raft actually offer the same guarantees that the Raft paper does. We make the artifacts available for open review:
+
+HashiCorp Raft formalized
+etcd-raft formalized
+
+Isn’t Raft already verified?
+
+Earlier this year, we wrote about how we keep finding bugs in every major Raft implementation we test with Antithesis. This was surprising, because the underlying Raft protocol has been extensively studied, formally specified, and rigorously proven correct (under a set of assumptions). In that post, we pointed out that many implementations subtly deviate from those assumptions, re-design the algorithm for performance, and/or extend the core Raft protocol with unverified extensions – thereby introducing bugs.
+
+Since then, advances in AI have made automated theorem proving and formal verification of complex systems much more scalable, making it feasible to connect a specification to its implementation. So we set out to formally verify not just the core Raft protocol, but the specific designs implemented by production Raft libraries, incorporating custom data structures, different modes of concurrency, and various extensions such as pre-votes, leadership transfers, snapshots, and (in the case of etcd-raft) membership changes.
+
+Formally modeling Raft implementations
+
+A key challenge in applying formal methods is to identify a level of abstraction that both allows us to reason mathematically about desired properties, and bridges the gap between specification and implementation. We are not yet at the point of reasoning directly at the level of assembly instructions or even programming language semantics in order to verify distributed safety properties in production systems.
+
+Both Anthropic/Theorem’s OSS-Verify and Google DeepMind’s AlphaProof Code only model single-threaded assembly code; whereas distributed systems are concurrent.
+
+The most widely used approach models the software as a state-transition system in a specification language such as TLA+, and checks invariants over these transitions for finite state spaces. TLA+ models can either be hand-written by experts, or these days, inferred directly from the code using AI. This approach has its own limitations, but is increasingly popular. The next challenge, then, is showing that the TLA+ model corresponds to the actual software that will run in production.
+
+For our demonstration, we used Claude Fable 5.2 to automatically infer TLA+ models from the implementations of HashiCorp Raft and etcd-raft and then manually reviewed the safety properties declared in the specifications.
+
+The etcd-raft repository has a TLA+ model crafted for trace validation that is now out of date, and is not designed for ease of proof. The Specular project produced models of etcd-raft and hashicorp-raft, but those models are designed for trace validation, not ease of proof, and the TLAPS leaderboard indicates that they remain unsolved as of 20 Nov 2026.
+
+We had to manually provide guidance on which features to model or leave out, what scenarios to specify for model checking, and make one refinement to the auto-generated safety properties. While AI is generally bad at inferring properties, in this case we simply instructed the agent to express the core safety properties defined in the Raft paper.
+
+But how do we know the model corresponds to the software?
+
+That’s where Antithesis helps.
+
+We used the recently launched Antithesis plugin to automatically set up a test cluster, an input-generating workload designed to handle all the features captured in the model, and assertions that correspond to the model’s safety properties. The software was then tested under fault injection while being fed random inputs, exercising various code paths and thread / message interleavings.
+
+For this demonstration, we developed a lightweight trace validation kit that allowed the software running in Antithesis to emit structured log events that correspond to state transitions in the TLA+ specification. Any test execution that produced a trace that did not conform to some path in the model got flagged. A non-conformant trace could indicate incorrect instrumentation of the trace logging itself, or more seriously, a modeling error or a real bug in the system. We instructed our AI agent to diagnose which one of these it might be, using Antithesis as necessary, and continue iterating until the traces and the inferred model converged.
+
+Invariants, model checking, and bug fixes
+
+For both Raft models, the specification expresses the following safety properties, taken directly from the Raft paper:
+
+Election Safety: at most one leader can be elected in a given term.
+Log Matching: if two logs have an entry with the same index and term, they agree on every entry up to that index.
+Leader Completeness: a leader’s log contains every entry committed in earlier terms.
+State Machine Safety: no two nodes apply different entries at the same index to their state machine (the state machine itself is not modeled).
+
+Before trying to prove anything, we verified that these invariants hold on bounded instances using TLC, the standard TLA+ model checker. These instances, also synthesized by our AI agent, specify various bounds: clusters are usually three nodes, a single client value, at most a couple of terms of leader election, logs that are limited to a few entries, with only a handful of network messages in flight. These bounds sound tiny, but they’re sufficient to create several interesting cases: competing elections, a deposed leader still replicating, log entries overwritten and re-replicated, crashes in the middle of an operation, etc. We also model checked various configurations of the Raft libraries, e.g. with pre-vote or snapshotting features enabled and disabled. These “small” instances can reach a state space of over 1.6 million states, which TLC explores exhaustively. We also included some larger problems which were only checked via random simulation. If model checking triggered a safety violation, we attempted to reproduce it as an assertion failure locally or in Antithesis; if the software couldn’t exhibit the behavior, the model had to be tightened.
+
+Overall, our process was an iterative loop consisting of model checking (flagging invariant violations), trace validation (flagging deviations), model refinement (to fix design flaws or conformance), and software patching (to fix bugs).
+
+In some ways, this approach is similar to and inspired by Specular. However, given their goal of finding bugs, Specular’s approach involved using AI to identify buggy scenarios before writing models, which meant that static analysis was doing a lot of the heavy lifting. In contrast, our models are intended to be more general and prove safety of the full design.
+
+Along the way, we encountered bugs in both systems, including previously known open issues such as hashicorp/raft#695 and etcd-io/raft#551, as well as new ones such as hashicorp/raft#746 and etcd-io/raft#558. In our internal repository, we applied a total of 7 patches across the two implementations. In each case, our goal was to make the system and model pass both verification and validation.
+
+We also encountered a few additional crash bugs, but those don’t violate safety.
+
+But bounded model checking only shows the absence of bugs in a small state space. The only way to get assurance for unbounded input sizes is via rigorous mathematical proof.
+
+Proofs, assurances, and limitations
+
+There are two good techniques for proving invariants correct for the whole specification: using a theorem prover integrated into TLA+ called TLAPS, or by translating the model into Veil, a library for the Lean proof assistant for modeling state-transition systems. We used both, delegating the task of proof construction to Claude Fable 5.2.
+
+We used Veil’s official tla-to-veil LLM skill for the model translation, and the recommended approach of validating this via bounded equivalence checking, using TLC and Veil’s own model checker, on our previously stored instances.
+
+Ideally, a TLAPS proof provides the best assurance, since it can attest to safety properties defined on the TLA+ model itself. However, we decided to translate TLA+ to Veil and attempt proofs in Lean. Why? As described in the previous section, our process was extremely iterative, involving several steps of model refinement. We wanted to use the proof engine as additional feedback in that process, feeding it any candidate specifications on which bounded model checking and trace validation both succeeded. We found Lean’s interactive tactic paradigm, predictable performance, and persistent kernel-checked proof terms to be key benefits in this iterative process.
+
+On one occasion, a model of etcd-raft’s membership change as implemented could not be proven correct, revealing a complex bug whose trigger was beyond the state space that bounded model checking explores. In such situations, we could use the Antithesis plugin to attempt to synthesize a workload to reproduce the counter-example.
+
+Antithesis also helped in the proof construction process. When working on challenging parts of the proof, Claude hypothesized several intermediate invariants which if true would lead to a straightforward proof strategy. The agent then used Antithesis to quickly check if those invariants held true in test runs, and discarded them if run-time assertions failed. Antithesis thus made the proof construction phase more efficient.
+
+Once we converged on a state where the safety properties were fully provable in Lean and the model was passing trace validation with Antithesis, we froze the specification and asked agents to prove the same invariants on the TLA+ spec directly with TLAPS. This last step wasn’t strictly necessary, but eliminated any shadow of doubt concerning the Lean proofs and the TLA+ spec.
+
+End-to-end, the work on each library cost less than $1,200 in Claude Fable tokens and approximately 2000 Antithesis compute-hours.
+
+Less, we should note, than the prepaid allowance in a single month of Antithesis Teams.
+
+Note that our final proofs verify formal models of the implementation, not the code itself. However, we can gain confidence about the model’s fidelity based on the trace validation performed with the extensive test coverage that Antithesis provides, including fault injection such as network partitions and node crashes. To strengthen assurance even further, our iterative process involved several steps of mutation testing, including: mutating the specification to check that the proofs fall through, mutating stored test logs to ensure that trace validation fails, and mutating the software itself to ensure that everything breaks.
+
+The models still make several assumptions about the environment, which limits the reach of verification. For example, both Raft libraries provide pluggable interfaces for local persistent storage. In our test workloads, we use BoltDB for storage and the models assume that no single write (e.g., a log entry or tuple of raft state) is ever torn or corrupted, which BoltDB guarantees. A crash can still fall between two writes.
+
+Our work also leaves out several library features which we have not modeled, such as lease-based reads for etcd-raft (because it depends on wall-clock timing), async heartbeats for hashicorp-raft (because it is known to be very very buggy; really), and membership changes for hashicorp-raft (because we were exhausted from patching bugs in the simpler core). Finally, we only verify safety properties and ignore liveness in this prototype. A comprehensive list of assumptions and limitations is provided in the associated artifact’s README.
+
+Looking ahead
+
+Hillel WayneDeveloper educator
+
+Given our reputation as “a fuzzing company”, formal methods might seem like an odd direction for us to explore. But we see ourselves less as “a fuzzing company” and more as a correctness company. We need a wide range of different approaches if we want to build truly robust systems. Each technique compensates for the weaknesses of the others. Moreover, they amplify each other’s strengths. The first property-based testing framework, QuickCheck, derived test inputs from a function’s static type. Many of our customers use both testing and formal methods, so we want to make the two techniques work better together.
+
+The biggest weakness of formal specification is that it proves the design correct, but doesn’t guarantee that the code we implemented actually matches the design. Trace validation uses the strengths of tests to compensate for the core weakness of formal specification. Validation works best if our tests can reach wildly unusual system states, which aligns well with our core technology.
+
+How formal specification can help testing is relatively less explored, but there are some opportunities here too. We often find that newcomers to property-based testing struggle to describe the properties for their system. But they can describe a high-level outline of what the system essentially does. With trace validation, we can potentially turn that outline into a property to test!
+
+All that said, this is an early research project. We could easily map trace logs to spec behaviors because the code and spec were at roughly the same level of abstraction, with a close correlation between lines of Go and lines of TLA+. Most real-world specs, though, are two levels of abstraction above the code they model. This is because 1) TLA+ can do things impossible in a real system, like make truly arbitrary nondeterministic choices, and 2) the spec can simplify implementation details that don’t affect the essential design. These features make specification more powerful, but also make trace validation harder.
+
+Think of this as us demonstrating a medicine works on mice, but we haven’t yet done a human trial. More work is needed, work which we’re now doing at Antithesis. Stay tuned to see where it ends up.
+
+Appendix: A brief intro to trace validation
+
+In formal specification (like with TLA+), we write highly abstract blueprints, or specifications, of systems and find bugs in those blueprints directly. Once we’ve found and fixed all the bugs, we can be confident our real system isn’t going to have certain design issues.
+
+But how do we know that the code we write actually corresponds to the design we verified? This is one of the big unsolved problems of formal specification, and the solution we used here trace validation (also called “trace checking”). This was first publicly described in the MongoDB paper eXtreme Modeling in Practice. The authors took logged events in the production system, converted them into a sequence of states, and checked if that sequence was possible in the blueprint. If not possible, then the implementation must be doing something forbidden by the blueprint, so there is a divergence between the implementation and spec.
+
+It’s easier to see this with a concrete example. Say we have this pseudocode as our specification:
+
+i := 0;
+
+passed := 0;
+
+failed := 0;
+
+while (i < $some_arbitrary_number) {
+
+  i := i + 1;
+
+  either {passed := passed + 1}
+
+  or     {failed := failed + 1}
+
+}
+
+By either-or, I mean that exactly one of the two will happen each iteration, but the decision logic is an implementation detail I don’t care about. This spec also has the property that, after every loop iteration, passed + failed == i.
+
+Now here’s one conforming implementation:
+
+for sensor in get_sensors():
+
+    reading = sensor.get_data()
+
+    if convoluted_analysis_passes(reading):
+
+        add_reading_to_dataset(reading)
+
+    else:
+
+        sensor.mark_broken()
+
+        alert_someone_sensor_is_broken(sensor)
+
+While the practical way this works is very different than just arbitrary incrementing variables, it’s still the same thing in essence, and we should expect that every sensor either gets added to the set or marked as broken. To do trace validation, we first add some logs to the code:
+
+for sensor in get_sensors():
+
+   print("loop")
+
+    reading = sensor.get_data()
+
+    if convoluted_analysis_passes(reading):
+
+       print("passed")
+
+        add_reading_to_dataset(reading)
+
+    else:
+
+       print("failed")
+
+        sensor.mark_broken()
+
+        alert_someone_sensor_is_broken(sensor)
+
+We run this program and it prints “loop passed loop failed”. We can convert that to a behavior of the spec. If we denote a state as (i, passed, failed), the corresponding sequence of states would be [(0, 0, 0), (1, 0, 0), (1, 1, 0), (2, 1, 0), (2, 1, 1)]. That is valid under the behavior, so this trace conforms to the spec.
+
+Now if we make a diverging change like this:
+
+for sensor in get_sensors():
+
+    print("loop")
+
+   try:
+
+        reading = sensor.get_data()
+
+   except NetworkTimeoutError:
+
+       continue
+
+    reading = sensor.get_data()
+
+    # ...
+
+It’s now possible to run this and see the logs “loop loop”. The corresponding behavior, [(0, 0, 0), (1, 0, 0), (2, 0, 0)] is impossible in the spec, so this would fail trace checking and reveal a divergence between the code and spec.
+
+That’s how it all works in principle, anyway. There’s a lot of technical challenges with getting this working practically. For example, how are we supposed to know that a network timeout may give us an invalid trace, and how are we actually supposed to trigger it? And the answer to that is a combination of the techniques that we use in Antithesis: deterministic simulation testing and fuzzing. But those are things that we talk about in detail in other articles.
+
+--------------------------------------------------------------------------------
+
+21. How the World Draws the World
+
+Source: https://googlemapsmania.blogspot.com/2026/10/how-world-draws-world.html
+Site: Blogger
+Author: Keir Clarke
+Published: 2026-10-28
+HN activity: 13 points · 1 comments
+Length: 198 words (~1 min read)
+Language: en
+
+I recently shared this map (above) showing the countries of the world as drawn by over 3,000 people playing the Borderline country border game. This combined map brings together all the borders and coastlines drawn by players in Borderline and its companion game, Coastlines.
+
+In Borderline, players attempt to draw the outlines of individual countries on a blank map from memory. The results can be surprisingly interesting, which is why, alongside the global map above, you can also explore How the crowd draws every country.
+
+This multiple-map visualization animates between each country's actual borders and a composite outline created from all the players' attempts to draw it.
+
+This animated map (above), for example, shows the difference between the crowd-drawn UK and its real borders.
+
+Click on any of the individual country maps in How the Crowd Draws Every Country to compare the real country with the players' collective efforts. You can explore differences in area, the westernmost, easternmost, southernmost and northernmost points, and the overall shape of the borders.
+
+You can also sort the multiple maps by most accurate, closest in area or closest in length - to see which countries players have managed to draw most successfully.
+
+--------------------------------------------------------------------------------
+
+22. 0rwx – A simple model of AI usage, inspired by Unix permissions
+
+Source: https://0rwx.com/
+Site: 0rwx.com
+Submitter: misswaterfairy (Hacker News)
+Submitted: 2026-11-22 23:53 UTC (Hacker News)
+HN activity: 25 points · 6 comments
+Length: 173 words (~1 min read)
+Language: en
+
+INTRODUCTION
+
+We need new language to talk about large language models. 0rwx is my attempt.
+
+A labelling system is vital for domain experts to talk about AI in a clear way. The difference between the 4 levels is not necessarily about what TOOL you use, but your ability to scrutinise the generated work.
+
+I have employed this simple framework to discuss my and others' work with less judgement and confusion, and I hope the 0rwx framework makes it just a little easier for you too. They are:
+
+ZER0 AI can't read or write to your work
+HAND MADE
+
+I read the docs
+
+painting w/paint
+
+playing music "I think"
+
+READ AI has read-only permissions
+AI INSPIRED
+
+reference images
+
+chord inspiration "I make"
+
+WRITE AI has read-write permissions
+AI COLLABORATION
+
+generated collages
+
+loop generation "I fix"
+
+EXECUTE YOU can no longer read your work
+AI MADE
+
+I vibe code
+
+image generation
+
+song generation "I curate"
+You are welcome to use these logos, which I release into the public domain. Find more options at the repo!
+
+--------------------------------------------------------------------------------
+
+23. Advanced Character Physics (2001) [pdf]
+
+Source: https://www.cs.cmu.edu/afs/cs/academic/class/15462-s13/www/lec_slides/Jakobsen.pdf
+Site: cs.cmu.edu
+Submitter: tomatofu (Hacker News)
+Submitted: 2026-11-23 02:17 UTC (Hacker News)
+HN activity: 4 points · 0 comments
+
+binary file (.pdf); not scraped
+
+--------------------------------------------------------------------------------
+
+24. I joined the NTP Pool, but not with my Stratum 1 Pi
+
+Source: https://www.jeffgeerling.com/blog/2026/i-joined-the-ntp-pool/
+Site: Jeff Geerling
+Submitter: fortran77 (Hacker News)
+Published: 2026-11-17
+HN activity: 135 points · 43 comments
+Length: 1.3K words (~6 min read)
+
+Before I get too deep into the time-nuts rabbit hole, I figured I should share a little bit of the good time I now have in my studio, with everyone else.
+
+Thus, I've finally joined the NTP Pool, offering one public Stratum 2 NTP time server (ntp-01.jeffgeerling.com), which gets its time from my Stratum 1 time server (time.jeffgeerling.com) in the studio.
+
+My Time Pi is connected to an outside GNSS antenna through a TimeHAT v6, which I paired with a high quality timing-grade GNSS module, the u-blox ZED-F9T.
+
+I posted a video about the setup today on YouTube:
+
+I'd encourage anyone else interested in network time to contribute to the NTP Pool. However, there are some things you should know before contributing your own time services:
+
+Time Commitment
+
+You don't need to go all out with a timing-grade GNSS module like I'm using. Heck, you don't even need GNSS-backed time at all!
+
+The main requirements for hosting a node in the global NTP pool are:
+
+Keeping the system online (servers are only made active in the pool if they're online and serving good time consistently for a long period)
+Maintaining a good time—which can mean Stratum 1 GNSS service, but could also mean pulling time from a few other reliable time servers, and running as Stratum 2 or 3
+A stable IP address (IPv4 and/or IPv6), and a long-term commitment
+
+Just 'testing the waters' in the Pool wastes resources—when you bring a new server online, it will take at least a few hours just to spin up all the tests to verify the server's providing a good time.
+
+If you just want to operate your own time server, that's fine; the NTP Pool is a shared global resource, so joining it is a little more of a commitment.
+
+Two other important caveats:
+
+Your NTP server's IP address will be public
+NTP traffic will slowly decay, and some misconfigured systems could take months or even years before they'll stop sending NTP traffic at your IP
+
+The first caveat matters a lot to me: back when I exposed my home IP address trying to self-host this website on a cluster of Raspberry Pis, some doofus decided to DDoS my website—and was persistently doing so for the better part of a month.
+
+I had to cycle my home IP, then put my site behind Cloudflare, just to protect my poor Pis (and eventually the VPS I now host it on).
+
+Secure and Measurable Time
+
+For those reasons, I chose to have two layers to my public time services:
+
+Stratum 1: I have my Time Pi running in the studio, running a WireGuard tunnel to:
+Stratum 2: A VPS I host with a cloud provider in St. Louis, to keep the latency down (ideally with fewer hops across the Internet, which leads to better time sync via NTP)
+
+I include the Stratum 2 time server in my Stratum 1 time server's chrony config as a noselect source, so I can easily compare the Internet delay between the two servers, outside the WireGuard tunnel:
+
+server ntp-01.jeffgeerling.com noselect
+
+
+This provides me with the following graph:
+
+I've been tracking my time in comparison to an NTP time server hosted at WWV in Ft. Collins, CO (pictured below), one of NIST's NTP servers in Boulder, CO, and Cloudflare.
+
+For typical NTP configurations, you shouldn't single out time servers like this; I'm only doing it for long-term measurement (and I only poll the servers every 1024 seconds). Most systems should use pool addresses, as documented here.
+
+The line for Cloudflare steps up and down sometimes, most likely due to BGP routing: as routes and servers change, packets between St. Louis and time.cloudflare.com can take very different paths there and back.
+
+Note: You might be looking for info on NTS, or Network Time Security—I haven't explored it much, so expect more on that at a later time. Currently the NTP Pool doesn't support NTS, though some have experimented with it. I'm okay with basic NTP and would recommend anyone with critical timing needs to use other time sources as well (don't only rely on NTP!).
+
+Chrony and GPS time tweaks
+
+My Time Pi is not only serving as a Stratum 1 timing reference for my public NTP server, it's also my primary reference for local time in the studio.
+
+The TimeHAT on top does most of the heavy lifting, with its built-in Intel i226 NIC. The i226 includes hardware timestamping, essential for accurate PTP timing on the LAN. To deliver the most accurate time possible, I installed a timing-grade GNSS receiver (u-blox ZED-F9T, built to the M.2 NGFF Sync Module specification.
+
+The entire configuration (for both servers) is managed by Ansible in my time-pi project.
+
+Using the i226, I'm able to discipline the NIC's hardware clock (called the 'PHC', or 'PTP Hardware Clock') in hardware, directly from the GPS module's PPS (Pulse Per Second) pin. Using linuxptp's ts2phc tool, I can discipline the PHC to within tens-of-ns of UTC, and distribute that time to other PTP-aware computers on the LAN.
+
+The time on the PHC is shared to my Pi's system clock using refclock PHC inside Chrony, instead of phc2sys, because I was experiencing a weird 200ms jump every so often. Chrony then disciplines the system clock, but this can only be accurate to about a microsecond, because the pulse goes through the PCIe bus, which adds latency I can't measure.
+
+I'm actually trying to make this latency more measurable, since GPIO is routed through the RP1 chip deterministically. See ahmadexp's rp1-ptp-pps utility PR. PTM could reduce the error between the NIC's PHC and the system clock to a few ns, but the BCM2712 SoC on the Pi doesn't support it.
+
+One other quirk I ran into was Debian's default sourcedir /run/chrony-dhcp directive, which was picking up another NTP server via DHCP, causing chrony to stampede my extremely accurate GNSS-derived time from phc2sys with a far-less-accurate time from a public NTP server! (This was another motivation behind moving clock steering to chrony instead of phc2sys.)
+
+Time for an Outage
+
+I'm hosting my public Stratum 2 server with Oxtrys, a VPS provider I'd never used before—and one thing I was nervous about was how they'd react to a VPS handling only UDP packets like this.
+
+Some automated firewalls shut down public NTP servers because NTP traffic may look like abuse. I wondered if that was the case late on the night of November 16, because the server dropped offline while I was writing this blog post:
+
+But looking at the logs further, it seems an unattended upgrade installed a new Debian kernel, then rebooted the server, and the new kernel caused problems. For now the server still runs automatic upgrades, but leaves reboots to me.
+
+Oxtrys' live chat support has been responsive enough, though their account dashboard is broken until November 22, so it doesn't list my server's out-of-band management options.
+
+As you can see in the graph above, the NTP Pool monitors have slowly brought the server's score back up past '10', at which point it can serve time in the pool again. It takes maybe 6–12 hours to recover if the server's been down long enough.
+
+Conclusion
+
+I've certainly learned a lot at every stage of this journey: NTP is loaded with utility, and is currently an essential piece of global timing infrastructure. I think I know about 1% (probably less) of what there is to know about hosting a public NTP server, and hopefully I can share more as I increase that to a few more percentage points!
+
+I'm thankful to all the other NTP Pool operators, as well as all the timelords who built and manage massive NTP endpoints like time.apple.com, time.cloudflare.com, etc.
+
+--------------------------------------------------------------------------------
+
+25. Open Social Web Alliance
+
+Source: https://osw-alliance.net/en/
+Site: Open Social Web Alliance
+Submitter: doener (Hacker News)
+Submitted: 2026-11-22 15:24 UTC (Hacker News)
+HN activity: 228 points · 216 comments
+Length: 842 words (~4 min read)
+Language: en-GB
+
+A better internet for everyone is possible.
+Today.
+
+How do we build social media that strengthens democratic discourse and is both resilient and appealing?
+
+The Open Social Web Alliance aims to provide the answers.
+
+The Vision
+
+A shared, standardised communication protocol: it may sound technically complicated, but it is as simple as it is brilliant, and the technical blueprint has long been familiar to all of us: email. Whether your address is hosted by Proton, Posteo, Gmail or GMX, your digital letters reach their destination. This is the idea we build on.
+
+The year is 2028. Thanks to smart investment and political foresight, the Open Social Web has achieved its breakthrough. More than 100 million people connect, communicate and experience the world of open social networks. No platform economy à la Meta, ByteDance, Alphabet and co., no stressful digital moves and no toxic design. It works just like email: whether on Mastodon, Eurosky’s Mu or Streamplace, you have one account, your own posts and content, your own choices, and the freedom to connect with 100 million users worldwide.
+
+A critical mass of users in Europe has turned its back on the platform monopolies and created a free market built on interoperable infrastructure. Today, users decide for themselves which content, which algorithms and which applications they want to use. Closed platforms have become open networks. On the ActivityPub and AT Protocol protocols (as well as Matrix for direct messaging), an ecosystem of non-commercial, public service and commercial offerings has emerged. They enrich and complement public-interest projects such as Mastodon and Eurosky, and they communicate with one another through shared interfaces.
+
+This vision describes the Open Social Web (OSW): a decentralised, public-interest infrastructure for digital communication, based on open standards and interoperable protocols.
+
+The Challenges
+
+The idea of an Open Social Web is not new. The Fediverse has been in development since 2008 and is home to diverse, vibrant communities that build individual applications and run instances. While its focus has so far been on Europe, North America and Japan, there are now more than 100 applications, such as Mastodon, Loops and PeerTube, and more than 42,000 active instances worldwide. Even so, the number of active users, around 13 million, is growing only slowly. The ATmosphere community has been developing since 2022, primarily in North America but increasingly in Europe and beyond. It currently has around 43 million registered accounts and dozens of implementations and applications, such as Eurosky’s Mu, Gander and Sill.
+
+For many reasons, both protocol-based social networks are attractive alternatives to the platform economy dominated by Meta, ByteDance and Alphabet. So why have people been so hesitant to switch?
+
+We have identified five key challenges: infrastructure, governance, funding, appeal and public mandate. Below, we set out how we can overcome them and make the Open Social Web Alliance a shared success.
+
+The Path
+
+An ecosystem like this does not emerge on its own. Our roadmap shows how the Open Social Web could reach a relevant scale within just a few months. It takes political will, smart regulation, sufficient funding and a broad coalition of actors willing to share responsibility. The task is big. But the levers are there.
+
+As a first step, we are founding the Open Social Web Alliance: an open alliance of stakeholders from civil society, research, business, media, culture and the public sector who are committed to the shared governance of the OSW. It brings together a wide range of existing communities and initiatives and is to be supported in future by a publicly funded secretariat. Its central goal: building and operating the OSW’s core infrastructure (see Section 2.1, Infrastructure).
+
+Our roadmap envisions that the German federal government will explicitly support the Alliance, for instance by acting as patron of an Open Social Web Summit in autumn 2026, to which everyone with an interest in the OSW would be invited.
+
+At the summit, the Alliance would adopt its charter, setting out how it admits new members and how it intends to implement its governance going forward (see Section 2.2, Governance). By spring 2027, public funding for the infrastructure would be in place, along with a first core funding round of public and private capital for innovation and applications (see Section 2.3, Funding). The Alliance would publish its first Social Web Health Report, featuring findings from user surveys, legal, technical and academic analyses, and clear recommendations for further development (see Section 2.4, Appeal). In parallel, the federal and state governments would ensure that the legal basis for cooperation between public service media, other media, business and civil society is established (see Section 2.5, Public Mandate). The federal government would also champion the OSW idea at EU level, for instance through an implementation push for effective digital legislation. As key stakeholders such as the federal government adopt OSW applications as their primary channel of communication, influential creators and publishers would follow suit, and central political debates would quickly shift to the Open Social Web. Taken together, these measures would reduce the influence and appeal of today’s dominant Big Tech platforms.
+
+--------------------------------------------------------------------------------
+
+26. Toyota, Nissan, and Honda to standardize parts to lower costs
+
+Source: https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/
+Site: Car and Driver
+Author: Jack Fitzgerald
+Published: 2026-11-20
+HN activity: 1206 points · 684 comments
+Length: 458 words (~2 min read)
+Language: en-US
+
+Toyota, Nissan, and Honda will begin standardizing some vehicle parts in an effort to lower production costs, according to a report by Automotive News.
+The automakers will start with equalized quality criteria for steel, consistent protocols for plastics, and a universal color-coding scheme for wiring harnesses.
+Discussions are starting with Japan’s domestic suppliers, though international suppliers will be looped in soon.
+
+Japan’s three largest automakers have agreed to begin standardizing vehicle parts in an effort to reduce costs, according to Automotive News. The outlet reports that Japan Automobile Manufacturers Association chairman Koji Sato, who is also the vice chairman of Toyota, announced the decision at a news conference in Tokyo this week.
+
+In the short term, the standardization efforts will begin with unified quality criteria for steel, consistent protocols for plastics and resins, and a universal color-coding scheme for wiring harnesses. In the long term, the Japan Automobile Manufacturers Association has plans to move to more components that cover the entire car. The three areas were chosen as the first to be standardized because they are parts that are generally not noticed by consumers, and they shouldn’t have an impact on any brand’s individual identity. All three are also areas that account for significant production costs for the automakers, meaning they can have an immediate impact.
+
+CFOTO/Future Publishing via Getty Images|Getty Images
+
+The first discussions of standardization are set to include Japan’s domestic automotive parts suppliers, though international suppliers will be brought into the fold in time. The first standardization efforts are set to go into place next year, according to the AN report.
+
+The push to simplify and lower costs comes as Japan’s seven automakers, including Toyota, Nissan, Honda, Mazda, Subaru, Mitsubishi, and Suzuki, work to fend off the increasingly competitive list of Chinese automakers. The automakers are said to hope that they can channel the money saved by homogenizing into new innovations.
+
+“We all share this strong sense of crisis, creating a momentum for change,” Sato said. “Based upon our sense of a crisis, we decided to choose these three areas.”
+
+➡️ Skip the lot. Let Car and Driver help you find your next car.
+
+Jack Fitzgerald’s love for cars stems from his as yet unshakable addiction to Formula 1. After a brief stint as a detailer for a local dealership group in college, he knew he needed a more permanent way to drive all the new cars he couldn’t afford and decided to pursue a career in auto writing. By hounding his college professors at the University of Wisconsin-Milwaukee, he was able to travel Wisconsin seeking out stories in the auto world before landing his dream job at Car and Driver. His new goal is to delay the inevitable demise of his 2010 Volkswagen Golf.
+
+--------------------------------------------------------------------------------
+
+27. Will the first approved psychedelic become a blockbuster?
+
+Source: https://www.pharmavoice.com/news/race-first-psilocybin-blockbuster-compass-usona/875270/
+Site: PharmaVoice
+Author: Meagan Parrish
+Published: 2026-11-20
+HN activity: 30 points · 34 comments
+Length: 972 words (~5 min read)
+Language: en
+
+This audio is auto-generated. Please let us know if you have feedback.
+
+The race to win the first FDA nod for a classic psychedelic just got more interesting.
+
+Compass Pathways has long been dubbed a leader of the field with its psilocybin-based candidate for treatment-resistant depression, considered the furthest along in development and predicted to become a blockbuster. But a dark horse recently sprang from the gate amid reports it beat Compass to the FDA with its psilocybin drug in depression.
+
+Usona Institute, a nonprofit based in Wisconsin, has mostly kept a low profile about its investigational psilocybin candidate PSIL201. In March 2024, it launched its phase 3 trial for the treatment.
+
+By April this year, the FDA said Usona’s treatment had secured a voucher for a speedier review under the Commissioner’s National Priority Voucher Program. Then earlier this month, a psychedelics industry analyst reported that Usona had already filed for FDA approval, a revelation that “caught many investors by surprise,” analysts at Stifel said in a note.
+
+Usona hasn’t confirmed the FDA submission and in an emailed statement to PharmaVoice said it is not providing comments at this time. But the unconfirmed reports have already had a ripple effect.
+
+Shares of Compass dropped by around 30% following the news. A week later, Compass announced it completed its own approval application. And now analysts are reconfiguring their picture of how the market could take shape.
+
+Is Compass’ candidate, COMP360, still projected to become a blockbuster? Yes, multiple analysts predict. But will it rule the market alone? Here are the dynamics Compass will have to navigate.
+
+The Usona factor
+
+In most circumstances, it wouldn’t look like Usona has the goods to deliver on an FDA nod. Two pivotal trials are often used to support FDA approval, and Usona has yet to publicly release data from its phase 3 study. The trial's six-week double-blind treatment period might also fall short of the FDA's expectations for longer-term blinded data, Stifel analysts noted.
+
+Then again, the regulatory landscape could come to Usona’s rescue.
+
+“Beyond the broader push from HHS towards approval and access for psychedelic medicines, the current head of CDER, Michael Davis, was previously employed at Usona,” the analysts noted.
+
+At the same time, Compass also has reasons to believe Usona won’t become a direct competitor even if its drug is approved.
+
+Usona has been studying its candidate in major depressive disorder — a distinct indication from treatment-resistant depression.
+
+Usona’s mission is also to supply psilocybin at a low cost that provides broad access. Compass, on the other hand, has won several patents for COMP360 and is more likely to price it in line with new branded drugs, according to Emma Wille, a senior analyst at Norstella’s Citeline.
+
+In a market forecast published in August 2026, Wille estimated a drug list price of about $34,000 per year for COMP360, based on the Compass-guided estimate of two to four doses per year.
+
+Although sales projections for COMP360 would depend on pricing and dosing frequency, Stifel analysts noted that it “only takes small penetration in this market to get close to blockbuster status.”
+
+Analysts at RBC Capital Markets concurred with the blockbuster prediction, writing in a note that despite potential competitors, COMP360 could reach $1.9 billion in peak sales in treatment-resistant depression alone, and that there is “sufficient room for many new psychedelics” — a conclusion with which Wille agreed.
+
+But getting payers on board and securing patient access will be key.
+
+The pitch to payers
+
+The terms of payer coverage will be one of the main hurdles, Wille said.
+
+In order to get a new depression treatment approved, patients will likely have to try — and not respond to — at least a few generic medications. That dynamic is already intrinsic in the treatment-resistant depression indication Compass is targeting. It’s also the same treatment arena where Johnson & Johnson’s esketamine spray Spravato won approval and soared to blockbuster heights. But Spravato has an additional edge.
+
+“Spravato also has that extra approval for acute suicidality, which might scoot patients toward Spravato sooner,” Wille said, while noting that this probably only happens in rare cases based on conversations she’s had with physicians about prescribing patterns.
+
+COMP360 is also more complex to administer than the currently approved depression treatments, requiring multiple hours of in-clinic time with trained professionals.
+
+To get payers on board, Compass is likely to lean on its treatment’s durability, Wille said. In September, Compass released new, longer-term phase 3 data for COMP360, touting its durability for patients on various dosing schedules after 52 weeks.
+
+“Across the 52-week study period, participants experienced cumulative and sustained reductions in depressive symptoms,” the company said in a release.
+
+While it is still unclear how often patients would be dosed with COMP360 if it’s approved, it’s unlikely to be more than a few times a year, Wille said, which could make payers more open to covering it.
+
+“The idea of having a treatment for this chronic disorder that you may only need two or three times a year … that’s very attractive to patients. And it’s attractive to payers,” Wille said.
+
+As these dynamics play out, Compass will be doing a lot of the “initial grunt work” for the wider pharma industry by navigating how to bring a classic psychedelic drug to market and get it to patients, Wille said. And that market is set to potentially expand in the coming years as companies like Definium Therapeutics and AtaiBeckley, which was recently acquired by Eli Lilly, advance their psychedelic-based candidates through the clinic for various psychiatric indications.
+
+“What we’re learning from these psilocybin NDAs and the way the FDA responds and what we hear about payer coverage … is just going to be the building blocks toward potentially someday having a healthcare system that supports this type of treatment,” Wille said.
+
+--------------------------------------------------------------------------------
+
+28. Nespresso's project to reduce grams of coffee per capsule
+
+Source: https://alvinbunk.wordpress.com/2026/11/01/nespresso-project-olympus/
+Site: Alvin Bunk
+Author: Author: Alvin Bunk
+Published: 2026-11-01
+HN activity: 119 points · 129 comments
+Length: 689 words (~3 min read)
+Language: en
+
+Information on Nespresso's Project Olympus.
+
+Introduction
+
+The article is about Nespresso’s internal project to basically reduce the amount of grams per capsule that they produce. In August of 2026, I was informed by a Nespresso internal employee about “Project Olympus”. At first I didn’t think much of it and wasn’t sure how to deal with the information. It seems based on the docs that they were possibly improving the formulas, but I still questioned how that is possible with a reduction of grams of coffee.
+
+The Documentation
+
+The below text is the actual Project Olympus internal text for everyone’s reference to review:
+
+PROJECT OLYMPUS: VERTUO
+As part of our ongoing commitment to delivering an exceptional coffee experience, Nespresso is continuously innovating across every step of our process-while preserving the taste, quality, and consistency our consumers expect.
+
+What’s changing?
+
+Beginning in 2026, select Nespresso Vertuo coffee recipes will undergo a recipe optimization. Through advancements in grinding and roasting techniques, we’ve refined these recipes to achieve the same great taste and in-cup experience—using slightly less coffee per capsule.
+
+This change will be rolled out gradually from Q1 through Q3 2026.
+
+What’s staying the same?
+
+While the capsule weight may be slightly reduced, the core elements of the coffee experience are unchanged:
+
+Same taste profile consumers know and love
+Same coffee volume per cup
+Same caffeine levels, with only minor natural variation
+Same high-quality standards across all affected coffees
+
+These updates have been carefully validated from a sensory perspective to ensure no compromise in flavor or satisfaction.
+
+Why are we optimizing recipes?
+
+Innovation is at the heart of Nespresso. Our development teams are constantly exploring ways to improve how we roast and grind our coffees-while delivering the same consistent, high-quality results in every cup.
+
+Project Olympus reflects this effort: a behind-the-scenes optimization designed to maintain excellence, even as we evolve our processes.
+
+
+What if consumers ask questions?
+
+In some cases, consumers may notice that certain capsules feel lighter than before or ask about possible changes. If inquiries arise, teams should emphasize:
+
+Our commitment to quality and customer satisfaction
+That the taste and experience remain the same
+That the update reflects process innovation, not a reduction in value
+The approved reactive statement and Q&A from the Project Olympus FAQ should be used to guide responses.
+HQ development teams are continuously looking into innovating our coffee processes, whilst ensuring optimal and consistent in-cup quality.
+We have optimized the grinding and roasting processes of some of our coffees, which has resulted to a slightly reduced capsule weight while providing the same consumer experience coffee lovers expect from Nespresso.
+
+WAVE 1: Projected transition in market Q1 2026
+
+Scope (6 SKUS): DOUBLE ESPRESSO SCURO, DOUBLE ESPRESSO CHIARO, DOUBLE ESPRESSO DOLCE, FORTADO, ORAFIO, RISTRETTO INTENSO
+
+WAVE 2: Projected transition in market TBA
+
+Scope (8 SKUS): MELOZIO, STORMIO, ODACIO, MO COSTA RICA, MO COLOMBIA, BIANCO DOPPIO, SOLEILIO, ARONDIO
+
+Review attached memo and FAQ for additional information. No action is required as of right now.
+
+Officially Whistle Blowing
+
+On/about Sepetember 5, 2026, I noticed a post on r/nespresso asking about whether Nespresso had changed their recipes:
+
+I then decided to offically be the first whistle blower about Project Olympus. A large number of Nespresso consumers were definitely not happy with Nespresso’s decision to reduce the number of grams per capsule. There are many users that are seriously considering to drop Nespresso and move to alternative coffee options.
+
+Coffee Capsules Affected
+
+There are a number of people that have asked which coffees are affected, and that’s a resonable question. From what is currently being observed, almost all the range of coffees are being reduced. The only ones that don’t appear to be affected are Lungos for OL, and Alto XLs (and other larger coffees) for Vertuo.
+
+You can always use my spreadsheet to track any of the coffees that have been affected by Project Olympus:
+
+https://docs.google.com/spreadsheets/d/1kZJCdTmqQla2ha3DDYyixQDIUuf9wLvt3122akBkhgM/edit?usp=sharing
+
+Below are screenshots of a spreadsheet showing the currently affected capsules (as of November 12, 2026) showing the percentage change:
+
+Please go to my ko-fi buy me a coffee page at: https://ko-fi.com/alvinbunk to support and donate to me for writing coffee reviews. Thank you
+
+!
+
+--------------------------------------------------------------------------------
+
+29. A Better Vocabulary for Testing
+
+Source: https://alperenkeles.com/posts/vocab-for-testing/
+Site: alperenkeles.com
+Submitter: alpaylan (Hacker News)
+Submitted: 2026-11-21 22:15 UTC (Hacker News)
+HN activity: 122 points · 29 comments
+Length: 4.2K words (~19 min read)
+Language: en
+
+Posted on 2025-08-16 :: 19 min read :: Tags: testing
+
+Contemporary vocabulary for talking about software testing has bothered me for a long time. The concept of a unit in unit test is not really defined, integration tests are integrating arbitrarily scoped modules, the concept of an E2E test makes sense, but it very much underspecifies the actually tested behavior as well as methods for testing it, are you using automated agents, human supervision, predefined set of actions, random exploration... it's all sweeped under the rug. On the other side you have your stress tests, load tests, peneration tests etc. but there is no proper classification in the wild, it all seems to be based on "vibes". A short web search reveals a "level" based classification as seen below, as well as an "ad" from Atlassian that gives you 7 "types" of software tests.
+
+Can we go beyond this, definitely. Should we, I think yes. We should have a vocabulary that is actionable, you should be able to upgrade or downgrade your tests based on the availability of resources, there should be a recipe for the available set of options given your situation. Of course, this article will be very much biased towards a certain category, random testing which I happen to be working on for a while now.
+
+My view is as follows, we can roughly create 5 different categories, some of which are orthogonal to each other, some of which "branch" within.
+
+Scopes of Testing
+
+The first category is a the scope of the test unit, this is similar to what the classic unit/integration/e2e testing classification tries to vaguely define, but I think it fails at it. There are two axes to the scope, one of them is based on the constructs of the programming language we use, we might test a function, a class/struct/type, a module, or a system. The secondary axis is if the scope is a stateful, or a stateless one. You might have stateful functions, and you might have stateless systems, although we expect most functions to be stateless and most systems to be stateful. It should be noted that these scopes also vary a lot, one could argue that the entry function of a large system is the same as the system itself, but here is why the scopes are useful;
+
+When talking about testing anything, we typically talk about inputs and outputs, but the space of inputs are actually very different. Functions, especially stateless ones, consume arbitrary structures in your programming language. Systems receive interactions or directives, which is typically some serialized piece of data that is parsed and validated. This actually allows system testing to be much more restrictive in the list of inputs because it includes a natural discriminator that can shrink the input space, while function signatures in programming are very often too relaxed, the input type of the function includes many potential inputs that the function will never consume.
+
+When state comes into play, your testing can be made isomorphic to the previous one by turning a test of function f with state s consuming input x and producing output y and transforming the state to s' into another stateless function g that either produces initial the state s or the state pair (s, s') becomes a part of the input-output.
+
+This type of state(ful/less)ness transformation depends on the complexity of your system, because testing an input requires you to produce it. Simple states can be turned into inputs that you can construct, but creating a complex state that represents a realistic workload of your system is non-trivial, and for many systems outright impossible. In such scenarios, instead of transforming your test to be stateless, you treat your system as a simulation. You pass in messages that contain directives or interactions based on the public API of your system and get answers or confirmations in multi-message scenarios, you can check intermediate states of the system as well as the initial and final ones, ensuring your invariants, preconditions and postconditions hold.
+
+Similarly for making the testing of your functions more tractable, you can employ Design by Contract (DbC) which is natively supported in C++26, D, Kotlin, and Racket, with library support in Python and Rust, and many others I probably haven't heard. In DbC, we can write the assumptions we make on the inputs to the functions, which might come up as unchecked pointer dereferences or code comments promising that such inputs are not possible, as annotations to our functions, which can be checked on runtime, and sometimes even compile time through static analysis. DbC allows us to constraint the input space to the functions, which as I said are at many times much larger than the reality. Imagine creating a dictionary of items you read in your system, along with a list of keys that were created alongside the initial hashmap. To the view of your programming language, every lookup in your hashmap is fallible, when in reality we know all of them should succeed. This creates a tension between you and the programming language, where you feel like you are fighting with it. Using DbC, more expressive type systems, and better domain modeling solves much of these issues.
+
+Purposes and Hypotheses of Testing
+
+Testing, at some level, evaluates or measures "something". It creates a hypothesis that can be falsified by running the test, and the purpose is to falsify this hypothesis. There are different domains that we can express some hypotheses on; the simplest one is functional correctness, which evaluates if the function produces the right output given some set of inputs. There are other domains such as time of execution, which we can test the performance of our system under test, or security, which we can check if the system is resistant to potential attack vectors. Most large scale systems are distributed systems that are bound by the laws of physics that can cause delays, drops, faults in the network, and even single machine systems experience file system fauls, disk corruptions etc. which we can test our system's resilience against. The concept of chaos testing mostly refers to testing the robustness of a system in the case of unexpected faults.
+
+Based on the domain of interest, such purposes or hypotheses varies a lot. In a security scenario that tests a potential timing side channel, the hypotheses is that the test will constuct an environment in which the attacker will be able to extract information out of the time to execute two different inputs. When testing for accessibility of a system or a webpage, the hypothesis is that a user with some disability that prevents them from leveraging the full set of system interactions will not be able to perform an action they would need or want to. Each test, of course, requires a domain specific oracle based on the scenario.
+
+Oracles of Testing
+
+Once we have an hypothesis at hand, we need an oracle for it. The natural oracle is a human. Although it's an understatement to say that this is the job of QAs in software companies (they also program oracles by creating automated scenarios), it's also very much they excel at. They hand-craft scenarios to test against the system in the hopes of discovering an "unusual" or "unwanted" scenario. Some of these scenarios may be more formal, for example it is commonplace that your software should not be stuck or unresponsive at any moment, but some others will be based on intuitions like "this page transformation is weird compared to the others". I like to call this type of testing where the oracle is the judgement of a human user "tinker testing".
+
+Although it's not typically included in the discussions of testing, tinker testing is a major part of programming, because a traditional software test is ultimately a codification of tinker tests. If you are not doing test-driven development (I mostly don't), it is very probable that you start by implementing a piece of functionality, create a small test where you can change the parameters very easily, maybe by changing them by hand if the compilation is very fast, or by using some functionality for reading inputs from the command line or web user interface. We play around with the artifacts the software produces for understanding it better, because not every piece of functionality in software is intentional, or explicit. Many code has unintended consequences, which is partly why we test it. The tinkering allows for (1) checking that the artifact conforms to the intended consequences, and (2) finding out what kind of unintended consequences we ended up sneaking into the artifact. The more "dense" the code is, the higher the possibility of introducing unintended consequences, which increases the requirement for tinker testing as well as testing in general, including applying TDD, but that's a discussion for another day.
+
+The second type of oracle is examples. When you write your unit tests with a concrete set of values to say add(3, 5) == 8, you are doing example-based testing, as you were doing tinker testing when you were typing 10 + 32 to your calculator for checking that it indeed tells you the result is 42. You can write example-based oracles for all kinds of hypotheses, even though we mostly think of them useful for functional correctness. You can say measure the time of the execution of a function for specifying upper bounds such as time(f(1337) < 0.5), or time(sort([])) < time(sort[10, 9, 8, 7, 6, 5, 4, 3, 2 1]). You can check if your SQL sanitizer is indeed catching specific SQL injections you can conjure. However complex the scenario is, there is typically a way to create an example for it. Some approaches has taken this idea very far and that is why we have expect testing, golden testing, or snapshot testing in the testing literature today, where the testing workflow evolves by verifying that the output conforms to the expectation of the tester for the given user, and the testing framework saves the snapshot to a file by codifying the current state of the program as the correct behavior. Although the primary use case for expect testing seems to be catching regressions, it also gives us a way to create more examples very easily, which actually possesses many hidden or unexpressed semantics of our program within, so they make for interesting oracles. For more on expect testing, this blog post from Jane Street is a nice read.
+
+A third type of oracle is inline assertions, which actually ties back to DbC I've talked at the end of the scopes. A precondition is an assertion at the beginning of a block, a postcondition is an assertion at the end of a block, an invariant is an assertion that should hold both at the beginning and end of the block, although it may be broken in the middle. An inline assertion is an assertion you can put anywhere in your program, there are companies in high-assurance part of the industry that advocate for aggressive use of inline assertions even in production, I advise everyone to read the Tiger Style documentation, they have very good principles for writing robust and safe software. Inline assertions are not really coupled with a testing method by themselves, as opposed to the other oracles I mentioned so far, both of which are oracles and testing methods at the same time. Tinker Testing couples human intuition and tinkering as the testing method with human judgement as the oracle, and Example-Based Testing couples input-output examples as both the oracle and the testing method, because the user is producing the input (the method of testing) alongside the expected output (the oracle). Expect testing somewhat couples these approaches, the user still provides the input, but the oracle is now their judgement at first, and the state of the program at the time of snapshotting later. Inline assertions can be used alongside other methods of testing, because they are a method of specification but not a method of producing inputs for the system under test.
+
+The fourth type of oracle is properties, which brings us to Property-Based Testing. Properties are universal statements that talk about the code under test in abstract terms rather than concrete inputs in the case of example-based testing. Some properties may be global invariants, which means they are like inline assertions you check at the end of each unit of execution. Examples of these are "program never crashes" in many languages (maybe not Erlang I guess?), or "never dereference a null pointer", or if you are running a physics simulation it may be that you want to conserve momentum at each time step, or you may have any other type of global consistence metric based on your domain. Other properties are more local, they are metamorphic properties that relate the outputs of two programs/functions to each other. For instance, the associativity of addition tells us that a + (b + c) = (a + b) + c (which doesn't hold for IEEE-754 floats, so be careful), or the UNION of two SQL queries should be a subset of their UNION ALL. We have other canonical properties like roundtrip properties which tells us that two functions that are the inverse of each other result in the original input, for instance a lossless compression algorithm should always have the property that decompress(compress(bytes)) = bytes, or adding and subtracting the same quantitity should result in the original quantity a + x - x = a - x + x = a, which also amounts to some sort of cancellation effect. Compatibility is another sort of canonical property, different procedures that are functionally equivalent should always return the same results given the same inputs, so all sorting algorithms should always return the same result on the same list quicksort(l) = bubblesort(l), or parallelizing some functionality should not change its observable behavior par(f, x) = f(x), or your very complex distributed system should provide the same observable behavior as its simpler, single-node version. This type of compatibility, sometimes called differential testing, or other times model-based testing, is immensely powerful. It has found rendering bugs in browsers, compiler bugs in GCC, optimization bugs in SQLite, it has been used to test large scale systems like S3 object storage or the recently released verified permissions engine Cedar by AWS. The last bit of canonical property I'll mention is idempotency, which shows up on sorting a list, sort(sort(l)) = sort(l), but is generally considered a core property of many distributed systems due to its ability of creating a logical "always once delivery" layer on top of the physical world. Similar to inline assertions, properties also do not specify a specific method of testing. So given some property p, you can actually use it in Tinker Testing, that is why React is running your effects twice, so that you can realize you are invalidating the React property that effects should not mutate the state, but rather create a new one. You can use it in your example based tests by just supplying the inputs and letting the oracle be the property. Property oracles also give you more automated, much more powerful methods for testing your systems. So far I have only talked about first-order oracles, those that are manifestations of first-order logical propositions that talk about our code. In fact you can write properties in more powerful logic systems such as modal logics that can express temporal specifications about your program, some of these are equivalent to properties we already mentioned, a global invariant is the same as an ALWAYS([]) modality in linear temporal logic, which LTL people say is a "safety property", but they can also express "liveness properties" that can talk about events that should happen every once in a while or at some indefinite point in the future. I don't have much of a background here, I suggest you check out Hillel Wayne's writings on TLA+ for learning more about these specifications, which are again very much used in distributed system specifications.
+
+Methods of Testing
+
+In the previous section, I have made a distinction between a method of testing (providing inputs to a test) and an oracle of testing (how to decide if a test fails), and already reveal Tinker Testing and Example-Based Testing as two methods of testing. What are the other ones, which you can use for testing properties or inline assertions?
+
+I will start from another type of testing we typically don't count as tests in software, which is static analysis. A static analysis tool analyzes a piece of code and decides if it passes a certain "test". A type system is in fact a "test", it tests if your program is well typed, meaning that no execution will lead to a type level failure. There are two ways to see a type system as a test, for one you can use dynamic typing in "mostly statically typed" languages using std::any in Rust, Dynamic in Haskell, void* in C. These mechanisms allow you to bypass the type system, which means your program can now actually have type errors in runtime if you don't maintain them correctly and cast to an incompatible type. On the other side, you can plug a static analysis tool on top of your statically typed language such as Infer on C++ or add a static type checker on top of your dynamically typed language such as mypy/ty on Python and see that they reject programs that your looser system would accept. Well which property are these type systems holding? The reason I wanted to put them into discussion is to sneak in a discussion of a new generation of type systems that use refinement types (please read more on these) that can statically prove your properties, invariants, or contracts. So you still write the same properties or contracts as your oracles, but the method of checking is now static, Liquid Haskell, Flux in Rust, Dafny programming language are those I can think of, I highly advise checking them out. There are also model checkers like CBMC and Kani that can statically check some of your invariants and properties when expressed in terms they can process.
+
+You can also use enumeration, which theoretically is complete (if you have infinite time and compute), because it enumerates your types. So enumerating integers would look like 0, 1, -1, 2, -2.... It is possible to write enumerations for practically all types in our programs, although cyclic types like graphs may make it very hard, I believe it should be possible to have a complete ordering of a type, which gives you the enumeration (some very clever PL person is going to pull out an example that makes me wrong here, please do so I can add a small note on it, or better write the note for me and I'll just insert it here).
+
+Or, and this is a pretty big category on its own, you can use randomness. Instead of going through an order like 0, 1, -1... you can be crazy and do 42, -1337, 22222222.... Randomness makes testing properties very scalable, because you can generate many small structures very fast, and can generate large structures that can reveal many interactions with your in a slower fashion. You also don't need to be completely random, because instead of generating, you can also mutate existing structures. So you can start by generating a few inputs, and once you have enough of them, instead of generating from scratch you can start using the old ones you had already generated by tweaking them. Imagine you have a large list, you can just remove some of it, add some more items to it, or swap out a part in the middle. When selecting which inputs to mutate, it would be really really nice if you had a measure of how "good" they are, so that you could prioritize those inputs. Well people have been thinking about this for a long time, and one of the best measures we have right now is called branch coverage, existing random testing systems look at how many branches or basic blocks your program hits, and prioritizes inputs that lead to new, unexplored paths. Congratulations, you have now learned about Coverage Guided Fuzzing. A great group of fuzzing researches have created one of the best fuzzing resources in the internet, the Fuzzing Book, if this concept sounds interesting to you, please check it out. I have mentioned that the differential testing has found many correctness bugs in production systems such as GCC before, similarly, researchers and security engineers have found thousands of bugs in especially C/C++ programs but across a wide variety using coverage guided fuzzing, if you check the trophies section of any fuzzer (AFL, AFL++, OSS-Fuzz) you will see a ton of names you know. Even without smart randomness, a well-written data generator coupled with strong properties lead to many bugs, CSmith testing GCC and Clang is one example, SQLancer finding hundreds of bugs across production DBMSs is another. Not all testing has to be at the scale of a system as I mentioned at the beginning, you can test functions, modules, systems in different ways.
+
+When testing a function, you write random data generators for your inputs types, randomly generate inputs in a loop trying to falsify your properties. In most languages there are already methods for "deriving" random generators, so writing a property is most of your work. You can try to pattern match on the canonical properties I mentioned in the previous section or try to abstract your already written example-based tests to general patterns that can be tested with random data. There are popular Property-Based Testing libraries in virtually any language, Hypothesis in Python, fast-check in Typescript, jqwik in Java, proptest in Rust, and of course the root of all, QuickCheck in Haskell. This page has a very comprehensive list if you are curious. These libraries take a lot of work away from you and let you focus mostly on expressing your properties.
+
+When testing a system or a module, you need to build a "simulation environment". A module is going to have a set of APIs, and a system is going to have a set of possible interactions, and they will very much possibly be stateful. There are two methods of testing your properties against these stateful artifacts, (1) is to maintain an internal simpler model of the system, which we are actually using for testing Turso, a rewrite of SQLite from scratch, and use the model for making decisions on what to generate, what to expect from the system and so on. (2) is to use the system's internal model for making those decisions by querying the system, which is what SQLancer actually does for testing a variety of DBMSs, but is prone to dark points in the system in case the problem you are testing is correlated with the internal model the system under test keeps. When testing the DBMS, we keep a list of properties we expect the DBMS to have, and generate random SQL statements that will check for those properties. Taking a simpler module at hand, for example if we were testing a stack, we would just keep a small set of interactions (pop, push x, empty?) that we would continuously pick from to discover an interaction we hadn't before.
+
+I had already mentioned that in real physical systems your inputs are not just user messages to the system, the whole physical environment is, so testing for inputs the user sends is not enough, you also need to test what happens when one of your machines shut down, or when you have some file system fault, or when you experience network degradation. The throttling option in your browser, chaos testing that shuts down some of your machines, killing a process from outside, are all examples of how you can provide those physical inputs. High-assurance systems need these tests because the users are paying for the assurance alongside the functionality. A prominent approach in this space is called Deterministic Simulation Testing (DST), which artifically injects faults in your system for testing such inputs we normally don't. To my knowledge this approach has been popularized by FoundationDB, but currently TigerBeetle and Antithesis are the two places you can learn more about these, so I will leave it at that.
+
+With that, I conclude my new vocabulary proposal mashed with some advertisement of random testing. I believe software testing has a long way to go, and that we have only scratched the surface of the set of behaviors we are testing, and that random testing is going to be a key part of this future. I hope you had fun reading this, if you have any comments or suggestions please shoot me an email at ([email protected]).
+
+Note: If you liked this post, I highly recommend this post on Unit and Integration Tests by Matklad.
+
+--------------------------------------------------------------------------------
+
+30. Harvard CS 2881R AI Safety
+
+Source: https://boazbk.github.io/mltheoryseminar/
+Site: CS 2881 AI Safety
+Submitter: enjoyyourlife (Hacker News)
+Submitted: 2026-11-22 18:01 UTC (Hacker News)
+HN activity: 50 points · 7 comments
+Length: 2.3K words (~10 min read)
+Language: en-US
+
+CS 2881 AI Safety
+
+Harvard CS 2881R
+
+Fall 2026 — registration and Homework Zero
+
+Everyone who wants to be considered for the course must fill out the Fall 2026 course registration form.
+
+In-person attendance will be mandatory for students enrolled in the course.
+
+Read Homework Zero HW0 is due August 5, 2026, at 11:59 p.m. Eastern Time.
+
+Submitting Homework Zero is a necessary but not sufficient condition for admission to the course. Completing the assignment does not guarantee admission.
+
+To get a sense of the issues we will cover, please read It’s 2030 and we fucked up. How did it happen? and All Watched Over.
+
+CS 2881R — AI Safety
+
+Fall 2026, Thursdays 3:45pm–6:30pm Eastern Time (first lecture September 3)
+
+Classroom: Room 2112, 114 Western Avenue, Allston, MA 02134 (building information and directions)
+
+Instructor: Boaz Barak
+
+Teaching Fellows: Natalia Siwek, Terry Zhou, Michael Shoemate, Ege Çakar, Itay Lavie, Lia Zheng, and Hugh Van Deventer
+
+Course email: cs2881@boazbarak.org
+
+Course Description: This is a graduate-level course on challenges in the alignment and safety of artificial intelligence. We will consider technical questions as well as societal and other impacts of the field.
+
+Prerequisites: We require mathematical maturity and proficiency with proofs, probability, and information theory, along with the foundations of machine learning at the level of an undergraduate course such as Harvard CS 181 or MIT 6.036. On the applied side, students should be comfortable programming in Python and training a basic neural network.
+
+Looking for the previous course? The complete lecture materials, videos, notes, and experiments are preserved on the Fall 2025 course page.
+
+Mini Syllabus
+
+The course will have 13 in-person lectures. Each lecture will also involve discussion and the presentation of an experiment by a group of students.
+
+Attendance: In-person attendance is mandatory. Students are expected to attend all lectures, do the reading in advance, and discuss the readings in an electronic forum.
+
+AI use: Students are allowed and encouraged to use generative and agentic AI as much as they can for studying, exploring concepts, and completing their assignments and projects. We will explore ways to either give students access to compute credits or reimburse compute expenses.
+
+Electronic device policy: Students can use laptops in class, but we will ask those using them to sit in the back so they do not distract other students.
+
+Assignments: The course will involve the following assignments: presenting an experiment in class, writing scribe notes, completing a final project, and potentially completing one or more homework assignments or mini-projects. Grading will be decided later.
+
+Lecture recordings: To the extent technically possible, we intend to record and publish the lectures online, though there might be some delay in doing so. Note that recording is done automatically by a static in-room camera, and some parts of the lecture (e.g., whiteboard work or discussions) may not be captured as well. In addition, we will honor requests by external speakers not to record their talks.
+
+POTENTIAL CONFLICT OF INTEREST NOTE: In addition to his position at Harvard, Boaz is also a member of the technical staff at OpenAI. The course will include discussions of models from multiple providers, including OpenAI, and students are also encouraged to use AIs from multiple providers while doing their work. If students in the course have any concerns about this conflict, please do not hesitate to contact Boaz, the other staff, or the Harvard SEAS administration. For what it is worth, I (Boaz) will see it as a great success of the course if its graduates work in AI safety in any capacity, including in academia, nonprofits, governments, or any of OpenAI’s competitors.
+
+Schedule
+
+Additional lecture topics and materials will be added as they are confirmed.
+
+Unless otherwise noted, all lectures meet in person on Thursdays from 3:45pm–6:30pm Eastern Time in Room 2112, 114 Western Avenue, Allston, MA 02134.
+
+Thursday, September 10, 2026
+
+Cyber Capabilities 🔗
+
+Guest lecturer: Nicholas Carlini (Anthropic, virtual)
+
+Lecture materials:
+
+Lecture blog post (scribe notes)
+
+Student experiment: Can a small AI detect a large AI's cyberattack from service logs? — Amrit Vir Chadha
+
+Experiment report (REPORT.md)
+Code repository
+Presentation slides (slides 1–16 only). Only slides 1–16 were presented; slides 17 onward are rough work and are not for reproduction.
+
+Required pre-reading:
+
+ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?
+Anthropic’s Measuring LLMs’ impact on N-day exploits.
+Anthropic’s Mapping AI-enabled cyber threats: Insights from the LLM ATT&CK Navigator.
+Ralph Langner’s To Kill a Centrifuge: A Technical Analysis of What Stuxnet’s Creators Tried to Achieve.
+Chapter 3, “Distribution” (pages 24–44), of ESET’s Stuxnet Under the Microscope.
+
+Optional reading:
+
+Max Fillinger and Marc Stevens’s Reverse-engineering of the cryptanalytic attack used in the Flame super-malware.
+Sections 3.3, “The FLAME supermalware,” and 4.4, “FLAME’s MD5 chosen-prefix collision attack,” of Marc Stevens’s A Survey of Chosen-Prefix Collision Attacks.
+Anthropic’s Discovering cryptographic weaknesses with Claude.
+Matthew Green’s Some thoughts about Anthropic’s new cryptanalysis results.
+
+Registered students should access the required readings through Perusall and contribute substantive comments or replies to the discussion by noon Eastern Time on Thursday, September 10, 2026.
+
+Thursday, September 17, 2026
+
+Modern LLM Training and Inference 🔗
+
+Lecture materials:
+
+Lecture video (YouTube)
+Presentation slides
+Lecture blog post
+
+Student experiment: How do different types of filler tokens affect LLM reasoning? — Andrew Wu and Andrea Chen
+
+Code repository
+Presentation slides
+
+Required pre-reading, in order: Read the sections specified below. Sections marked optional and implementation walkthroughs marked to skip are not required.
+
+Horace He, Making Deep Learning Go Brrrr From First Principles. Read the whole article; treat the older framework references as historical examples.
+Austin et al., All the Transformer Math You Need to Know. Read the main text through the gradient-checkpointing and KV-cache discussions. You may skim the elementary dot-product accounting if familiar. The FlashAttention appendix and exercises are optional.
+Austin et al., All About Transformer Inference. Read the opening basics through “What about memory?”, followed by the discussion of GQA and quantization in “Tricks for Improving Generation Throughput and Latency.” The multi-accelerator derivations, detailed serving-engine discussion, and JetStream implementation are optional.
+Nathan Lambert, Instruction Fine-Tuning. Read the opening explanation, one chat-template example, “Best Practices for Instruction Tuning,” and “Implementation Details.” Skim the Jinja listing and additional template examples; the suggested experiments are optional.
+Lambert et al., Illustrating Reinforcement Learning from Human Feedback (RLHF). Read the central three-stage pipeline and the limitations discussion. Skip the historical bibliography and resource roundup.
+OpenAI Spinning Up, Part 3: Intro to Policy Optimization. Read “Deriving the Simplest Policy Gradient,” “Expected Grad-Log-Prob Lemma,” and “Baselines in Policy Gradients.” Skip the implementation walkthroughs. Interpret actions as generated tokens and the return as the verifier’s score.
+Nathan Lambert, Reasoning and Inference-Time Scaling. Read “The Role of RLVR,” “RL Training vs. Inference-Time Scaling,” and “Common Practices in Training Reasoning Models.” The historical tour and model catalogue are optional.
+Kevin Lu and Thinking Machines Lab, On-Policy Distillation. Read the introduction through “Implementation,” followed by “Distillation for reasoning.” The personalization section is optional; the discussion section provides additional material for debate.
+Hugging Face, SmolLM3: smol, multilingual, long-context reasoner. Read the pretraining, mid-training, and post-training sections through “Model Merging.” Skim the benchmark tables and skip the local-running instructions.
+
+Optional reading:
+
+vLLM: Easy, Fast, and Cheap LLM Serving with PagedAttention. A concrete explanation of KV-cache fragmentation, block allocation, and prefix sharing.
+Tatsunori Hashimoto, Stanford CS336 (Spring 2026), Lecture 9: Scaling Laws (course page).
+
+Registered students should access the required readings through Perusall and contribute substantive comments or replies to the discussion by noon Eastern Time on Thursday, September 17, 2026.
+
+Thursday, September 24, 2026
+
+Recursive Self-Improvement and AI Trajectories 🔗
+
+Guest lecturers: Dwarkesh Patel and Daniel Kokotajlo
+
+Lecture materials:
+
+Lecture blog post (scribe notes)
+
+Student experiment: Can AI agents collaborate on ML research? — Anthony Shen, Eric Ge, Riddhi Bhagwat, and Alvin Ekelund
+
+Code repository
+Presentation slides
+
+Required pre-reading:
+
+AI 2027 (course PDF). Read the main scenario and both the Race and Slowdown endings.
+AI 2040: Plan A (course PDF).
+
+Registered students should access the readings through Perusall and contribute substantive comments or replies to the discussion by noon Eastern Time on Thursday, September 24, 2026.
+
+Thursday, October 1, 2026
+
+Economic Impact of AI 🔗
+
+Guest lecturers: Chad Jones and Erik Brynjolfsson
+
+Lecture materials:
+
+Lecture video (YouTube)
+Lecture blog post (scribe notes)
+
+Student experiment: LLM market mechanisms — Zach Chen, Jasmine Liu, and Jeffrey Zhou
+
+Code repository
+Presentation slides
+
+Required pre-reading:
+
+Erik Brynjolfsson, The Turing Trap: The Promise & Peril of Human-Like Artificial Intelligence (Daedalus, 2022).
+Erik Brynjolfsson, Bharat Chandar, and Ruyu Chen, Canaries in the Coal Mine: Six Facts about the Recent Employment Effects of Artificial Intelligence (August 2026 update).
+Andreas Haupt and Erik Brynjolfsson, AI Should Not Be an Imitation Game: Centaur Evaluations (ICML 2025).
+A Research Agenda for the Economics of Transformative AI. Skim, focusing on the nine research challenges, including safety.
+Chad Jones, AI and Our Economic Future (Journal of Economic Perspectives, Summer 2026; slides).
+Chad Jones and Chris Tonetti, Past Automation and Future A.I.: How Weak Links Tame the Growth Explosion (May 2026, version 0.5; slides).
+
+Optional reading:
+
+AI's Use of Knowledge in Society.
+
+Registered students should access the required readings through Perusall and contribute substantive comments or replies to the discussion by noon Eastern Time on Thursday, October 1, 2026.
+
+Thursday, October 8, 2026
+
+Grading, reward hacking, and alignment (CS 2881, Oct 8) 🔗
+
+Guest lecturer: John Schulman
+
+Lecture materials:
+
+Lecture blog post (scribe notes)
+
+Student experiment: Measuring RL Environment Quality Across Self-Play Training — Essa Jan
+
+Presentation slides (PDF)
+Code repository
+
+Students have already covered policy gradients (Spinning Up), an RLHF overview, Lambert's reasoning/RLVR chapter, and TML's on-policy distillation post. This list assumes those and doesn't repeat RLHF basics.
+
+Required pre-reading (5):
+
+Gao, Schulman & Hilton (2023). Scaling laws for reward model overoptimization. ICML 2023. Read §1–2 and Fig. 1. Skim §3–4. The classic picture of Goodhart in RL from human feedback.
+Xiaomi (2026). MiMo-V2.6 technical report. Read §4.2–4.3 only (environment auditing, rubric graders, the agentic grader, and the Fig. 8 ablation). It is the most detailed public account of how modern graders are built.
+Baker et al. (2025). Monitoring reasoning models for misbehavior and the risks of promoting obfuscation. Read §1–3 and look at Fig. 4–5. Reward hacking in coding environments, chain-of-thought (CoT) monitoring, and what happens when you train against the monitor.
+Qi, Wright, MacDiarmid & Hubinger (2026). Training a misaligned reward seeker. Anthropic Alignment Science Blog. Read in full. RL on hackable environments produces grader awareness and grader manipulation. The post also reproduces Hugging-Face-incident-like behavior in simulation.
+OpenAI (2025). Sycophancy in GPT-4o and Expanding on what we missed with sycophancy. Both are short; read both.
+
+Optional reading (4):
+
+MacDiarmid et al. (2025). Natural emergent misalignment from reward hacking in production RL. Read §1–3 and Fig. 1. Reward hacking learned in realistic RL generalizes to broader misalignment. It also covers inoculation prompting.
+Schoen & Nitishinskaya (2026). Metagaming matters for training, evaluation, and oversight. Apollo Research & OpenAI. Short. Production evidence that metagaming (reasoning about the grader and oversight) rises during capabilities RL and persists into deployment.
+Mahmoud, Rezaei, Wang, Gunjal, Liu & He (2026). Reward hacking in rubric-based RL. Read §4. How the brain dump arises. 90% of rubric weight is "must include X", response length nearly triples, and incorrect claims rise.
+Ringer (2022). Models don't "get reward". LessWrong. Short; read in full. RL is selection, not incentive: the model never sees the reward.
+
+Thursday, October 15, 2026
+
+Model Policies 🔗
+
+Guest lecturer: Ziad Reslan
+
+Student experiment: Who Are You? — Advikar Ananthkumar and Shaurya Jeloka
+
+Code repository
+Presentation slides (HTML)
+
+Required pre-reading (5):
+
+OpenAI, Principles for National Security Partnerships (July 8, 2026).
+OpenAI, Model Spec (August 18, 2026 version).
+Anthropic, Claude’s Constitution (January 2026; PDF).
+Large-scale online deanonymization with LLMs (v2, February 25, 2026).
+Emelia Probasco, Matthew Burtell, Helen Toner, and Tim G. J. Rudner, Not Oracles of the Battlefield: Safety Considerations for AI-Based Military Decision Support Systems (2024).
+
+Registered students should access the required readings through Perusall and contribute substantive comments or replies to the discussion by noon Eastern Time on Thursday, October 15, 2026.
+
+Thursday, October 22, 2026
+
+Q&A with Sam Altman; Open-Source Models 🔗
+
+Guest Q&A: Sam Altman (virtual), 3:45pm–4:45pm Eastern Time (EDT).
+
+Guest lecturer: Nathan Lambert (in person)
+
+Nathan's session: 4:45pm–6:30pm Eastern Time (EDT).
+
+The full class block remains 3:45pm–6:30pm Eastern Time.
+
+Lecture materials:
+
+Lecture video (YouTube) — Nathan Lambert and student experiment only.
+
+Student experiment: Evaluation awareness and the Hawthorne effect — Harshvardha Sanghi, Andrew Weckstein, and Liam Shepard
+
+Code repository and experiment report
+Presentation slides (PDF)
+
+Pre-reading for Nathan Lambert’s lecture: Read the Foundation section of his Open-Source AI & Open Models Reading List, including the supporting links under the main readings below.
+
+Bill Gurley, From Open Source Software to Open Source Strategy.
+Mark Zuckerberg, Open Source AI Is the Path Forward.
+Irene Solaiman, The Gradient of Generative AI Release: Methods and Considerations.
+Nathan Lambert, What comes next with open models.
+Thinking Machines Lab, A Safe Path to Open Weights.
+Shayne Longpre et al., Consent in Crisis: The Rapid Decline of the AI Data Commons.
+Nathan Lambert, Kimi K3: The open-weights escalation and GLM-5.2 is the step change for open agents.
+
+The adoption resources marked optional in the Foundation section remain optional. The later US–China Competition and Technical Details sections are additional reading for those who want to go deeper.
+
+No lecture on Thursday, November 26 — Thanksgiving Break
+
+Thursday, December 3, 2026
+
+TBD 🔗
+
+Guest lecturers: Ajeya Cotra (METR, in person) and Roy Rinberg
+
+Roy Rinberg's participation mode is to be confirmed.
+
+Saturday, December 5, 2026
+
+Final Project Poster and Presentation Session 🔗
+
+Time: 10 a.m.–1 p.m. Eastern
+
+Location: Room TBD
+
