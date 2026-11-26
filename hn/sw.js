@@ -1,10 +1,15 @@
-const CACHE_NAME = 'hn-digests-8b942acc';
+const CACHE_NAME = 'hn-digests-9578792d';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
   './favicon.ico',
   './sw.js',
+  './2026-11-26.html',
+  './2026-11-26.epub',
+  './2026-11-26.md',
+  './2026-11-26.txt',
+  './2026-11-26.rsvp',
   './2026-11-25.html',
   './2026-11-25.epub',
   './2026-11-25.md',
@@ -39,12 +44,7 @@ const ASSETS = [
   './2026-11-19.epub',
   './2026-11-19.md',
   './2026-11-19.txt',
-  './2026-11-19.rsvp',
-  './2026-11-18.html',
-  './2026-11-18.epub',
-  './2026-11-18.md',
-  './2026-11-18.txt',
-  './2026-11-18.rsvp'
+  './2026-11-19.rsvp'
 ];
 
 self.addEventListener('install', (event) => {
