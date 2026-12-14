@@ -1,0 +1,4092 @@
+@rsvp 1
+@title Hacker News Top 30 — 2026-12-14
+@author hn-parser
+@source 2026-12-14.rsvp
+
+@chapter 1. CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key
+
+Source: https://nvd.nist.gov/vuln/detail/cve-2026-146431 · Site: nvd.nist.gov · Submitter:
+cyphar (Hacker News) · Submitted: 2026-12-14 00:31 UTC (Hacker News) · HN activity: 120 points ·
+26 comments · Language: en
+
+No extractable content.
+
+@chapter 2. I’m Leaving Canonical and planning to support open source software in Namibia
+
+Source: https://vurt.org/articles/leaving-canonical/ · Site: vurt.org · Submitter: lumpa (Hacker
+News) · Submitted: 2026-12-13 23:31 UTC (Hacker News) · HN activity: 178 points · 39 comments ·
+Length: 1.1K words (~5 min read) · Language: en
+
+Toggle table of contents sidebar
+
+13th December 2026
+
+My last day at Canonical will be 31st December 2026.
+
+2021¶
+
+I joined Canonical five-and-a-half years ago, to become a director of engineering and the
+company’s head of documentation.
+
+I didn’t know what to expect when I applied.
+
+Maybe if I had been a bit more aware and had spent more time doing research (i.e. reading
+software industry hiring scuttlebutt), I would have known to expect an interminable series of
+pointless interviews topped off by summary rejection in a call with the unreasonable and
+autocratic CEO Mark Shuttleworth himself.
+
+In the event all the interviews were illuminating and enjoyable. I did have an interview with
+the CEO; in fact I had to have two, because we spent nearly the full hour of the first one
+disagreeing about what would be the best way to transform the company’s documentation practices.
+
+By the second interview I had decided it was the job I really wanted, so I resolved to keep my
+differing opinions to myself and make sure that I looked exactly like the person that Canonical
+wanted. Unfortunately I couldn’t help myself so we spent most of the next interview also
+disagreeing, and then a few days later I was a bit surprised to be offered the job.
+
+In one of the conversations he said to me: “If you take this role, your mission will be to set a
+standard of excellence in documentation for the entire industry.”
+
+I’d had several interviews with multiple other companies and no-one had said anything like that,
+or shown any sign that they held such ambitions.
+
+2021—2026¶
+
+I have had the time of my life working at Canonical.
+
+People¶
+
+When I joined, there were four people in documentation in a company of 650. Now, there are 40,
+out of 1650 - the team grew several times faster than the company as a whole, and that growth
+has continued (even while other organisations around the world have shed many thousands of
+documentation professionals).
+
+Future documentation headcount and the number of open technical author roles in particular have
+also grown faster.
+
+Maybe that’s the most concrete marker of success, because a company doesn’t choose to invest in
+headcount like that unless the value is demonstrable.
+
+I’m especially proud of the team I hired and built: people from every part of the world, from
+all kinds of professional and academic backgrounds, who keep finding new ways to surprise me
+with their ambition and imagination.
+
+They surprise other people too. I have lost count of the times an engineering manager with a
+technical author embedded in their team has said to me, with some wonder, something like “I knew
+it was going to help us to have an author on the team, but we weren’t expecting it to make that
+much difference.”
+
+Standards¶
+
+We have set standards. We have transformed the way documentation is seen and practised within
+the organisation, and we have completely changed the regard in which documentation professionals
+are held.
+
+It has become a badge of pride amongst engineers not just to work closely with their technical
+authors, but to have made hands-on contributions to documentation themselves.
+
+The values and expectations of documentation are now part of Canonical’s engineering culture.
+For anyone who works in documentation at Canonical there is a lot to be proud of.
+
+Open-source software¶
+
+When I joined, I hadn’t fully appreciated what it meant to call Canonical “an open-source
+company”.
+
+Across the industry, power, wealth and influence are becoming more and more concentrated into
+fewer and fewer hands. Now on the cusp of 2027 Canonical sometimes seems to be one of the last
+significant companies willing to put its open-source money where its mouth is.
+
+Canonical exists to amplify the impact of open-source software. Its commitment to offer the same
+software - with the same quality and power, with the same security and supply-chain guarantees -
+to everyone, whoever or wherever they are in the world, has not wavered. That starts with Ubuntu
+and extends to almost every single product the company makes.
+
+It’s not always apparent from the outside, but it’s something that sets Canonical apart in the
+industry.
+
+Everyone needs to feel that their work has value and I have been exceptionally lucky to find
+myself working for an organisation whose core purpose is one I truly believe in.
+
+2027¶
+
+In the last decade or so, the African open-source movement has been one of the most important
+things in my world.
+
+I’ve been to Namibia ten times, to Ghana and Tanzania twice each and to Cameroon, to help
+organise or otherwise be part of the events of this growing software movement (Canonical has
+supported me in this too, and has also been a generous supporter of the initiatives and events
+themselves as well).
+
+My plan for 2027 is a sustained, dedicated effort to help make a difference through open-source
+software in Namibia. In Namibia I have seen at first hand how the ideas and possibilities
+offered by open source are taken up and turned into tangible value. I believe in the promises
+and I think I can help make more of them come true.
+
+I aim to collaborate with people and organisations in Namibia at every level - in schools, the
+universities, start-ups and established software businesses, professional organisations and
+government departments - with the ambition of helping them find greater success through open
+source.
+
+I think it will be possible to achieve demonstrable (and repeatable) results. I have a plan many
+pages long that includes quantifiable ambitions. It will be my main focus for 2027, and then
+after that I’ll have to find paid work again (I hope to be back at Canonical, but a lot can
+happen in a year).
+
+There are risks but if I am successful in enough of it, I will feel that I was able to do
+something of real, enduring value. I might not have the opportunity later if I put it off any
+longer. I’ll write more about my plans in due course.
+
+In the meantime, I have just a few days left at Canonical. I’m going to miss the company, and
+colleagues, and the purpose we shared; they all deserve to succeed.
+
+Thank you to my colleagues, and to Canonical; it really was great.
+
+@chapter 3. Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release
+
+Source: https://gravitylinux.org/blog/m4-release/ · Site: gravitylinux.org · Submitter:
+ADevWithAnIdea (Hacker News) · Submitted: 2026-12-13 19:39 UTC (Hacker News) · HN activity: 390
+points · 180 comments · Length: 1.5K words (~7 min read) · Language: en
+
+Since the last Gravity Linux progress update, we have made a comical amount of progress:
+
+Support for all M4 class devices and MacBook Neo with multiple desktop environments
+
+Vulkan 1.4 with AAA gaming support
+
+Support for external monitors over USB-C
+
+Completely overhauled audio stack
+
+New GUI installer
+
+M5 RE is complete with imminent Alpha support for M5 Macbook Air
+
+M4 Release
+
+We are proud to announce the Alpha release of Gravity Linux for all M4 Class Macs and the
+MacBook Neo. There are some limitations (listed below). Notably, all devices not tested by a
+member of our core team are temporarily gated behind a togglable Developer Mode flag in our
+installer. That said, on the devices we do own, all major features, including display out and
+Thunderbolt, work and have been tested.
+
+Additionally, we now ship with the option to choose between KDE (our most well tested DE),
+GNOME, and Sway.
+
+You can install this release by running the following command from macOS:
+
+curl -fsSL https://install.gravitylinux.org | sh
+
+Known Limitations
+
+The fingerprint reader does not work (WIP, making good progress here, it already works on M5
+Air).
+
+On the MacBook Neo, the 6GHz wifi band can be flaky. Also, the webcam has more noise than usual
+(we know the solution but implementing it is hard).
+
+Some Thunderbolt 4 features like USB and PCIe tunneling only work on base M4 (Display out works
+on all devices).
+
+HDR can be unreliable. We are working on a refactor of the DCP driver that should allieviate
+this problem.
+
+Power consumption is slightly higher than macOS currently.
+
+Additionally, due to lack of hardware, many devices have not been tested and the support we
+provide is based on extrapolating what should exist based off what we can tell from data alone.
+The devices tested by a member of the core team are:
+
+16in M4 Max MacBook Pro
+
+13in M4 MacBook Air
+
+M4 Mac Mini
+
+MacBook Neo
+
+The devices tested by the community (but not the core team) are:
+
+15in M4 MacBook Air
+
+M4 Pro Mac Mini
+
+Every other device is untested, including any iMac and any 14in MacBook Pro. These devices may
+have bugs that are not present in devices we have tested. Accordingly, they are gated behind a
+developer mode flag in our installer; once they have undergone sufficient community testing,
+this flag will be removed.
+
+AAA Gaming on Gravity Linux
+
+This is the result of extensive work, notably, adding support for Vulkan 1.4 and D3D12 to our
+GPU driver. In our testing, we found that most modern AAA games run with more than acceptable
+speeds. For example, Elden Ring consistently runs around 40-45fps at 1080p on the M4 Mac mini.
+
+Additionally, while we expect that more bugs will be found by various games we have not tested,
+the driver itself has been remarkably stable.
+
+Even the MacBook Neo with it’s 8GB of RAM is capable of light gaming. Here’s Skyrim running:
+
+And Terraria:
+
+Existing users can simply run dnf update --refresh and dnf install steam to start gaming!
+
+Technical Challenges
+
+Running a game built for Windows + x86 on Gravity Linux requires a substantial amount of
+translation. Thankfully, most of it is already done for us by other projects1:
+
+Area Translation Solution
+
+Operating system / ABI Windows → Linux Wine
+
+Graphics API DirectX → Vulkan DXVK and vkd3d-proton
+
+CPU architecture (ISA) x86-64 → ARM64 FEX
+
+Page size 4 KB → 16 KB P3S
+
+Unfortunately, there is one major issue with all of this: performance. All the translation adds
+overhead, which is further complicated by Apple disabling some of the x86 compatibility features
+of their silicon.2
+
+That said, we have some things working in our favor. Namely, Apple Silicon is very fast, and we
+have put significant effort into profiling our drivers and optimizing their power and
+performance characteristics. Our own engineering ability combined with modern LLMs have allowed
+us to thoroughly understand the GPU to remove performance bottlenecks, ultimately resulting in a
+driver that is well tailored to the exact hardware characteristics of Apple Silicon. This
+includes a fully rewritten GPU kernel driver that is substantially faster (we’ve seen over
+double the performance) of the one we originally shipped.
+
+All New Audio Stack
+
+This release ships with beatdropd, our userspace audio daemon built by blackbox reverse
+engineering the macOS audio stack, along with a redesigned kernel driver and supporting
+bootloader changes. It leverages per board and per unit calibration with a sophisticated DSP
+pipeline and fail-closed safety model. We believe this is the best audio stack on any Linux
+laptop, period. It sounds incredible and we can’t wait for you to try it out. For an idea, this
+was my reaction on our Discord the first time I tried it:
+
+Gravity Installer
+
+Our installer was rewritten from scratch in Swift with a focus on simplicity and reliability.
+
+Both GUI and TUI options are available. Additionally, this installer features significantly
+better error handling than the previous installer, with far more validated up front to maximize
+the probability of a successful install.
+
+The Future
+
+M5 and M6
+
+All M5 RE work is done including the GPU driver with full Vulkan 1.4 support with raytracing and
+mesh shading. However, our release is currently blocked on lack of hardware. No member of our
+team owns a laptop with a M5 Pro or Max, and thus we cannot reasonably support these machines.
+We do not feel comfortable shipping a release with no hardware testing. An alpha release for the
+13in M5 Macbook Air should come once macOS 27.3 releases, possibly in under a week. We already
+have a working image that passes all our integration tests on a beta version of 27.3.
+
+We believe that with as little as $10,000, we can provide an amazing experience for all M4, M5,
+and M6 class devices. We further expect that we could add support for all M5 class Macs in 1-2
+weeks if we had access to the necessary hardware.
+
+If you would be interested in sponsoring our project, we now have a Github Sponsors. Thank you
+for your support!
+
+We also do not believe M6 would take long. It appears that Apple has changed many platform
+fundamentals, but we have significant collective experience and have gotten very good at putting
+Linux on Macs. My preliminary estimate would be that RE would take around one week with perhaps
+a one to two more weeks required for integration. This is all moot until we get our hands on an
+M6 device.
+
+Beta Release
+
+Our beta release imposes higher standards for testing and long-term stability guarantees than
+our Alpha, and we want to ensure that we achieve a high bar for the quality of the user
+experience. For this release we have made significant strides in reviewing most of the Linux
+driver code and all of the bootloader code. The beta release will require us to finish this
+progress and generally act as a more professional project. We do not believe this will take too
+long.
+
+Upstreaming
+
+A core goal of our project is to upstream all this support; a goal which we have so far fallen
+short on. We have recently made strides in writing good, upstreamable code with LLMs and look
+forward to sharing more progress on this front soon. We’ve almost run out of feature development
+work (for all the machines we own) anyways.
+
+Join Us
+
+Since our Alpha release, a number of new contributors have joined our project and contributed
+code ranging from hypervisor improvements to new M4 laptop drivers to a M4 Pro GPU driver to
+preliminary M5 support to Debian packaging. This work by such talented and passionate people is
+what makes our project possible. If this sounds like something you would be interested in,
+please join our Discord to help build, learn, or just hang out and chat!
+
+I would also like to thank our existing sponsors: Isaac, sll00, and Jose Angel, and all those
+who have reported bugs, spread the word, or even just stopped by to offer support! We hope we
+can continue to provide value for you all!
+
+–Cody
+
+The AAA gaming on Apple Silicon was first shipped by Asahi Linux on the M1/M2. We use a modified
+version of this stack on M4 and A18 Pro (and we believe that the exact same stack would work on
+M3 with a suitable kernel driver). ↩︎
+
+Specifically, Apple disabled the system register that allows us to turn on TSO, which makes load
+and store translation significantly more costly. The wizards over at FEX have solutions, and the
+translation still works, but it slows things down more than we would prefer.
+
+As for why Apple did this, we believe (with no concrete evidence) that it is due to contractual
+requirements with ARM. In brief, ARM has a business interest in ensuring the cohesiveness of the
+ARM ecosystem and preventing fragmentation. Thus, it makes sense why Apple would disable the
+parts of their SoC that are not fully compliant with the ARM spec. ↩︎
+
+@chapter 4. Photographic VR at 30 FPS on a 90 MHz Pentium in 1994
+
+Source: https://colo.to/vtv.html · Site: colo.to · Author: Eric Gullichsen, December 2026 ·
+Submitted: 2026-12-14 00:45 UTC (Hacker News) · HN activity: 34 points · 4 comments · Length:
+1.1K words (~5 min read) · Language: en
+
+Photographic VR at 30 fps on a 90 MHz Pentium in 1994
+
+VTV Demo, September 1995
+
+In 1990, US Army Major Voorhees at NASA Ames showed me a GE Compuscene 4 flight simulator and
+said texture mapping was why flight simulators would always produce more realistic images than
+personal computers.
+
+My company, Sense8, was developing virtual reality software, and I took that remark as a
+challenge.
+
+Rendering a photorealistic 3D world interactively on an ordinary PC was beyond the hardware of
+the day. But there was another possibility: why not capture the real world photographically,
+then use fast texture dewarping to reconstruct whatever view the user was looking at?
+
+By 1993, I was developing VTV (Virtual TV), a system for exploring prerecorded spherical imagery
+in virtual reality. We began with 220-degree fisheye photographs taken using an absurdly massive
+Nikon Fisheye-Nikkor 6mm f/2.8 lens we borrowed from Intel.
+
+The interesting problem wasn't capturing the images. It was figuring out how to dewarp them fast
+enough for interactive viewing on the computers of the day.
+
+About 30 frames/second on a Dell Latitude XPi P90 laptop
+
+I was developing VTV on my laptop running Windows 3.1. There was no hope of reconstructing a
+detailed 3D world from live video on that machine. Our approach was to start with photographic
+imagery and calculate the appropriate view as the user looked in different directions.
+
+A fisheye lens records a very wide field of view, but in a highly distorted form. To show a
+conventional perspective view, the software had to work out where each point in the displayed
+image came from in the fisheye source image. That calculation had to repeat as the viewing
+direction changed.
+
+Our core technology was a fast, fixed-point implementation of biquadratic texture mapping. On
+the available processors, fixed-point arithmetic was substantially faster than floating-point.
+The payoff for the bit twiddling was that by 1994 we could dewarp the imagery interactively at
+about 30 frames/second on the 90 MHz Pentium laptop into a 640x480 WinG window.
+
+I've preserved the original VTV source code, and released it into the public domain:
+vtvwin.tar.gz . The guts of the fixed point warp are in warp.c. It implements image dewarping
+using bipolynomial transformations, taking control points defining a warp in source coordinates
+(u,v) and computing a quadratic polynomial mapping to produce destination pixels (x,y). The core
+dewarp()/dewarp16() functions precompute x- and y-term offsets, then iterate over output pixels
+sampling from the source via inverse mapping. The lensfn/falloff fields handled arbitrary radial
+lens distortion, not just the ideal fisheye model.
+
+/* dewarp region defined by control points from source to offscreen bitmap
+
+find bipolynomial mapping from xy to uv, use for inverse mapping
+
+8bpp version, no bounds checking */
+
+void dewarp(unsigned char *source, unsigned char *dest,
+
+float u[DEG2], float v[DEG2])
+
+{
+
+...
+
+/* These are the inner loops across rows and cols of output bitmap.
+
+Walk dewarp destination pixels, inverse mapping using a and b
+
+to pointsample source uv coords */
+
+for ( i = 0 ; i < winrows ; i++ ) {
+
+/* total offset contribution from y term */
+
+sourcex = source + *yterm++;
+
+/* pointer to access precomputed x terms for this row y */
+
+xterm = &xterms[0];
+
+/* the inner loop for a warp can't get simpler than the following */
+
+while ( xterm < lastxterm ) {
+
+*out++ = *(sourcex + *xterm++);
+
+}
+
+}
+
+}
+
+The inner loop of dewarp() from warp.c (1995). The perspective math happens once per row and
+column in the setup above; per pixel, it is one array lookup and one store. This is what ran at
+30 fps on a 90 MHz Pentium laptop.
+
+Today the performance numbers sound meagre. On a 1990s Windows laptop, being able to look around
+photographic imagery smoothly was novel. We weren't trying to synthesize a photorealistic world
+from polygons, we were using the real world as the texture.
+
+And by 1997 we had a VTV webcam, running on an SGI Indigo.
+
+From fisheye stills to a 11-camera spherical video
+
+Then David McCutchen, of Dodeca in Portland, got in touch. He was a geometry freak who had built
+a prototype camera: 11 video cameras mounted in a dodecahedral frame, to capture the scene
+omnidirectionally.
+
+But there were issues. The 11 cameras were not perfectly aligned, and simply assembling them
+would leave glitchy seams. With some very useful suggestions from Paul Haeberli at SGI, I
+combined the streams into a single high-resolution full surround video.
+
+Full-surround video assembled from 11 camera streams.
+
+We dealt with the camera misalignments using soft masking and blending across the overlapping
+regions, as a preprocessing step.
+
+To my knowledge, the result was the first video shot and assembled for full-surround viewing.
+
+Years later, when Google Street View appeared, I contacted McCutchen to ask about the camera. He
+confirmed that his camera technology was being used. The Street View system used a later Dodeca
+design, not his original 11-camera prototype.
+
+Apple's QuickTime VR
+
+While we were developing VTV, Apple was working along related lines. Its QuickTime VR, released
+in 1995, let users interactively explore photographed panoramas on ordinary computers.
+
+Their system stitched panoramas into a cylindrical geometry which was much simpler and less
+computationally intensive to dewarp for viewing.
+
+Trying to commercialize VTV
+
+We patented our dewarping approach and built the VTV Toolkit so other developers could
+incorporate the technology into their applications.
+
+We demonstrated it at CES 1994, where relatively few people seemed to understand what we were
+showing them. We made a pilgrimage to meet the brothers who created Myst. The SDK was licensed
+to a few game developers. We even demoed it to John Sculley after his Apple ousting, but I'm not
+sure he was comprehending what he was looking at. There was obvious potential, but explaining
+why someone would want to navigate inside photographs and video was far from easy.
+
+And we also tried to license the VTV Toolkit to Microsoft. During a meeting in Redmond, someone
+was sufficiently irritated that I was still using an old version of Visual C++ that they quite
+literally dropped a bulky boxed copy of Visual C++ 4.0 on my feet.
+
+"We'll just do it ourselves, and we'll give it away for free."
+
+That was the Microsoft message, typical of Microsoft. But when we raised the existence of our
+patent, their standalone Surround Video project was shelved.
+
+What happened to VTV?
+
+We licensed the toolkit to a handful of developers, and the patent was eventually acquired. In
+1994, we had no idea that deep learning systems like tiled ZoeDepth could estimate metric depth
+from a single 2D image, that was beyond our imagination horizon. Looking back after all these
+years, I'm still surprised that with the meager Pentium computing power of the day, we were able
+to take these extremely wide angle photos and reconstruct perspective correct views on a
+Pentium, while simultaneously decompressing preprocessed surround video.
+
+@chapter 5. Ask HN: What are you working on? (December 2026)
+
+Source: https://news.ycombinator.com/item?id=50880426 (Hacker News text post) · Site:
+news.ycombinator.com · Submitter: david927 (Hacker News) · Submitted: 2026-12-13 19:58 UTC
+(Hacker News) · HN activity: 177 points · 595 comments
+
+What are you working on? What have you been curious about lately?
+
+@chapter 6. Ancient DNA shows no sign of modern dog breeds until the Middle Ages
+
+Source:
+https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/
+· Site: arstechnica.com · Submitter: vintagedave (Hacker News) · Submitted: 2026-12-11 11:08 UTC
+(Hacker News) · HN activity: 103 points · 41 comments
+
+Scrape failed: http 405
+
+@chapter 7. At 17, Hannah Cairo Solved a Major Math Mystery (2025)
+
+Source: https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/
+· Site: Quanta Magazine · Author: By Kevin Hartnett August 1, 2025 · Published: 2025-08-01 · HN
+activity: 22 points · 4 comments · Length: 2.4K words (~11 min read) · Language: en
+
+After finding the homeschooling life confining, the teen petitioned her way into a graduate
+class at Berkeley, where she ended up disproving a 40-year-old conjecture.
+
+Valerie Plesch for Quanta Magazine
+
+Introduction
+
+It’s not that anyone ever said sophisticated math problems can’t be solved by teenagers who
+haven’t finished high school. But the odds of such a result would have seemed long.
+
+Yet a paper posted on February 10 left the math world by turns stunned, delighted and ready to
+welcome a bold new talent into its midst. Its author was Hannah Cairo, just 17 at the time. She
+had solved a 40-year-old mystery about how functions behave, called the Mizohata-Takeuchi
+conjecture.
+
+“We were all shocked, absolutely. I don’t remember ever seeing anything like that,” said Itamar
+Oliveira of the University of Birmingham, who has spent the past two years trying to prove that
+the conjecture was true. In her paper, Cairo showed that it’s false. The result defies
+mathematicians’ usual intuitions about what functions can and cannot do.
+
+So does Cairo herself, who found her way to a proof after years of homeschooling in isolation
+and an unorthodox path through the math world.
+
+A World Without Bounds
+
+Cairo grew up in Nassau, the Bahamas, where her parents had moved so that her dad could take a
+job as a software developer. She and her two brothers — one three years older, the other eight
+years younger — were all homeschooled. Cairo started learning math using Khan Academy’s online
+lessons, and she quickly advanced through its standard curriculum. By the time she was 11 years
+old, she’d finished calculus.
+
+Soon she had consumed everything that was readily available online. Her parents found a couple
+of math professors to tutor her remotely — first Martin Magid of Wellesley College, then Amir
+Aazami from Clark University. But much of her education was self-directed, as she read and
+absorbed, on her own, the graduate-level math textbooks that her tutors recommended.
+“Eventually,” Cairo recalled, Aazami “said something like, he feels uncomfortable being paid,
+because he feels like he’s not really teaching me. Because mostly I would read the book and try
+to prove the theorems.”
+
+Hannah Cairo taught herself the equivalent of an advanced undergraduate math curriculum by the
+time she was 14.
+
+Valerie Plesch for Quanta Magazine
+
+But Cairo found homeschooling confining.
+
+“There was this inescapable sameness, in a way. No matter what I did, I was in the same place
+doing mostly the same things,” she said. “I was very isolated, and nothing I could do could
+really change that. I’d wake up on certain days and realize, I’m just older.”
+
+Math became a kind of escape, a space that felt expansive when her daily life was not.
+
+“Mathematics was another world I could explore. A world that was not confining, a world I could
+access at any point just by thinking about it,” she said. “That’s how I grew up, thinking about
+mathematics as this world of ideas that I can explore on my own. That sort of process helped me
+see math differently than a lot of people.”
+
+In 2021, amid the Covid pandemic, Cairo’s world began to widen, even as it was narrowing for so
+many others. Travel restrictions stranded her family at her grandparents’ house in Chicago.
+While they were there, she joined the Math Circles of Chicago, where teachers and students
+gather to solve difficult problems together.
+
+The experience led her to apply the following year to a two-week online summer program run by
+the Berkeley Math Circle, which has nurtured some of the most exceptional math talent in the
+world. In her application, she listed a set of self-taught subjects that together comprised the
+equivalent of an advanced undergraduate math degree. She was 14 years old.
+
+As a teenager, Cairo constructed a function that behaved in strange and unexpected ways,
+disproving a major conjecture in a field called Fourier restriction theory.
+
+Valerie Plesch for Quanta Magazine
+
+“Hannah is above and beyond the ordinary,” said Zvezdelina Stankova, a mathematician at Berkeley
+and the founder of the Berkeley Math Circle. “Every time she applies for school or a program,
+she is several levels ahead.”
+
+Yet these scattered experiences never convinced Cairo that she had exceptional mathematical
+ability. She is soft-spoken, open and humble, and seems genuinely unsure of how her ability
+stacks up against anyone else’s — in part because for years her only reference point was
+herself.
+
+“Growing up, I didn’t really know if I was talented,” she said. “I like to play piano, and
+people around me would tell me that I was really talented at math and at piano. And in
+retrospect, now that I look at it, I can see, sure, my piano was above average. But it was by no
+means exceptional. While on the other hand, it looks like mathematically I’m, like, whatever.”
+
+Finding Her Place
+
+In 2023, after a second summer with the Berkeley Math Circle, Cairo wondered what her next step
+should be. She had already applied to several universities, and while most schools rejected her
+— she hadn’t finished high school yet — she was accepted by the University of California, Davis.
+Should she start her undergraduate studies three years early? Or should she pursue educational
+opportunities elsewhere?
+
+Stankova encouraged her to instead participate in Berkeley’s concurrent enrollment program,
+where she could take graduate-level math courses from leading researchers in the field.
+
+The math world was taken aback when Cairo announced her counterexample to the Mizohata-Takeuchi
+conjecture — both because it settled a major open problem, and because Cairo was still in high
+school at the time.
+
+Valerie Plesch for Quanta Magazine
+
+Cairo followed this advice. In the fall of 2023, her family moved to Davis, 60 miles northeast
+of Berkeley. There, her older brother enrolled as a freshman at UC Davis, and her parents
+allowed her to commute to Berkeley on Tuesdays and Thursdays. By the spring, she was going five
+days a week and taking several more classes. She recalls it as a time in her life when she began
+to feel full of possibility.
+
+“I had started making friends, and I was feeling good,” she said. After the spring semester
+ended, her family moved from Davis to Berkeley — her brother had decided to transfer there — and
+Cairo finally felt able to settle in.
+
+Even so, it was an adjustment. “I didn’t have many social experiences, so I still had to learn
+how to interact with other humans,” she said.
+
+As the 2024–2025 academic year neared, Cairo considered what courses she would take. One class
+in particular caught her eye — a graduate course in Fourier restriction theory, a branch of
+harmonic analysis. “It was one of the most advanced analysis classes being offered that
+semester, so I thought, I’ll just go take it,” she said.
+
+The professor for the course was Ruixiang Zhang, an accomplished mathematician whose path into
+the field had followed a more traditional arc: a gold medal at the 2008 International
+Mathematical Olympiad, the prestigious high school competition; a doctorate from Princeton
+University; a postdoc at the Institute for Advanced Study; a tenure-track position at Berkeley,
+one of the top math departments in the world.
+
+Cairo emailed Zhang, asking to enroll. “Hannah was very focused and seemed to be passionate
+about the topic,” he said. “This attitude alone is enough for me, so I just gave her
+permission.”
+
+Within a few weeks, while working on a problem set, she came across a problem that she couldn’t
+stop thinking about.
+
+Extra Credit
+
+The problem was a simplified version of the Mizohata-Takeuchi conjecture. Zhang had included it
+in one of his homework assignments as a warm-up, hoping to encourage students to practice
+advanced techniques in a deep area of math. The assignment also included an optional extension,
+inviting them to consider whether the proof they’d found for the simplified case could be
+extended to more complicated formulations of the problem.
+
+Cairo completed the problem set and took Zhang up on the invitation to keep thinking. To her, it
+seemed natural to follow the thread of an idea as far as it would go. “Why would I stop?” she
+said.
+
+The Mizohata-Takeuchi conjecture is a problem in harmonic analysis, a field that studies how
+functions are assembled from wavelike components.
+
+Any given function can be written as the sum of simpler wavelike pieces, called sine waves. Each
+of those sine waves, in turn, has a frequency. Mathematicians often want to understand the
+nature of functions that can only be built out of sine waves with certain frequencies. In these
+cases, the only permitted frequencies are those that satisfy equations that carve out specific
+surfaces, like a sphere. That’s because the functions that define many physical waves — such as
+light, sound and quantum particles — are restricted to these kinds of frequencies.
+
+To Cairo, “mathematics was another world I could explore. A world that was not confining, a
+world I could access at any point just by thinking about it,” she said.
+
+Valerie Plesch for Quanta Magazine
+
+The Mizohata-Takeuchi conjecture considers functions built out of waves whose frequencies lie on
+such a surface. It states that the energy of the function — a measure of how big the function
+gets — can only be spread out and concentrated in particular patterns.
+
+It’s as if you’re playing music in a strangely shaped room. Sometimes, the music might echo and
+amplify, getting very loud. But when that happens, it can only happen in certain spots.
+
+Over the decades, mathematicians made limited progress on a few special cases of the
+Mizohata-Takeuchi conjecture. But the general problem remained wide open. None of the standard
+methods seemed able to touch it. That imperviousness made some mathematicians suspect that the
+conjecture was false; others felt that its elegance made it more likely to be true.
+
+“Some mornings, I’d wake up with the idea that because it’s so simply and elegantly stated, and
+it’s so broad, in the end it had to be true,” said Tony Carbery, a mathematician at the
+University of Edinburgh who worked on the problem for decades. “Other mornings, I’d wake up and
+say … it can’t possibly be true in any simpleminded way.”
+
+Mathematicians found themselves at an impasse.
+
+Exceeding Limits
+
+In the path toward a proof of any hard problem, there’s a lot of doubt. Mathematicians doubt
+their approaches, doubt their intuitions, doubt that the idea they’re following — so promising
+in the moment — will actually hold up.
+
+In Cairo’s case, those doubts were amplified. She was new to the field, and her early efforts to
+prove the full conjecture were tentative and incomplete. She questioned whether she was headed
+in the right direction. So did Zhang.
+
+Having decided to skip college, Cairo will soon be starting her doctoral studies at the
+University of Maryland.
+
+Valerie Plesch for Quanta Magazine
+
+“I went to office hours and asked him, ‘Do these ideas work?’ It turned out they didn’t because
+they were silly,” she said. “There’d be this back-and-forth. I’d come to office hours with new
+ideas and ask if they work. And he’d say no.”
+
+Cairo kept reading and thinking. Eventually, she found a way to construct a strange, complicated
+function out of waves whose frequencies all lay on a curved surface — the type of surface the
+conjecture required. Usually, when you add these kinds of waves together, they interfere,
+canceling each other out in some places and reinforcing each other elsewhere.
+
+But Cairo showed that in her function, they didn’t cancel out as expected. Instead, their
+interference created uneven patterns, causing the function’s energy to spread out over some
+areas and concentrate in others in a fractal-like way that the Mizohata-Takeuchi conjecture
+prohibited. She found herself staring at a mathematical construction that by many accounts
+shouldn’t exist.
+
+At first it made her wary. “This is something that happens to me often,” she said. “I come to
+something that looks like a proof, and I think I have a proof, but [then] I’ve actually been
+wrong.”
+
+Then two things happened. The first was that she realized she could replace her complicated
+construction with a much simpler one and achieve the same result.
+
+The other was that she convinced herself, and Zhang, that the result was right.
+
+“Cairo’s paper is a great example of how natural and elegant conjectures can fail in ways we
+didn’t think of,” Oliveira said. “But to see that, we need to look through the right lenses.”
+
+A New Landscape
+
+The proof, and its unlikely author, have energized the math community since Cairo posted it in
+February. “I was absolutely, ‘Wow.’ This has been my favorite problem for nigh on 40 years, and
+I was completely blown away,” Carbery said. “When I found out [Cairo] was much younger than I
+previously thought, I was much more impressed. The elegance with which the paper is written is
+quite extraordinary.”
+
+Mathematicians are excited about how Cairo’s work will inspire new research. “I am certain that,
+from now on, whenever we come upon a problem of similar flavor, we will try to test it against
+Cairo-like constructions,” Oliveira said.
+
+He and others in the harmonic analysis community will also have to reckon with a changed
+landscape. In harmonic analysis, there’s a constellation of questions about how the energy of a
+wave concentrates. If a conjecture known as Stein’s conjecture were true, it would cement
+connections between some of the most important questions in that broader constellation. But
+Cairo’s work shows that Stein’s conjecture is false. It eliminates one of the most promising
+links mathematicians had hoped to establish between different parts of harmonic analysis.
+
+The math world is also adjusting to the fact of Cairo herself. After completing the proof, she
+decided to apply straight to graduate school, skipping college (and a high school diploma)
+altogether. As she saw it, she was already living the life of a graduate student. Cairo applied
+to 10 graduate programs. Six rejected her because she didn’t have a college degree. Two admitted
+her, but then higher-ups in those universities’ administrations overrode those decisions.
+
+Only the University of Maryland and Johns Hopkins University were willing to welcome her
+straight into a doctoral program. She’ll start at Maryland in the fall. When she finishes, it
+will be her first degree.
+
+Next article
+
+What Can a Cell Remember?
+
+@chapter 8. Native macOS on OnePlus Pad 2 Pro
+
+Source: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md · Site: GitHub ·
+Submitter: subtlemuffins (Hacker News) · Submitted: 2026-12-13 21:00 UTC (Hacker News) · HN
+activity: 127 points · 49 comments · Length: 1.9K words (~9 min read) · Language: en
+
+Native macOS on the OnePlus Pad 2 Pro
+
+Your next Mac doesn't have to be a Mac
+
+The OnePlus Pad 2 Pro runs macOS directly, with touch, a pressure-sensitive stylus and the
+magnetic keyboard; the CPU performance of its Snapdragon 8 Elite sits between Apple M2 and M3.
+
+Highlights · Status · Install · FAQ · How it works · Sponsor · 中文
+
+Preview release: some features are still in development. Installing erases all data on the
+tablet; back it up first and read the disclaimer at the end.
+
+Currently supports 256 GB and 512 GB OnePlus Pad 2 Pro (OPD2413) models with 12 GB or 16 GB of
+RAM.
+
+Highlights
+
+Native execution: the XNU kernel drives the hardware directly, with no virtualization layer; all
+eight CPU cores are enabled, with performance on par with Linux on the same device.
+
+Flagship performance: Snapdragon 8 Elite, with CPU performance between Apple M2 and M3; the
+Adreno 830 GPU provides hardware graphics acceleration.
+
+Touch-enabled macOS: a 13.2-inch 3.4K touchscreen at 120 Hz. Touchscreen Macs are currently
+found only in Apple's high-end MacBook Pro.
+
+Exceptional value: a macOS device with touch and stylus support for the price of a tablet.
+
+Mobile productivity: the active stylus supports pressure and tilt; the magnetic keyboard cover
+has an integrated trackpad that works as a native trackpad, with three- and four-finger
+gestures, suited to development, writing and everyday office work.
+
+Three operating systems: Android, Ubuntu and macOS can be installed on the same device and
+switched from the unified boot menu or via boot-switch.
+
+Fully open source: kernel patches, drivers and toolchain are all open source; every external
+dependency is pinned by version and checksum, and the whole system builds locally from source.
+
+Current limitations are listed under Status.
+
+Technical details are in the article “安卓平板移植 macOS：你的下一台 Mac，何必是 Mac？” (in Chinese) on the
+WeChat official account 熵减矩阵.
+
+Demos and development updates are published on Xiaohongshu (RED) as yzddmr6.
+
+Status
+
+✅ supported 🟡 partially supported ❌ not yet supported
+
+Status Feature Notes
+
+✅ System macOS 27.3 developer beta, boots straight to the desktop; runs arm64 apps, including
+ad-hoc signed ones
+
+✅ Performance All eight CPU cores enabled; about 14.9 GiB usable on the 16 GB model
+
+✅ Storage Installed on the internal storage; data persists across restarts
+
+✅ Display and graphics Adreno 830 hardware acceleration, 120 Hz refresh rate, five HiDPI scales
+
+✅ Brightness and rotation Brightness control, native auto-brightness and auto-rotation in all
+four orientations, with touch following
+
+✅ Touchscreen Native multi-touch: direct finger operation, scrolling with momentum, pinch zoom
+and multi-finger gestures; shows the on-screen keyboard automatically when the keyboard cover is
+detached with no external keyboard connected, hides it when reattached, and works on the lock
+screen and at the login window
+
+✅ Stylus Writing with pressure and tilt; charging the stylus under macOS is not yet supported
+
+✅ Keyboard cover Keyboard with Mac key positions (Command on both sides of the space bar, Option
+outside it, the magnifier key as fn), media keys, Caps Lock indicator and trackpad
+
+✅ Trackpad The keyboard cover's trackpad works as a native trackpad: tap, drag, secondary click,
+scrolling with momentum, zoom; three or four fingers switch desktops and open Mission Control;
+adjustable in the Trackpad pane of System Settings
+
+✅ Wi‑Fi Connects to 5 GHz WPA2 networks from the system Wi‑Fi menu
+
+✅ Audio Playback on six speakers; recording on the two built-in microphones, 48 kHz stereo
+
+✅ Battery and charging Battery level, with low-battery warnings and automatic sleep before the
+battery runs out; the stock 67 W SUPERVOOC charger and USB PD chargers with PPS charge directly
+through the two charge pumps, other USB PD and QC chargers at 9 V; charging stops when full,
+with the charge voltage and current following the cell temperature. A computer's USB port
+supplies too little power, so the battery still drains
+
+🟡 Sleep and wake Deep sleep, with the chip's core power domain off; the display and its link are
+powered off in sleep; Wi‑Fi reconnects after wake; closing the cover turns the screen off. Only
+the power key wakes the tablet from sleep; wakes scheduled by the system do not fire yet
+
+✅ Thermal protection Reads hardware temperatures and throttles automatically when overheating
+
+🟡 Camera Photos with front and rear cameras through the ErhaiCamera app (fixed focus); video
+recording is not yet supported and other apps cannot access the cameras
+
+✅ Flashlight Run erhai-torch on or erhai-torch off in Terminal
+
+✅ Multi-boot Coexists with Ubuntu and Android; switches via the bilingual EN/ZH touch UniXNU
+boot picker, the menu bar or boot-switch
+
+✅ Menu bar Clean icon bar; Bento popover shows CPU, memory, charging protocol/power and
+expandable full telemetry; restarts into Ubuntu or Android in one click; checks for updates
+
+🟡 USB-C peripherals External USB devices and docks (keyboards, mice, flash drives), including 5
+V OTG power and powered docks; plugging in some docks or wired keyboards and mice can trigger a
+hardware reset
+
+✅ Bluetooth Classic and LE Bluetooth; pairs with keyboards, mice and headphones, and keeps
+pairings across restarts
+
+✅ Video playback Hardware decoding for H.264, HEVC (8-bit and 10-bit), VP9 and AV1, including
+4K, through VideoToolbox; used by default in Safari, and for H.264 video in Chrome 159 or later;
+Chrome 158 or earlier decodes in software
+
+✅ Video encoding Hardware encoding for H.264 (avc1), HEVC 8-bit (hvc1) and HEVC 10-bit Main 10
+(P010), from 640×480 up to 4K, through VideoToolbox
+
+🟡 Apple Account Signing in with an Apple Account and to the App Store works; iCloud is not yet
+available
+
+❌ External displays Video output is not yet supported
+
+❌ Online system updates, FileVault Not yet supported
+
+❌ x86 apps Only arm64 apps are supported
+
+Roadmap: iCloud; scheduled wake; external displays, stylus charging.
+
+Install
+
+Install or upgrade with an AI agent
+
+If you work with an AI coding assistant, paste the prompt below (full Chinese contract in AI
+agent install and upgrade guide):
+
+请先完整阅读
+https://raw.githubusercontent.com/yzddmr6/onepluspad-2pro-macos/v0.9.1/docs/AGENT-INSTALL.md，逐项向我确认机型容量（256/512
+GB、12/16 GB）、安装还是无损升级、目标系统布局与自定义分区大小，确认后再帮我在当前主机构建并刷入一加平板 2 Pro 原生 macOS。
+
+Requirements
+
+A OnePlus Pad 2 Pro (OPD2413), 256 GB or 512 GB (12 GB or 16 GB of RAM), with an unlocked
+bootloader
+
+An x86_64 Linux host (an Apple Silicon Mac cannot build the system disk yet) with Docker
+configured for at least 8 CPUs and 75 GiB of free working space; full requirements in Build
+
+An Apple Account (a free one suffices) to download the Xcode SDKs and the Kernel Debug Kit (KDK)
+from Apple's developer site; where to place them is described in Build
+
+A USB-C data cable
+
+The source of this repository's latest release (git clone --branch <release tag>); the dev
+branch is work in progress, not for installing
+
+Installing erases all data on the tablet (Android, Linux and macOS). Back it up first.
+
+Put the tablet in fastboot mode and connect it to the host with the cable. DEVICE_SERIAL is the
+serial number shown by fastboot devices.
+
+Build the bundle: --layout accepts macos (macOS only), android-macos, linux-macos or
+android-linux-macos.
+
+tools/build bundle --inputs /path/to/inputs --output /path/to/build --layout macos --serial
+DEVICE_SERIAL
+
+Install: without --erase-android the installer only previews its actions and writes nothing;
+once they look right, add the flag to execute. Before writing, the installer backs up the
+partition table and boot partitions to the host.
+
+python3 tools/install --serial DEVICE_SERIAL --bundle /path/to/build/bundle-macos \
+
+--layout macos --work /path/to/private-install --erase-android
+
+First boot: boots macOS by default (multi-boot layouts display the UniXNU menu; on macos only,
+hold a Volume key at power-on to open the menu). See the FAQ for the default account and
+password, and change it after first login.
+
+Multi-boot installation, upgrades and restoring Android are covered in Install, upgrade and
+recovery.
+
+FAQ
+
+Which devices are supported (OPD2413 256 GB / 512 GB with 12 GB or 16 GB RAM; supports custom
+Android / Linux partition sizes)
+
+Will it erase my data, and can I go back to Android (erases all user data; host backups restore
+stock Android via tools/install restore-android)
+
+Why do I have to build it myself instead of downloading it (contains Apple files and
+GPL/APSL-linked code, so build outputs cannot be distributed)
+
+Can I use the App Store and iCloud (the App Store yes; iCloud not yet)
+
+How to upgrade (build a new bundle and run tools/install update while keeping user files and
+settings; boot_a is losslessly re-hooked automatically when Stage 0 or board UEFI changes)
+
+How do I rescue a broken installation (stock bootloader stays intact for fastboot, with
+automatic fallback and resume support)
+
+More answers are in the FAQ. To report a problem, open an issue; to contribute, read
+CONTRIBUTING; for security issues, see SECURITY.
+
+How it works
+
+On the host, tools/build locally assembles Apple's macOS system files with open-source XNU
+patches, native drivers and the project image, and tools/install writes the dedicated macOS
+partitions over USB. The stock boot chain (XBL → ABL, with Gunyah at EL2) stays untouched; Stage
+0 in boot_a launches board UEFI and the UniXNU.efi menu, which hands off via DarwinBoot to EL1
+XNU and native drivers on macOS while coexisting with Android and Ubuntu.
+
+The drivers follow this device's mainline Linux port, linux-sm8750; the full boot flow,
+repository layout and subsystem references are in Architecture.
+
+Sponsor
+
+Porting macOS to a new mobile platform means implementing kernel patches and device drivers from
+scratch and debugging them repeatedly on real hardware, which takes substantial effort. This
+project is developed and maintained independently by its author. If it is useful to you, a
+donation helps accelerate its development. Entirely voluntary; thank you for your support.
+
+Thank you to everyone who has donated; see the sponsor list.
+
+Technical articles are published on the WeChat official account 熵减矩阵.
+
+Acknowledgements
+
+This project uses code or designs from UniXNU, Leo Zhang's UniXNU-xiaomipad8pro, Droid-VM, Mesa
+(Turnip), SunUEFI and community ports to several SM8750 devices. Sources and licences in full
+are in NOTICE.
+
+License
+
+Original code is BSD-2-Clause-Patent, XNU patches APSL-2.0, code taken from Linux GPL-2.0-only,
+Mesa/Turnip patches MIT, project images CC-BY-4.0. The SPDX identifier in each file is
+authoritative; full texts are in LICENSES/, and third-party sources and the bundled stock
+firmware are described in NOTICE. This repository publishes source only; build output must not
+be distributed, see the FAQ for why.
+
+Disclaimer
+
+By downloading, building, installing or using this project you confirm that you have read and
+agree to these terms (click to expand)
+
+This project is an experimental preview provided "as is", without warranty of any kind, express
+or implied, including but not limited to the warranties of merchantability, fitness for a
+particular purpose and non-infringement.
+
+Unlocking the bootloader, repartitioning and installing a third-party system carry risks,
+including total data loss, an unbootable tablet, a void warranty or other damage. Decide for
+yourself whether you accept these risks, and back up before installing.
+
+In no event shall the authors or contributors be liable for any direct or indirect damage
+arising from installing or using this project, and no after-sales support is provided.
+
+If you do not agree with these terms, do not install.
+
+This project is not affiliated with or endorsed by Apple, Qualcomm or OnePlus. macOS is a
+trademark of Apple Inc. This repository neither contains nor distributes Apple binaries or macOS
+system files; you obtain the system files from Apple locally, must comply with Apple's software
+license agreements when using them, and are responsible for confirming that you do.
+
+@chapter 9. The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth
+
+Source:
+https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth
+· Site: The Drive · Author: Andrew P. Collins · Published: 2026-11-20 · HN activity: 249 points
+· 113 comments · Length: 658 words (~3 min read) · Language: en-US
+
+Seems like we’re all under surveillance in 2026, which makes me all the more eager to boost my
+own situational awareness wherever I can. Radar detectors help, but they only work when you’re
+in the sights of specific tracking tools. This new Android app, called SØPHIA, looks like it
+could be a great supplement, using the Wi-Fi and Bluetooth radios your phone already has to
+watch the watchers.
+
+SØPHIA caught our attention as it’s been making the rounds on Instagram. The developer pitches
+it as a “wireless awareness tool,” and lists its main features thusly:
+
+See what’s nearby: Observe Wi-Fi networks and Bluetooth devices in real time.
+
+Spot interesting signals: Built-in classifications highlight supported equipment and
+infrastructure.
+
+Watch what matters: Save identifiers, network names, or keywords to your Watchlist and receive
+visual and optional audio alerts when they appear again.
+
+Filter the noise: Mute signals you don’t want generating alerts.
+
+Review your findings: Export observations as CSV or JSON, or prepare an AI Debrief for further
+analysis.
+
+There are a few demos of different use cases on the Sophia_Ops YouTube channel. Basically, the
+program works like a radar for anything that emits a signal. Because it matches those signals to
+known identifiers, it can give you a live feed of the connected devices nearby.
+
+How Fleet Vehicles Appear in the RF Environment #wardriving #privacy #wifi #androidtech
+
+More details from the dev:
+
+“SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles,
+and other equipment may be observable when they emit supported signals within range. Not every
+device broadcasts a detectable signal.”
+
+“A signal or manufacturer match is context, not proof of who owns a device or what it’s being
+used for. SØPHIA does not read private messages or pinpoint a transmitter’s location.”
+
+For spotting police cars, this could be a great companion to a radar detector. A modern police
+car is loaded with electronics: body cams, dash cams, in-car routers, laptops, fleet telematics,
+and all the docks and gateways that tie it together. Plenty of that gear is constantly
+announcing itself over Bluetooth and Wi-Fi so it can pair with everything else. An unmarked
+Charger can look like any other Charger, but it can’t easily hide that it’s broadcasting like a
+rolling IT closet.
+
+SØPHIA costs a one-time $39 on the dev’s site and runs on most Android devices (Android 8 or
+newer). Sorry, iPhone people, it doesn’t scan on iOS. It’s not the only app in this realm,
+either. RF Sentinel is a free, open-source Android app that claims to spot police body cams,
+Flock license-plate cameras, AirTags, and drones over Bluetooth LE and Wi-Fi. Another app, Cop
+Spotter, is built on the idea that bodycams, TASERs, and camera systems constantly broadcast
+signals so their docks and cars can find them. Flock cameras are probably the other big use
+case. Those automated plate readers have become a pretty hot-button topic, and hobbyists have
+built receive-only tools like “Go Flock Yourself” to detect them.
+
+Of course, police are using similar tech to track the rest of us. A product called SignalTrace,
+which is marketed to law enforcement, is designed to pick up Bluetooth, Wi-Fi, and RFID signals
+from devices in passing cars. That could let police track vehicles by the electronics inside
+them, on top of license-plate camera data. One Maryland police department is already testing it,
+and another says it plans to use it. So police gear broadcasts constantly, your gear broadcasts
+constantly, and now both sides are listening.
+
+As for the legality of all this, radar detectors are only banned in Virginia and D.C. (and in
+commercial vehicles nationwide), and it’s not clear those laws would even cover an app that
+doesn’t detect radar. The main thing you’re likely to get in trouble for here is using your
+phone while driving. Still, it might be worth pawing through your state’s laws, or asking AI to
+do it, before you start trying these things out.
+
+@chapter 10. First steps on a new server
+
+Source: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ · Site: David Álvarez
+Rosa · Author: David Álvarez Rosa · Published: 2026-05-17 · HN activity: 429 points · 200
+comments · Length: 802 words (~4 min read) · Language: en
+
+Over the last decade I’ve been playing with dozens of servers from multiple providers. These are
+the steps I’ve been perfecting to get up to speed fast and feel right at home on a new machine.
+Wrote it down here mostly as a personal reference, but hopefully useful to someone else too.
+
+Hardware, distro, and DNS §
+
+Clean Linux install with one large root partition plus big swap.1 1 Predicting future
+partitioning needs is easy for a desktop, but can be difficult for a server. One large root
+filesystem is easier to manage. While I run Arch on my laptop, Debian tends to be a better fit
+for servers because of its stability and long support window.
+
+Point your domain2 2 This post uses my domain alvarezrosa.com as an example. to your server’s IP
+at your DNS provider: an A record for IPv4 and an AAAA record for IPv6. Wait a few minutes, then
+verify both.
+
+$ dig alvarezrosa.com A +short
+
+213.32.19.229
+
+$ dig alvarezrosa.com AAAA +short
+
+2001:41d0:305:2100::febc
+
+Hardware doesn’t matter: a VPS, a Raspberry Pi, or a dedicated box will do.
+
+First login §
+
+Log in as root, change the password, and update.
+
+$ ssh root@alvarezrosa.com
+
+$ passwd
+
+$ apt update && apt full-upgrade
+
+Create a non-root user with sudo privileges.
+
+$ useradd --create-home --groups sudo david
+
+$ passwd david
+
+Log out, then reconnect as the new user.
+
+$ ssh david@alvarezrosa.com
+
+From here on, stay on this account and use sudo when you need it.
+
+Dotfiles §
+
+I like to set up dotfiles early. Debugging on an unfamiliar shell is its own kind of miserable.3
+3 These commands treat the home directory as a Git repository, which lets you track dotfiles
+without symlink gymnastics. GitHub access can be configured shortly after this.
+
+$ git init
+
+$ git remote add origin https://github.com/david-alvarez-rosa/dotfiles.git
+
+$ git fetch origin
+
+$ git checkout -t origin/main
+
+$ git submodule update --init --recursive
+
+$ git config status.showUntrackedFiles no
+
+Switch to zsh and install starship.4 4 Oh My Zsh is a common shell add-on, but it isn’t required
+for the server itself. starship is a fast cross-shell prompt.
+
+$ sudo apt install zsh starship
+
+$ chsh --shell $(which zsh)
+
+Log out and back in to confirm the shell loads correctly.
+
+SSH keys §
+
+Copy your public key to the server from your local machine.5 5 If you don’t have a key on your
+local machine yet, generate one first with ssh-keygen.
+
+$ ssh-copy-id david@alvarezrosa.com
+
+Confirm you can get in without a password.
+
+$ ssh david@alvarezrosa.com
+
+If you need root access over SSH, install the key there too.
+
+$ sudo install -d -m 700 /root/.ssh
+
+$ sudo install -m 600 ~/.ssh/authorized_keys /root/.ssh/authorized_keys
+
+Once that’s working, disable password auth at least for root.6 6 Debian’s default is already
+PermitRootLogin prohibit-password, which only allows key-based root logins.
+
+Timezone, locale, and hostname §
+
+Set the timezone and verify with date.
+
+$ timedatectl list-timezones
+
+$ sudo timedatectl set-timezone Europe/Madrid
+
+$ date
+
+Then enable en_US.UTF-8 locale and make it the default.
+
+$ sudo vim /etc/locale.gen # Uncomment en_US.UTF-8
+
+$ sudo locale-gen
+
+$ sudo update-locale LANG=en_US.UTF-8
+
+Set a sensible hostname and make sure /etc/hosts matches.
+
+$ sudo hostnamectl set-hostname homelab
+
+$ cat /etc/hosts
+
+127.0.0.1 localhost
+
+::1 localhost ip6-localhost ip6-loopback
+
+127.0.1.1 homelab
+
+Firewall §
+
+Deny all inbound traffic and allow only the ports you need.7 7 Make sure SSH is allowed before
+enabling the firewall, or you will lock yourself out of the machine.
+
+$ sudo apt install ufw
+
+$ sudo ufw default deny incoming
+
+$ sudo ufw allow 22/tcp
+
+$ sudo ufw enable
+
+Add more rules only as services are exposed.
+
+Automatic security updates §
+
+Security patches shouldn’t depend on remembering to log in every few days.8 8 Logs for
+unattended updates live in /var/log/unattended-upgrades/.
+
+$ sudo apt install unattended-upgrades apt-listchanges
+
+$ sudo dpkg-reconfigure --priority=low unattended-upgrades
+
+After that, security updates mostly take care of themselves.
+
+Intrusion prevention §
+
+fail2ban watches authentication logs and temporarily blocks IPs that look like they’re
+brute-forcing your services.
+
+$ sudo apt install fail2ban
+
+$ sudo systemctl enable --now fail2ban
+
+Web server §
+
+Install a web server to verify everything works end to end.9 9 I’ve been using Apache for quite
+a few years, but nginx is more lightweight and handles concurrent connections more efficiently.
+
+$ sudo apt install nginx
+
+$ sudo systemctl enable --now nginx
+
+$ sudo ufw allow 80/tcp
+
+Open your domain in a browser. You should see the default nginx page. Then enable HTTPS with
+Let’s Encrypt.10 10 Certbot obtains free TLS certificates, updates the nginx configuration for
+you, and sets up automatic renewal.
+
+$ sudo ufw allow 443/tcp
+
+$ sudo apt install certbot python3-certbot-nginx
+
+$ sudo certbot
+
+Follow the prompts; Certbot rewrites the nginx config and sets up renewal automatically. Confirm
+your domain loads over HTTPS.
+
+That’s the baseline. From here, the machine is yours—go build on it.
+
+@chapter 11. A guide through civil court for people who show up alone
+
+Source: https://free.law/justice-initiatives/litigant-portal/ · Site: Free Law Project · Author:
+Free Law Project · Submitted: 2026-12-13 04:08 UTC (Hacker News) · HN activity: 106 points · 29
+comments · Length: 936 words (~5 min read)
+
+Justice Initiatives
+
+Litigant Portal
+
+Litigant Portal
+
+Now Piloting2025 AWS Imagine Grant winner
+
+A guide through civil court for people who show up alone.
+
+The Litigant Portal helps people without a lawyer understand their civil case, prepare what the
+court needs, and stay on top of what comes next. Each portal carries a partner court’s name, and
+the court’s own experts provide its content.
+
+Where things stand
+
+The Litigant Portal is not yet available to the public. We are building and testing it with our
+pilot court partners.
+
+2025 AWS Imagine Grant winner
+
+Selected for an AWS Imagine Grant
+
+In 2025, the Litigant Portal was selected for an AWS Imagine Grant. The award brings funding,
+technical support from AWS, and help with outreach, so we can build faster and reach more courts
+and the people they serve.
+
+Why this matters
+
+In more than 75% of civil cases in state courts, at least one side has no lawyer (National
+Center for State Courts, 2015). These litigants are facing eviction, debt collection, wage
+garnishment, and other matters that can upend a household, often without knowing the rules,
+deadlines, or consequences that apply. A missed deadline can mean a default judgment. The wrong
+form can get a case dismissed.
+
+Many of the people we serve reach the internet only through a smartphone. Court is rarely the
+only thing on their plate. Many are working, caring for children, or facing unstable finances or
+housing at the same time. The Litigant Portal is built for those conditions.
+
+How it’s designed to work
+
+The Litigant Portal follows the path a litigant actually takes, in three stages.
+
+Stage 1
+
+Assess
+
+People start by understanding where they stand: what kind of case this is, what the law says,
+and what rights and remedies they have.
+
+Stage 2
+
+Prepare
+
+They get the right forms and a plain explanation of how the process works, with guidance on the
+procedural steps that trip people up. They can use a guided interview, fill out a PDF or paper
+form, or get AI help, and what they shared earlier carries forward.
+
+Stage 3
+
+Act
+
+They see their deadlines and next steps, with reminders and follow-up: where and how to file,
+courthouse hours, and when to reach out to legal aid or an attorney. A missed deadline can end a
+case before anyone looks at the merits, so this stage matters as much as the first two.
+
+AI optional
+
+Two ways through, one source of content
+
+People can browse topics and work through guided steps on their own, or describe their situation
+in their own words to an AI assistant. Both paths draw on the same court-provided content, and
+people can turn to the AI assistant at any point.
+
+First case types: eviction (landlord and tenant assistance), civil traffic, and adult name
+change.
+
+Each court decides what its portal includes, so options vary by court. Where a court can support
+it, the portal can connect to the court’s e-filing system.
+
+Why courts put their name on it
+
+Lawyers judge legal information partly by where it comes from: a statute, a court rule, a
+published opinion. People without lawyers rarely get that signal online. Search results mix
+court pages with ads, outdated forms, and advice from strangers.
+
+Partner courts link to their Litigant Portal from their own websites. Each portal carries the
+court’s name and branding, and the court’s own experts provide and review its content, while
+Free Law Project hosts and maintains the platform. People arrive from a source they already
+trust, and they can see that the guidance comes from the court that will hear their case.
+
+The portal does not replace courts, legal aid organizations, or attorneys. It extends their
+reach, so more people get accurate, consistent help.
+
+Our design commitments
+
+These commitments shape every decision we make about the portal.
+
+Grounded in real law
+
+Every answer traces back to actual statutes, rules, and court procedures. The portal never cites
+authority that doesn’t exist.
+
+Usable with or without AI
+
+AI makes the experience easier, but nobody depends on it to get through their case. Every
+workflow works with AI turned off.
+
+Information, not advice
+
+The portal tells people what they can do, not what they should do. Limits on legal advice are
+built into the system, not left to a disclaimer.
+
+Guide, don’t teach
+
+People don’t need to understand the whole legal system to finish their matter. The portal shows
+where they are, what matters now, and what comes next.
+
+Mobile first, accessible always
+
+Most people we serve will use the portal on a phone, often on a slow connection. It meets WCAG
+2.2 AA standards and is written in plain language and tested for readability.
+
+Open source
+
+Licensed under AGPL-3.0 and published on GitHub, so what we build for one court is available to
+every court.Read our full guiding principles
+
+Pilot courts
+
+We are developing the Litigant Portal with four pilot courts in four states. Each provides the
+subject-matter expertise and content for its portal.
+
+North Dakota
+
+North Dakota Court System
+
+Arizona
+
+Arizona Supreme Court
+
+Administrative Office of the Courts
+
+Ohio
+
+Franklin County Municipal Court
+
+Self Help Center and Dispute Resolution Department
+
+Virginia
+
+Portsmouth General District Court
+
+Roadmap
+
+Now
+
+Building core workflows and testing them with pilot court staff.
+
+Next
+
+Public launch with pilot courts for eviction, civil traffic, and adult name change cases, late
+2026 to early 2027.
+
+Later
+
+More courts and case types, guided by what the pilots show.
+
+For courts
+
+If your court is interested in a future pilot, or wants to learn what we’re seeing in this one,
+we’d like to hear from you.
+
+@chapter 12. MIT CADR Lisp Machine Emulator in the Browser
+
+Source: https://stass.github.io/webcadr/ · Site: stass.github.io · Submitter: oumua_don17
+(Hacker News) · Submitted: 2026-12-14 00:25 UTC (Hacker News) · HN activity: 24 points · 3
+comments · Length: 1.3K words (~6 min read) · Language: en
+
+webcadr/ system 100
+
+Run
+
+loading the page
+
+Disk: not opened yet
+
+The CADR was the Lisp Machine built at the MIT AI Lab in the late 1970s and 1980s: a
+microprogrammed computer whose whole operating system, editor, window system and network
+software were written in Lisp. Its microcode implements a 16-bit macroinstruction set and
+everything under it, from tagged memory and paging to the Lisp function call.
+
+This page runs System 100.0 from the 2023 LM-3 release, or System 304.0, as chosen in the
+command bar, with microcode 323, unmodified: the original boot PROM, the original microcode and
+the original disk, on a clean-room emulator of the CADR processor that executes one
+microinstruction at a time, compiled to WebAssembly.
+
+It starts at the Lisp Listener, where you can type Zetalisp, edit in Zmacs and use the window
+system. A small Chaosnet file server in the page stands in for the site's file host: it tells
+the machine the time and serves the release's sources and the files you upload under /upload/.
+
+The systems it runs exist thanks to Alfred M. Szmidt (ams), Lars Brinkhoff and the LM-3 project.
+They restored System 100 from TID/671, a backup of MIT's OZ from the ToTS (Tapes of Tech Square)
+project, bootstrapping it back to life from Systems 98 and 99, and continue it as Systems 300 to
+304, taking in changes from LMI/Gigamos System 130; System 304 also brings Alfred M. Szmidt's
+AMS site. Thanks also to Brad Parker, who wrote usim, the CADR simulator webcadr is checked
+against.
+
+webcadr's source is at github.com/stass/webcadr.
+
+Licences
+
+The CADR was microcoded. Lisp compiles to macroinstructions, and the processor does not run
+those directly: its microcode, a lower-level program that the boot loads from the disk into the
+processor, carries out each of them and implements everything beneath them, from the function
+call to tagged memory and paging.
+
+webcadr emulates the CADR processor one microinstruction at a time, with its memory, disk,
+display, keyboard, mouse and Chaosnet interface. The emulator is written in C from the
+hardware's documents, not from the original code, and compiled to WebAssembly; it runs in a Web
+Worker beside the page. It runs the original boot PROM and microcode 323 unchanged, and they
+boot the saved Lisp system, System 100.0 or System 304.0, from its release disk: nothing of Lisp
+is reimplemented. Every change to the emulator is checked against usim, an established CADR
+simulator, and the two must reach the same states, bit for bit.
+
+To run faster, the page runs the microcode compiled to WebAssembly when the page is built, and
+the emulator runs the words it does not compile. The compiled code must leave exactly the state
+the emulator would. Add ?tier=0 to the page's address to run the emulator alone.
+
+While the machine runs, the bar under the screen shows how fast it goes against a real CADR: the
+microinstructions it ran over the last few seconds, divided by the 5.56 million a second of a
+CADR's nominal 180 ns microcycle; a real CADR's waits made it slower than that, so the figure is
+a lower bound.
+
+Booting from power-on takes a while, so the page resumes your own saved session, or else starts
+from a checkpoint of the Listener saved when the page was built. Cold boot does the real boot.
+
+The release disk is downloaded and checked against its digest. The machine's writes go into an
+overlay, kept in this browser's private storage when the browser allows it, so the downloaded
+disk never changes. Reset discards the overlay and your saved session; Export downloads the disk
+as an image file.
+
+A small Chaosnet file server in the page stands in for the site's system host that the release
+expects. It tells the machine the time and serves, read-only, the release's sources and the
+files you upload under /upload/. Files the machine writes to it reach your computer only as
+downloads the page asks you about.
+
+The screen is the CADR's 768 by 963 TV frame buffer, one bit a pixel, drawn into a canvas. Your
+keystrokes and mouse movements go to the emulated Space Cadet keyboard and mouse.
+
+webcadr's source is at github.com/stass/webcadr.
+
+Licences
+
+Monitor
+
+Front panel beside the screen Close
+
+Now running:
+
+Share Bar Function Kind
+
+Listing
+
+Share Bar PC and instruction
+
+PROM
+
+Share Bar Routine Words
+
+Macro machine at an instruction boundary
+
+Processor between two microinstructions
+
+Micro stack top first
+
+Values are octal. The macro machine's registers are read where an instruction ends; the
+processor's where a chunk of microinstructions ends, in the middle of the microcode's work. A
+value that changed since the last reading is shown inverse; the micro-PC's lamps glow by how
+often each bit was set.
+
+Physical memory a cell a 256-word frame, by swap status; a dark corner marks a dirty frame
+
+Regions by area, each bar as long as its region, filled to its free pointer
+
+Space Regions Words used Words free
+
+Rates per second over the last five minutes, flips marked
+
+Consing, words
+
+Cons and scavenger work
+
+Cons solid, scavenger dashed.
+
+Map reloads
+
+First level solid, second level dashed.
+
+Disk pages
+
+Read solid, written dashed.
+
+Disk operations
+
+Reads solid, writes dashed.
+
+The counter block
+
+Microinstructions per second
+
+The rule marks a CADR's 5.56 million.
+
+Macroinstructions per second
+
+Steps run in compiled microcode
+
+The screen
+
+Smooth: as large as the window allows; at a size between whole device pixels a pixel, drawn
+larger and reduced smoothly, so every stroke of text has the same weight.
+
+Sharp: the most whole device pixels a pixel that fit, every edge hard, though the screen may
+then not fill the window.
+
+Fit the window: the whole screen always in view, however small the window makes it.
+
+Actual size: never smaller than one CSS pixel a screen pixel, so the browser's zoom enlarges it;
+when it is larger than the window, the page scrolls (on a touch screen, drag the housing or the
+bars). Sharp then shows each screen pixel as at least the whole device pixels one CSS pixel
+covers, rounded up, so at a fractional display scale such as 125% the screen is larger still.
+
+Full screen, in the command bar, shows the screen alone on the whole display, as large as it
+fits whatever the size chosen here, in the rendering chosen here; the commands, the Space Cadet
+keys and the bar under the screen are hidden there. Esc, or Exit full screen at the top right,
+leaves it.
+
+Saving the session
+
+Pause, beside Cold boot, saves the running machine's session in this browser and holds it;
+Continue, or a key or click on the screen, goes on, and a page closed meanwhile resumes the
+session when it loads. Hiding the tab saves the session of a machine you have typed into or
+clicked, and it runs on.
+
+Suspend when hidden: while the tab is hidden, the machine is also held, and it goes on when the
+tab is shown. On phones and tablets, which may close a hidden tab, it is on by default and holds
+at once; elsewhere it is off by default and holds after the tab has been hidden 30 seconds.
+
+Logging in
+
+System 100 opens no file before someone logs in. When the machine starts from the shipped
+Listener checkpoint with the Chaosnet peer attached, the page types (login 'name) into the
+Listener once, with the user name below.
+
+Log in automatically as
+
+Advanced
+
+Disk image... chooses a disk image file from this computer to boot instead of the release disk.
+
+ends the running machine and boots the chosen image, resuming its own saved session when it has
+one.
+
+Download from the machine
+
+@chapter 13. Be sure to clean up your SPF records when moving hosts
+
+Source: https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/ ·
+Site: Darrel Herbst · Submitter: dherbst (Hacker News) · Published: 2026-12-13 · HN activity: 16
+points · 0 comments · Length: 143 words (~1 min read) · Language: en-us
+
+Got an email today from a real organization, however the email wasn’t real.
+
+They had previously been on a hosting platform that also let them send email. Let’s say the
+platform was example.com. So they had added an SPF record that said something like the following
+so they could send email from the example.com server:
+
+v=spf1 include:_spf.example.com …
+
+But after a while they moved from example.com to newhost.com, but they never removed the
+include:_spf.example.com from the SPF.
+
+Some phishing scammer noticed this, and created their own account on example.com, and was able
+to send email to say it was from realorg.com and it passed SPF rules just fine.
+
+Make sure when you move hosts to clean up any SPF records that you created so your hosting
+platform can send email from your domain. Especially if you use your host’s ability to send
+email.
+
+@chapter 14. Google Fi adds Verizon as a second 5G network
+
+Source: https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/ ·
+Site: Google · Author: Mauria Finley · Published: 2026-11-10 · HN activity: 200 points · 141
+comments · Length: 534 words (~3 min read) · Language: en-us
+
+Nov 10, 2026
+
+|
+
+Every phone plan now has the power of America’s top 5G networks, millions of Wi-Fi networks.
+
+Mauria Finley
+
+VP, Google Store & Google Fi
+
+Listen to article
+
+[[duration]] minutes
+
+This content is generated by Google AI. Generative AI is experimental
+
+Google Fi Wireless is launching our new super network, automatically switching you between two
+of America’s best 5G cellular networks and millions of premium Wi-Fi networks. Powering all our
+plans on eligible Google Pixel phones, it brings you the fastest speeds and most expansive
+coverage in the nation. 1 It’s our greatest innovation in connectivity yet.
+
+Automatic switching between two 5G networks
+
+Rolling out starting today on Pixel 9 and newer phones, every Google Fi plan includes access to
+two of America’s fastest 5G networks. 2 3 Unlike other major carriers, only Google Fi
+automatically switches you between the networks in real time. 4 5 If your primary connection
+drops, Google Fi moves you to a secondary data connection so you can stay on a strong, reliable
+signal—hitting fewer dead zones on the highway, down country roads, and wherever else your day
+takes you.
+
+Faster speeds in crowds with millions of Wi-Fi networks
+
+Even with great cellular coverage, indoor spaces like airports and malls can get crowded. Now
+available in millions of more locations around the country, Wi-Fi Auto Connect+ seamlessly
+connects you to high-quality Wi-Fi in millions of locations without the hassle of going into
+your settings or logging in. 6 Plus, unlike other major carriers, we secure your connection with
+automatic encryption, keeping your online activity private. 5 7
+
+Wi-Fi Auto Connect+ is available on Pixel devices and is rolling out to select Samsung and
+Motorola phones, so even more devices can get faster speeds in crowded places. 6
+
+A global super network at no extra cost
+
+Our super network keeps up with your travels around the globe. Network switching and Wi-Fi Auto
+Connect+ are available internationally, so your travel apps and messaging are ready to go the
+moment you arrive abroad. 3 8 It’s included in our Unlimited Premium and Flexible plans at no
+extra cost.
+
+Personalized service
+
+Get instant account help and troubleshooting from Ask Fi, our new support agent powered by
+Google AI, directly in the Fi app. Whether you need connectivity troubleshooting or have a quick
+question about billing, you can get reliable, helpful answers when you need them.
+
+Limited-time promotions
+
+For new subscribers, get $500 off instantly and $599 back over 24 monthly credits when you
+purchase the new Google Pixel 11 Pro, plus $10/mo service credit for 2 years with the Unlimited
+Premium plan. Ends 11/18/26. Terms apply.
+
+Already have a Pixel but not using Google Fi? Get 50% off select unlimited plans for 12 months.
+Ends 12/1/26. Terms apply. Visit the Google Fi website for details, and join Google Fi today.
+
+Get the latest news from Google in your inbox
+
+Sign up for our newsletters with product updates, event information, special offers, and more.
+
+Done. Just one step more.
+
+Check your inbox to confirm your subscription.
+
+You can also subscribe with a .
+
+Your information will be used in accordance with Google's privacy policy. You may opt out at any
+time.
+
+@chapter 15. Ask HN: Best podcasts of 2026?
+
+Source: https://news.ycombinator.com/item?id=50876124 (Hacker News text post) · Site:
+news.ycombinator.com · Submitter: adriancooney (Hacker News) · Submitted: 2026-12-13 13:22 UTC
+(Hacker News) · HN activity: 221 points · 295 comments
+
+For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! -
+Stratechery - Sean Carroll’s Mindscape - Cheeky Pint
+
+@chapter 16. AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors
+
+Source:
+https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/
+· Site: mlq.ai · Submitter: xnx (Hacker News) · Submitted: 2026-12-12 21:18 UTC (Hacker News) ·
+HN activity: 451 points · 158 comments
+
+Scrape failed: http 403
+
+@chapter 17. I turned my hometown into a 144 km² open world by talking to an old Echo Dot
+
+Source: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ ·
+Site: Quesma Inc. · Author: Bartosz Kotrys · Published: 2026-12-10 · HN activity: 311 points ·
+147 comments · Length: 1.3K words (~6 min read) · Language: en
+
+Meta spent $80 billion on the metaverse and people hate it. I spent $100 on Codex making one for
+my hometown from my couch. By the end of the first week, it felt like half the town had played
+it.
+
+I come from Kudowa-Zdrój, a small spa town in Poland, right on the Czech border. It deserves
+more attention than it gets. So my idea was to make a virtual map to show people how beautiful
+the town centre is and point out some of the main attractions.
+
+But my plans changed when my daughters asked if they could walk to their grandparents’ house.
+Other early testers asked if they could ride a bike or change the radio station in the car like
+in GTA. That was when I decided to go much further and test the limits of AI.
+
+Three weeks later, the game covered 144 km². The map went from the spa park, where you could go
+paragliding, all the way to an airfield in a Czech village where you could fly a sailplane. And
+yes, my daughters made it to their grandparents’ house.
+
+Play the game
+
+“Alexa, open Jarvis”
+
+I have wanted my own Jarvis ever since I saw Iron Man. I finally built mine, and this game was
+its first real test. I built almost the whole game by voice.
+
+My goal was to have an intelligent assistant with two-way communication, one that would interact
+with me, ask me questions, and let me know when the job was finished. My first plan was to spend
+about $400 on Hugging Face’s Reachy Mini and build Jarvis into a little robot. Three-month wait
+discouraged me. Instead, I refurbished my 10-year-old Echo Dot.
+
+When I say “Alexa, open Jarvis,” a custom Alexa skill reaches my Mac Studio through Cloudflare
+Tunnel. Jarvis relies on Amazon’s signature with my user ID. The main conversation loop uses the
+OpenClaw harness in Fast mode with a Codex subscription. The conversation loop maintain project
+state and decisions in Markdown files, but delegates implementation to Codex.
+
+Alexa sends a signed request through Cloudflare Tunnel to the Mac Studio. OpenClaw runs on the
+Mac and connects to Codex and Jarvis’s browser. VoxCPM2 generates the spoken reply locally for
+the Echo.
+
+Echo Dot“Alexa, open Jarvis”
+
+Signed request
+
+Cloudflare Tunnel
+
+VoxCPM2 reply
+
+Mac Studio
+
+OpenClawCodex orchestratorGPT-6.2 Sol in Fast mode
+
+Codex sessionsSteer a session or start a Standard worker
+
+Jarvis’s ChromePlaywright MCP, separate login
+
+I also use the Echo light ring to monitor Jarvis status. I can see if it is busy or taking my
+input.
+
+For the first time, I felt like I had Iron Man superpowers. I can check the status with Jarvis
+without looking at the screen.
+
+Apparently I work in games now
+
+About 1,000 people played in the first week after I posted the link in local groups. Kids drove
+to school. Adults went looking for their houses. People passed the link around, and the game
+made the local press.1, 2 I even gave an interview, which should be out soon.
+
+Back home, you can tour the town in a Melex, a little electric sightseeing cart. The actual
+driver commented on my post. He had played the game and gone on a Melex tour with himself. That
+one was not on my bingo card.
+
+Liczyrzepa takes the Melex tour past the pump room.
+
+I put the local tennis courts in the game and got invited to play this summer. That counts as
+revenue, so my metaverse is already more profitable than Zuckerberg’s.
+
+My neighbors were curious how I did it. People smile at me in the street. They assume I work in
+gaming, and it was a big project. One asked for tech support.
+
+A whole town for my first game
+
+I rarely play video games. The idea for the map came from Piotr Migdał’s voxel map of Warsaw. I
+waited for GPT-6.2 Astra to come out, then asked it in Codex to build something like that for my
+hometown.
+
+I had never made a game or a 3D model. I chose Blender and Three.js based on previous popular AI
+projects
+
+I started with OpenStreetMap data: roads, buildings and paths through the park. Astra heavily
+used Python to stitch different data sources across the Polish–Czech border. On the Polish side,
+county records got lidar scans with detailed geometry. Blender exported the models, and Three.js
+loads them as you move through town.
+
+Most of my prompts came from walking around the game. If a place was missing, I asked Astra to
+add it. If I could barely recognize a building I knew, I asked it to look for newer photos.
+Sometimes it took a few iterations before I was happy with the result. I am too lazy to type
+prompts that long.
+
+The town had recently built an exercise trail, and it was missing from my game. It was not on
+the maps or pictures yet, so I asked Astra to look harder. It found blueprints in the public
+procurement portal. It was surprised by how well it worked.
+
+Astra added bike physics, too. Some players noticed they could get an e-bike up a steep hill
+that stopped a regular bike. The hardest part for me was getting the characters to move
+naturally. With a building, a photo could show Astra exactly what needed fixing. It was harder
+to explain what looked odd about someone’s walk.
+
+Liczyrzepa, the local mountain spirit, and his husky on Szczeliniec Wielki.
+
+Astra spent hours playtesting my game
+
+I talked Astra through what to check, then watched it play in Chrome. Did the character walk up
+the stairs naturally? Were any pedestrians stuck? Astra checked the roads and textures too. It
+switched locations hundreds of times to try every travel mode.
+
+One Saturday night Astra started at the pump room with eight companions and a dog. It kept
+playtesting for 4 hours and 40 minutes without my help.
+
+A few nights later I sent Astra a reference for some streets that still felt generic. It spent 7
+hours and 51 minutes reworking 26 buildings. Seven recordings were waiting for me in the
+morning.
+
+Astra’s longest run between prompts, by session. Times include tool calls and waits.
+
+Town streets7h 51m
+
+Town playtests4h 54m
+
+Cars and pedestrians3h 38m
+
+Building the world3h 31m
+
+Vehicles and visitors3h 14m
+
+Playable characters2h 07m
+
+Browser performance1h 54m
+
+Map and airfield1h 36m
+
+Memory and rendering1h 12m
+
+Finding places49m
+
+Performance brief40m
+
+Slower computers29m
+
+Pedestrian collisions21m
+
+Rooftop flag10m
+
+The budget
+
+The 3d world used to be expensive. Zuckeberg, rebranded Facebook as Meta and spent $ 80B+ to
+build its metaverse universe.
+
+I am not yet a billionaire. I paid just under $100 for a month of Codex Pro and spent about
+three weeks of my spare time building the game. I used several limit resets, and a OpenAI
+metering bug gave me discounted tokens.
+
+My usage export covers November 19 to December 3. Across 370 threads the models processed 7.54
+billion tokens, of which 7.41 billion were cached input. At standard short-context API rates,
+the estimate for Astra and Sol over those two weeks comes to $2,791.
+
+Our imagination needs to catch up
+
+It is hard to see the limits of AI. Maybe our imagination is the bottleneck? A neighbor can
+build a 3d replica of your town. What used to be fiction is now doable.
+
+So what else could we use it for? City hall could show residents where it plans to invest and
+let them walk through new projects before they are built. Local restaurants and museums could
+offer virtual tours so people can see if they are worth a visit.
+
+A playable country could start in the basements of people building the towns they grew up in.
+Give me a car and an old school friend on our childhood street, and GTA can wait.
+
+BTW, I put Liczyrzepa on the swing. Who wants to tell a mountain spirit his turn is over?
+
+Explore my hometown with Liczyrzepa
+
+@chapter 18. Bild AI (YC W25) Is a Founding Product Engineer
+
+Source: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036 · Site:
+jobs.ashbyhq.com · Submitter: rooppal (Hacker News) · Submitted: 2026-12-13 21:00 UTC (Hacker
+News) · HN activity: 1 points · 0 comments · Language: en
+
+No extractable content.
+
+@chapter 19. Blood: A memory-safe systems language
+
+Source: https://blood-lang.org/ · Site: Blood · Submitter: ravenical (Hacker News) · Submitted:
+2026-12-14 00:34 UTC (Hacker News) · HN activity: 16 points · 13 comments · Length: 151 words
+(~1 min read) · Language: en
+
+Blood: bgrep, bfd, bdu, bjq and bawk. compiler and docs next week.
+
+Blood compiles to native code and wasm with zero unsafe and no garbage collector. refinement
+types prove bounds at compile time. typed effects declare which services a function uses.
+
+bgrep, bfd, bdu, bjq and bawk are written in Blood. the compiler and docs arrive next week.
+
+benchmarks
+
+benchmarks against Rust, C and Go implementations.
+
+ripgrep 16.0.0 · m5 max
+
+workloadbloodripgrep (100%)differencebloodripgrep
+
+literal 'fn '1.15× faster21.50 ms24.81 ms
+
+-l fn1.79× faster19.63 ms35.19 ms
+
+-c fn1.80× faster20.14 ms36.21 ms
+
+--files1.99× faster3.98 ms7.91 ms
+
+-z · 40 .zst files3.26× faster5.51 ms17.97 ms
+
+binary · stripped1.87× smaller2.447 mb4.569 mb
+
+bgrep 0.1.5 · 5/5 byte-identical (sorted)try bgrep
+
+next week
+
+the compiler ships with the language reference.
+
+functions declare which services they use. tests can replace the filesystem or clock at compile
+time.
+
+in-memory handlers · static dispatch · 0 temp dirsclick save_note or Net
+
+@chapter 20. Young viewers are rapidly losing interest in AI-made content
+
+Source:
+https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
+· Site: kidscreen.com · Author: By Ryan Tuchow · Submitted: 2026-12-14 01:37 UTC (Hacker News) ·
+HN activity: 49 points · 59 comments · Length: 636 words (~3 min read)
+
+May 4, 2026
+
+Producers thinking about using AI to create their next film, series or song should maybe take a
+beat, according to a new report.
+
+AI song generators can already make tunes that top streaming platforms, and can compete for
+royalties and ears. But though the tech isn’t close to being able to produce a series or film on
+its own yet, it’s increasingly being adopted to save time, money and effort during development
+and production. But the lesser-explored question is: How do consumers even feel about the tech?
+
+The short answer is that younger audiences aren’t into it—and their aversion to AI content has
+only increased in recent months.
+
+That’s the key takeaway for the kids industry from the Generative AI in Music, Film & TV report
+from media research firm Luminate. The report, surveying 2,000 people over age 13, shows an
+increase in the number of consumers uninterested in AI-made content from May 2025 to November
+2025. The report combines Gen Alpha with Gen Z in the US together in one cohort, and finds that
+the demo shows a particularly negative shift in consumer interest toward watching AI-written
+movies and shows (-13% of net share Gen Alpha and Gen Z in the US in November 2025, down from
+-6% in May 2025).
+
+The report asked consumers how they felt about several ways artificial intelligence could be
+used on a production, and comfort levels among young people fell in every single category. These
+include having a digital replica replace a human actor (whether that actor is alive or dead), or
+using AI-written scripts, music, designs or even special effects (like de-aging). Consumer
+sentiment among young viewers is that most of them increasingly don’t want to see AI touch any
+of these parts of a production.
+
+Net share of Gen Alpha and Gen Z viewers who are comfortable with AI use in film and TV. Image
+courtesy of Luminate.
+
+The two generations’ interest in listening to AI-generated music has also been declining.
+Luminate says young listeners actually showed the biggest decline in their comfort toward AI use
+in music. There was a 10-point drop in their interest, from -6% to -16%. (Gen Alpha and Gen Z
+are generally more in the middle when it comes to being against music they know is made by AI.
+Millennials are the most OK with it, while Boomers are the least interested.)
+
+But for all US music listeners 13 and older, there’s a decent percentage that is “very
+uncomfortable” with seeing it in song lyrics (29%), if it’s used to compose a new original song
+(32%) and if an AI voice performs a new original song (34%).
+
+Sentiment has likely been damaged by artist campaigns against AI, meaning there’s an uphill
+battle ahead for AI services and artists looking to improve attitudes toward the tech, Luminate
+notes.
+
+Don’t try to sneak it past consumers either, the report says. Consumers are aware of increased
+amounts of “AI slop” content (poor-quality AI-generated media), and they could feel deceived,
+hurting consumer sentiment further, if they learn that content was made with AI and it wasn’t
+disclosed. (That’s why platforms like Spotify are starting to roll out features to verify that
+artists are indeed human.)
+
+In some ways, the report is a warning to studios about using AI at this time. It also lists
+several lawsuits that are heading to courts, including one from Disney, WBD and Universal
+against MiniMax and another against Midjourney for allegedly cribbing from their IPs.
+
+The full report is available via Luminate’s website.
+
+Photo by Vitaly Gariev on Unsplash
+
+About The Author
+
+Senior reporter for Kidscreen. Ryan covers tech, talent and general kids entertainment news,
+with a passion for kids rap content and video games. Have a story that's of interest to
+Kidscreen readers? Contact Ryan at rtuchow@brunico.com
+
+@chapter 21. Ask HN: What are you optimistic about?
+
+Source: https://news.ycombinator.com/item?id=50872798 (Hacker News text post) · Site:
+news.ycombinator.com · Submitter: joddystreet (Hacker News) · Submitted: 2026-12-13 04:16 UTC
+(Hacker News) · HN activity: 623 points · 1194 comments
+
+I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual
+question series on HN.
+
+Link to the question on edge.org
+(https://www.edge.org/annual-question/what-are-you-optimistic-about)
+
+@chapter 22. AI is writing the equivalent of the public internet every 15 days
+
+Source: https://www.sid.ai/research/llm-output-vs-human-text · Site: SID AI · Author: SID
+Research · Published: 2026-11-14 · HN activity: 360 points · 241 comments · Length: 5.3K words
+(~24 min read) · Language: en
+
+Figure 1: Accumulated tokens of text by year: private human digital text (Table 3), text on the
+indexed public web (Table 2) and LLM output tokens, summed over the years (Table 1).
+
+Introduction
+
+On March 26, 2026, Elon Musk posted an X comment on a time series graph depicting forecasted
+human-generated words and AI-generated words and said: “AI content will vastly exceed all human
+content.”11“AI content will vastly exceed all human content.” (Musk, 2026). X, accessed 12 Nov
+2026. The comment was viewed 23M times, but the associated chart lists no sources and features
+no supporting analysis or rationale.22Cumulative written output (1500-2030) (Winton, 2026). ARK
+Invest, via X, accessed 12 Nov 2026. Furthermore, it’s not clear if it includes all tokens or
+only output tokens.
+
+In this paper, we attempt this measurement. For clarity, we begin by defining four key terms.
+First, “LLM output tokens” refers to total tokens processed by LLMs minus input and cached
+tokens. Second, “indexed public web” refers to text on public websites that can be found on a
+search engine results page. Third, “private digital text” refers to human-authored digital text
+that cannot be found on a search engine results page, e.g. text inside password-protected social
+media platforms and forums, direct messaging, email, documents, and enterprise software systems.
+Fourth, we refer to the sum of these first two corpora as “human-generated digital text,” given
+that humans authored all of it until recently.
+
+We do not attempt to remove AI-generated text from the second or third corpus, because our
+objective is merely to compare the total size of these accumulated stocks of text against the
+pace of output token production. Any AI-generated text already on the indexed public web or
+inside of private digital text inflates the human side of the ledger, such that our crossover
+dates are, if anything, conservative. Furthermore, stripping out LLM-generated text from these
+sources would require AI-detection at enormous scale (and with unknown error rates). We note
+that our estimates for the size of these two human-dominated textual corpora extrapolate from
+2024 estimates based largely on population growth and internet connectivity, so we believe
+contamination risk to be minimal.
+
+In our conclusion, we find broad evidence that the viral claim from the X post is directionally
+correct and, if anything, conservative. LLM output tokens generated in 2026 alone likely
+surpassed total text tokens on the indexed public web by early February of 2026. Output token
+production accelerated throughout the year, and our estimates imply that LLMs generated an
+indexed public web’s worth of output tokens every 15 days in 2026. If growth continues at a
+similar pace, this interval will fall to 1-2 days by 2028.
+
+Key findings include:
+
+Global LLM token volume for 2026 will likely fall between 200-230Q, of which approximately 6.5%
+are output tokens, for a total of approximately 15Q. We derive this estimate from three
+different calculation methods explained below.
+
+China is the largest and most opaque national component of any token volume estimate. Recent
+government disclosures suggest that it comprises roughly two-thirds of global token volume, a
+claim that we sanity check in this paper.
+
+We estimate that the entire, accumulated stock of human-generated digital text is around 8.7Q
+tokens, with 0.6Q on the indexed public web and 8.1Q not on the indexed public web across
+private messages, emails, software tools, cloud and local files, etc.
+
+Our estimates imply that LLM output tokens in 2026 alone surpassed the number of tokens on the
+indexed public web by early February and the entire stock of human-generated private digital
+text by late summer.
+
+Most interestingly, our estimates suggest that most LLM output tokens are not landing in these
+two human-dominated corpora and that they may be offsetting their growth. Over the past few
+years, the indexed public web’s apparent growth rate has fallen to the lowest level in a decade,
+while LLM output has exploded.
+
+How many output tokens are LLMs producing?
+
+We triangulate between three different approaches and estimate that LLMs will process 200-230Q
+total tokens in 2026, of which approximately 6.5% are output tokens. The first is a top-down
+approach that converts estimated 2026 global token revenue into tokens via a blended average
+token price assumption. The second is a bottom-up estimate that annualizes and sums
+provider-reported token production rates. The third approach scrutinizes best available
+third-party estimates and corrects for a known error.
+
+First, we begin with the top-down estimate. Per its S-1, Anthropic33Form S-1 registration
+statement (Anthropic, 2026). U.S. Securities and Exchange Commission, accessed 12 Nov 2026.
+realized $16.3B in revenue in the first half of 2026, growing 3.6x every six months over the
+prior 12 months. We assume that growth has slowed to 2.4x every six months in the second half of
+2026 and estimate that Anthropic will realize $55B in 2026 revenue. Anthropic’s 61% share of
+token spend observed by Ramp44Ramp AI index: Token volume and blended prices (Ramp, 2026).
+Accessed 10 Nov 2026. implies $90B of global token spend in 2026. If we divide this by a $0.40
+blended average price per 1M tokens, based on most recent data available from OpenRouter,55Model
+and token usage data: October 2026 (OpenRouter, 2026). Accessed 10 Nov 2026. this suggests that
+LLMs will process approximately 226Q tokens in 2026.
+
+In this top-down estimate, we use Anthropic revenue as a base to estimate global token spend,
+given that it is likely to be the lab that realizes the most revenue in 2026, and it is also the
+lab for which we have the most reliable realized revenue data, given its recent S-1 filing. We
+use OpenRouter’s observed blended average token price, because we believe that this is closer to
+the true global average than Anthropic’s current $0.55 per 1M tokens reported by Ramp. This is
+both because effective average token prices included in Anthropic and OpenAI subscription plans
+are lower than API prices and because open-weight models are increasingly popular yet have
+appreciably lower API prices than Anthropic’s models do.
+
+Second, we annualize the most recent word and token volume disclosures for 10 of the top model
+and inference providers, as shown in Appendix 1, and get a lower-bound estimate of 206
+quadrillion tokens generated in 2026. This should be regarded strictly as a lower-bound
+estimate, given that it only includes 10 providers, many reports are from the first half of the
+year, and token volumes have accelerated through 2026. Furthermore, it only includes OpenAI’s
+API tokens and not ChatGPT.com tokens. What is notable about these first two estimates is that
+they differ by only 10%.
+
+Third, we scrutinize the best available third-party estimates for token volume. Goldman Sachs
+Research66AI agents forecast to boost tech cash flow as usage soars (Goldman Sachs Research,
+2026). Accessed 12 Nov 2026. offers one estimate of 134Q tokens in 2026, and Azhar &
+Petrovic77Tokens processed per quarter across AI providers (Azhar, Petrovic, 2026). Exponential
+View, accessed 12 Nov 2026. estimate 38Q tokens in Q1, roughly 160Q annualized. These estimates
+are broadly consistent with estimates of 2026 token volume based on global GPU capacity,
+throughput and utilization estimates, e.g. Emberson & Sevilla.88Is a compute crunch coming?
+(Emberson, Sevilla, 2026). Epoch AI Gradient Updates, accessed 12 Nov 2026. They also fall
+within the band estimated by TokensPerDay,99Global token volume estimates (TokensPerDay, 2026).
+Accessed 12 Nov 2026. which aggregates across all public reports of token volume to create a
+“global floor” and a daily token volume midpoint estimate. Their current estimate for 2026 is
+roughly 222Q tokens. The broad uniformity across these third-party estimates gives us confidence
+in their directional accuracy. We also note that the lower estimates from Goldman and Azhar &
+Petrovic are highly similar to TokensPerDay’s estimates excluding China.
+
+The China question
+
+Relative to the other third-party token trackers mentioned above, TokensPerDay provides the most
+clarity on sources, methodology, and limitations. The key source of uncertainty that they
+disclose is China. Specifically, the current TokensPerDay estimate does not include the most
+recent token volumes reported by the Chinese government, which have shot up 500x over the last
+year and a half from 1T per day in January of 2025 to 500T per day as of June 2026.1010China
+releases national data resource survey report (China Daily, 2026). Accessed 12 Nov
+2026.1111China’s daily AI token usage tops 500 trillion as compute demand grows (TechNode,
+2026). Accessed 12 Nov 2026. If true, China would make up approximately two-thirds of global
+token volume today.
+
+While seemingly implausible given export controls on high-performing GPUs, China may have the
+most developed consumer AI sales channel in the world, along with some of the lowest token
+prices and a large population of technology users. Chinese telecom providers sell tokens as part
+of cell phone plans at rock-bottom rates. For example, China Telecom offers consumers and
+businesses a monthly cell phone plan add-on of 80 million tokens for approximately $6.90.1212Why
+does China process 140 trillion tokens per day? (Mundhra, 2026). Accessed 12 Nov 2026. At
+current Claude Opus 5.5 prices, $6.90 would purchase closer to 1.5M tokens, or 53x fewer. In
+this light, China’s reported token consumption appears less implausible.
+
+As a sanity check, China’s reported 500T tokens per day corresponds to 5.8B processed tokens per
+second, or approximately 0.4B output tokens per second at our assumed 6.5% output share.
+Emberson & Sevilla88Is a compute crunch coming? (Emberson, Sevilla, 2026). Epoch AI Gradient
+Updates, accessed 12 Nov 2026. estimate that a 72-GPU GB200 NVL72 system can serve a
+trillion-parameter model at approximately 400K output tokens per second on short-context
+requests. On this basis, China’s reported volume would require the equivalent throughput of
+roughly 70,000 Blackwell GPUs.
+
+China, however, cannot legally buy Blackwell GPUs due to US export controls. If China’s
+export-compliant and domestic chips deliver roughly 10x less inference throughput on average,
+the implied fleet rises to 700k GPUs at full utilization. This would constitute less than 25% of
+China’s estimated GPU install base.1313What Huawei’s Horinger data center reveals about China’s
+compute gap (Cottier, 2026). Accessed 12 Nov 2026.1414Leashing Chinese AI needs smart chip
+controls (Chang, Wang, 2025). RAND Corporation, accessed 12 Nov 2026.1515Securing AGI laurel:
+Export controls, the compute gap, and China’s counterstrategy (Harithas, 2026). CSIS, accessed
+12 Nov 2026.1616How China overtook the US in AI token usage—and why it matters (Wei, 2026).
+CEIBS, accessed 12 Nov 2026. Given that 500T tokens per day is feasible even without access to
+export-controlled chips, we conclude that China’s reported volume is technically possible,
+though near impossible to verify.
+
+Estimating global output tokens
+
+Given the plausibility of China’s officially reported token volumes, we plug the lagging
+TokensPerDay China estimates based on official disclosures from the Chinese government. This
+yields an estimate that LLMs will generate 225Q tokens in 2026, notably similar to our other two
+estimates discussed above. In Table 1 below, we also estimate the output share of total tokens
+for each year based on OpenRouter,1717Cache is crucial (OpenRouter, 2026). Accessed 12 Nov 2026.
+and estimate pre-2024 tokens generated based on OpenAI disclosures and estimated token volume
+shares.1818ChatGPT: OpenAI generating 100 billion words per day, Sam Altman says (Griffin,
+2024). The Independent, accessed 12 Nov 2026.1919GPT-3 powers the next generation of apps
+(OpenAI, 2021). Accessed 12 Nov 2026. It is worth noting that we deliberately lag OpenRouter
+data by approximately 12 months for the output shares of total tokens shown below. We justify
+this choice with the presumption that OpenRouter users are approximately 12 months ahead of the
+market overall in agent adoption.
+
+Metric 2021 2022 2023 2024 2025 2026
+
+Total tokens generated (Q) 0.02 0.03 0.26 1.82 30.61 225.36
+
+Output share of tokens 15% 14% 12% 11% 10% 7%
+
+Total LLM output tokens (Q) 0.00 0.00 0.03 0.20 2.98 14.65
+
+Growth rate — 82% 588% 538% 1391% 391%
+
+Table 1: Sum of TokensPerDay.com estimates for monthly token volumes for 2024-2026. SID
+estimates for output share of tokens based on OpenRouter.1717Cache is crucial (OpenRouter,
+2026). Accessed 12 Nov 2026. SID estimates for 2021-2023 token volumes based on OpenAI
+disclosures and estimated token volume shares.
+
+How big is the indexed public web?
+
+Unlike LLM output tokens and private digital text, the indexed public web has been widely
+analyzed for years. For example, Villalobos et al.2020Will we run out of data? Limits of LLM
+scaling based on human-generated data (Villalobos et al., 2024) contains a rigorous text token
+estimate for the size of the indexed public web. Their estimates, as is the case with many
+others, rely heavily on data published by Common Crawl, the gold-standard web dataset on which
+many early LLMs were trained. This section relies primarily on these two sources.
+
+As a starting point, we analyze the latest data from Common Crawl2121Crawl statistics:
+cumulative crawl size (Common Crawl, 2026). Accessed 12 Nov 2026. on unique web pages. As of
+October 2026, Common Crawl has indexed 104B unique web pages, 8% higher than 2025 at an
+annualized rate. Over the last 3 years, unique web pages have grown at a compounded annual rate
+of around 9-13%, down from a handful of mid-double-digit years in the late 2010s.
+
+To estimate average text tokens per web page, we sampled 1,000 web pages from
+FineWeb,2222CC-MAIN-2025-26 subset dataset (FineWeb, 2026). Accessed 12 Nov 2026. a filtered,
+deduplicated, English-language corpus derived from the most recent Common Crawl dataset
+(October, 2026). We fetched each page from the web in November 2026. Across the 1,000 sampled
+pages, the average page contains 1,747 tokens of raw plain text [95% CI: 1,613-1,902; median
+1,199]. Our observed average of 8,009 plain-text bytes per page is nearly identical to the 8,200
+bytes that Villalobos et al. measured for Common Crawl pages as of 2021, suggesting that average
+page length has likely changed little since. Applying our 1,747 tokens per page to Common
+Crawl’s 104B unique URLs implies that the Common Crawl index contains approximately 182T tokens
+[95% CI: 168-198T]. Because FineWeb’s quality filtering and English-language scope skew the
+frame toward longer, content-bearing pages, we treat 182T as an upper bound estimate.2323The
+FineWeb datasets: Decanting the web for the finest text data at scale (Penedo et al., 2024)
+
+However, Common Crawl is not an exhaustive scrape of the indexed public web. Google’s index, for
+example, is far larger. Villalobos et al. analyzed Google’s index and estimated that the Common
+Crawl index covered approximately 26% of the text tokens on the entire indexed public web. At
+the time, they estimated that the web pages indexed by Common Crawl contained 130T tokens of
+text, whereas the entire public web had 510T tokens.
+
+Applying the annual growth rates in Common Crawl unique web pages backward and forward from
+Villalobos et al.’s 2024 estimate, we estimate that the indexed public web contains 602T tokens
+today, as shown in Table 2 below. On a token basis, this means that the indexed public web
+contains about 600M copies of the New King James Bible.
+
+Metric 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026*
+
+Unique CC URLs (B) 12 14 22 31 42 53 64 72 78 88 98 104
+
+URL growth — 25% 54% 38% 35% 26% 21% 13% 9% 13% 11% 7%
+
+Indexed public web text, tokens (T) 67 84 129 178 241 304 369 416 452 510 565 602
+
+Table 2: Count of unique Common Crawl URLs, annual growth rates and estimated total text tokens
+on the indexed public web. *2026 is a partial year through October 21, 2026.
+
+We note two limitations of this analysis. First, it is possible that the average web page length
+changed since 2024 and that our 1,000 web page sample did not capture this. Second, it is
+possible that Common Crawl’s indexing methodology has shifted such that it scraped a different
+portion of the indexed public web in 2026 than it did in 2024. While these are real limitations,
+they would likely pull in opposite directions, such that the outcome is likely no more than 20%
+different from this estimate. On the one hand, applying Villalobos et al.’s observed page length
+growth of 2-4% per year through 2026 would raise the total token estimate by at most 8%. On the
+other hand, in the extreme case in which the size of the indexed public web has not changed
+since 2024 and all recent URL growth is attributable to crawler expansion, this would reduce our
+estimate by only 15%. Both are dwarfed by the uncertainty inherited from the Villalobos et al.
+original estimate of 510T tokens (95% CI: 130T-2,100T).
+
+How much private digital text exists?
+
+For all practical purposes, the web is inexhaustibly vast. It would take a human approximately
+3.5M years of round-the-clock reading to parse all of the text on the internet. However, the
+majority of the digital text that humans create does not land on the public web.
+
+Villalobos et al.2020Will we run out of data? Limits of LLM scaling based on human-generated
+data (Villalobos et al., 2024) estimate total text tokens on the “deep web,” which is comprised
+of password-protected social media platforms and forums and private instant messages. They
+observe that internet traffic and, thus, posted text follows a power-law, such that an estimate
+can be done fairly easily by looking at the top 4 closed content platforms and dividing by their
+share of web traffic. They take large samples of posts and comments from Facebook, Instagram,
+Twitter and Reddit and multiply by user counts and a posting frequency assumption. They then
+divide each platform’s implied stock of text by its share of total web traffic to calculate the
+implied total size of the deep web for each. The mean across these four estimates is 760T,
+approximately 50% larger than the public web.
+
+Separately, Villalobos et al. estimate direct messages across social platforms and other apps at
+approximately 1Q tokens, yielding an estimated size of the “deep web” at 2.6Q tokens in 2024.
+Scaling this up based on Villalobos et al.’s S-curve model of internet adoption and global
+population growth, we estimate that the size of the “deep web” in 2026 is 3.24Q tokens, as shown
+in Table 3 below.
+
+However, most digital text that humans produce does not even land on the “deep web” of
+unindexed, password-protected social media platforms and direct messages. By the following two
+separate methods, we estimate that the “deep web” constitutes approximately 40% of private
+digital text.
+
+First, we propose a bottom-up model that begins with the current global population of 6B
+internet users and 1B knowledge workers.2424Number of internet users worldwide (Statista, 2026).
+Accessed 12 Nov 2026.2525Gartner says worldwide social software and collaboration revenue to
+nearly double by 2023 (Gartner, 2019). Accessed 12 Nov 2026. Villalobos et al.’s 2024 estimate
+of 300T tokens created per year by 5.5B internet users implies that the average internet user
+writes roughly 120 words (~150 tokens) per day across posts, comments and DMs. Applying this
+token creation rate to 2026’s 6B internet users, we estimate that consumer platforms will
+accumulate 330T new text tokens this year, consistent with our modeled growth in Table 3.
+
+Relative to social media users, however, knowledge workers are far more prolific token
+generators. We assume that the world’s 1B knowledge workers compose 1,600 words (~2,000 tokens)
+on average per day at work. For example, this could be through about an hour of sustained typing
+or roughly two dozen emails and chat messages plus a one-page document per day. If they work for
+250 days per year on average, they would produce approximately 500T tokens in 2026. Consumer
+platforms thus account for $330\text{T} \div 830\text{T} = 40\%$ of new human-generated text
+tokens this year. We explore knowledge work text generation further in the “sensitivity
+analysis” section below.
+
+Second, as a sanity check, we look deeper into email, because it contains a meaningful share of
+these “long tail” human digital text tokens. Villalobos et al. assume that 10% of email tokens
+are unique, given that much of email volume is mass-marketing emails sent to hundreds or
+thousands of people, and, even among individual peer-to-peer email threads, many of the tokens
+will be replies repeated in threads. Given this assumption, they estimate that the accumulated
+stock of unique emails was 625T tokens in 2024, roughly the size of the public internet. Our 40%
+estimate would imply that email makes up 16% of the human digital text corpus that is primarily
+composed of knowledge work artifacts such as documents, notes, call transcripts, powerpoints,
+financial statements, invoices, support tickets, CRM and ERP records, etc. Given that many
+business emails contain a summary of or a follow up on one of these sources, we believe that 16%
+is a plausible share of private digital text tokens.
+
+Because both the flow of text tokens created on the deep web and the flow of text tokens created
+by knowledge workers depend on total human population, and internet penetration correlates with
+rising literacy rates, economic development and the transition to knowledge work, we presume
+that the stock of these two corpora have grown at approximately the same rates over the last 10
+years. As we did with the growth of the web, we scale Villalobos et al.’s estimate for closed
+social platforms and our estimated total private text up and down from their published midpoint
+estimate in 2024 based on these growth rates.
+
+Metric 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
+
+Deep web, tokens (Q) 0.43 0.61 0.80 1.01 1.24 1.48 1.74 2.01 2.30 2.60 2.91 3.24
+
+Growth rate — 42% 32% 26% 22% 20% 17% 16% 14% 13% 12% 11%
+
+Deep web share* 40% 40% 40% 40% 40% 40% 40% 40% 40% 40% 40% 40%
+
+Est. human digital text, tokens (Q) 1.07 1.52 2.01 2.53 3.10 3.71 4.35 5.03 5.75 6.50 7.28 8.09
+
+Table 3: Villalobos et al.’s2020Will we run out of data? Limits of LLM scaling based on
+human-generated data (Villalobos et al., 2024) estimate for text tokens on closed social
+platforms, scaled up and down based on population growth and estimated internet penetration
+rates. *40% is the assumed deep web share of all human digital text tokens.
+
+Sensitivity analysis
+
+While the numbers in Tables 1-3 should be regarded as rough estimates, part of what gives us
+confidence in their directional accuracy is that they are simply not all that sensitive to our
+assumptions. Below we discuss three examples of how adjusting assumptions would affect results
+to illustrate this point.
+
+First, the most significant assumption above would appear to be the 40% estimate for deep web
+tokens as a share of all human digital text tokens. This is, indeed, a major assumption, but
+changing it does not affect results as much as one might expect. If we instead assume that
+knowledge workers write 3,200 words per day (rather than 1,600 words per day), then deep web
+text tokens would comprise approximately 20% of human-generated private text tokens. This would
+mean that private digital text would exceed LLM output tokens generated this year by only 11%.
+This would delay intersection by only 4.5 months, until approximately late January, 2027.
+
+Second, Villalobos et al.’s2020Will we run out of data? Limits of LLM scaling based on
+human-generated data (Villalobos et al., 2024) estimate for total size of the indexed public web
+has wide error bars. The upper bound of their 95% confidence interval for the total size of the
+public web in 2024 is 2.1Q tokens of text. If we scale this up with the observed growth rates in
+unique Common Crawl URLs, then the entire public web would contain 2.5Q tokens of text at the
+end of 2026. This would mean that LLMs generated a public web’s worth of text every 62 days in
+2026 instead of every 15 days.
+
+Third, say China vastly inflated its reported 500T tokens per day in June of 2026 and its daily
+average remains the 140T per day reported in March. Even if this were true, LLMs would
+nonetheless generate a volume of output tokens slightly higher than the entire accumulated stock
+of human-generated private text this year. This would translate into an indexed public web’s
+worth of output tokens generated every 19 days, instead of every 15 days in 2026.
+
+Finally, we note that we chose output tokens as the comparative unit of measurement, because
+they most closely resemble human-generated text. If, in fact, decomposing reasoning traces
+becomes commonplace and input and cached input tokens are also frequently recorded and searched,
+then our token estimates should be multiplied by 15x, which would drastically move up the
+intersection dates and drastically reduce the interval at which an indexed public web’s worth of
+tokens gets generated.
+
+Conclusion
+
+Our analysis provides broad support for the viral claim that “AI content will vastly exceed all
+human content.” Specifically, we find that this displacement is not only inevitable but likely
+already happened in the late summer or early fall of 2026. Altering assumptions to be
+implausibly conservative shifts this timeline by months rather than years.
+
+It appears unlikely that this crossover will ever reverse itself, because human digital text and
+LLM output tokens are governed by fundamentally different constraints. Human digital text is
+largely a function of the number of humans, literacy and internet connectivity rates, each of
+which is asymptotically approaching its long-run equilibrium. By contrast, LLM output tokens are
+currently bounded primarily by compute capacity, which is compounding. Emberson & Sevilla88Is a
+compute crunch coming? (Emberson, Sevilla, 2026). Epoch AI Gradient Updates, accessed 12 Nov
+2026. estimate that, holding model size constant, global inference capacity is growing roughly
+3.4x per year, before model and serving efficiency gains.
+
+If output token growth decelerates from this year’s 5x to 3x annually, LLMs will produce
+approximately 44Q output tokens in 2027 and 130Q in 2028. This would correspond to an indexed
+public web’s worth of LLM output tokens every 5 days in 2027 and every 2 days in 2028. In this
+case, 2028 LLM output tokens would exceed the entire accumulated stock of private digital text
+by roughly 16x.
+
+We expect that most of these LLM output tokens will be stored for two reasons. First, storing
+them for a year is currently 3-4 orders of magnitude cheaper than generating them. Second, and
+more importantly, storage and retrieval are the only way to ensure that agents do not duplicate
+past efforts, that they learn from past mistakes and successes, and that human interventions and
+audit decisions don’t need to be repeated. The frequency of duplicated work and the slope of
+performance improvements will be critical inputs to any model of return on token spend. In
+short, models should “stand on the shoulders of giants” like humans do, and this requires
+storage.
+
+Finally, this analysis treats LLM output tokens and human digital text as exogenous variables,
+although they are likely related beyond the fact that the former has likely begun to leak into
+the latter. Initially, we expected the rise of LLMs to accelerate growth of the indexed public
+web. Surprisingly, the evidence suggests that the opposite may be true. From 2024 through 2026,
+the indexed public web’s growth rate fell from 13% to 11% to 8% (annualized), while LLM output
+tokens grew 6x, then 15x, then 5x. This occurred despite the fact that LLMs make web content
+easier to write and websites themselves easier to build.
+
+This counterintuitive finding is consistent with two interpretations, which are not mutually
+exclusive. First, indexed public web growth has naturally tapered off as a function of global
+internet users, which would be consistent with our exogenous treatment of these variables.
+Second, LLM output tokens may have begun to substitute human digital text. Substitution could
+occur if people increasingly look to LLMs for information or entertainment. Such a world would
+require fewer websites, fewer articles, fewer social media posts, and fewer emails. These two
+interpretations make different predictions about the future growth of human digital text. Common
+Crawl’s next few years of data should indicate which is more true. If the indexed public web’s
+growth rate continues to fall by 2-3 percentage points per year, every trend in this paper will
+accelerate further.
+
+Citation
+
+Please cite this work as:
+
+Research Team, "AI is writing the equivalent of the public internet every 15 days: Comparing the
+volumes of LLM output
+
+and human-authored text",
+
+SID AI, Nov 2026.
+
+Or use the BibTeX citation:
+
+@@article{sid2026llmoutput,
+
+author = {SID Research},
+
+title = {AI is writing the equivalent of the public internet every 15 days: Comparing the
+volumes of LLM output and human-authored text},
+
+journal = {SID AI},
+
+year = {2026},
+
+note = {https://www.sid.ai/research/llm-output-vs-human-text}
+
+}
+
+View open roles
+
+Appendix 1
+
+Appendix 1 compiles 2026 reported token volumes, using primary sources where available and
+third-party figures where not. Baseten row assumes 3,000 tokens per call. Disclosures vary in
+date, and we annualize them naively. Given that the table only includes 10 providers, only
+includes OpenAI’s API tokens, and that many reports are from the first half of 2026, we regard
+the 206Q total as a lower-bound estimate. Appendix 1 should not be regarded as a precise 2026
+total token volume estimate but rather an independent sanity check on the other two methods
+described above.
+
+Provider Reported volume Annualized tokens (Q) Month reported Source
+
+Alibaba 11.9T/day 4.34 Feb 2026 Frost & Sullivan, 2026
+
+Anthropic 31.9T/day 11.64 Jul 2026 TokensPerDay, 2026
+
+Baseten 1B+ calls/day 1.1 Jun 2026 Baseten, 2026
+
+ByteDance 180T/day 65.7 Jun 2026 Sina Finance, 2026
+
+DeepSeek 155T/day 56.58 Oct 2026 DeepSeek, 2026
+
+Fireworks AI 40T/day 14.6 Jul 2026 Fireworks AI, 2026
+
+Google 3.2Q/month 38.4 May 2026 Pichai, 2026
+
+OpenAI API 15B/min 7.88 Mar 2026 OpenAI, 2026
+
+Together AI 400T/month 4.8 Jul 2026 Together AI, 2026
+
+Z.ai 2.41T/day 0.88 Nov 2026 Tidelines, 2026
+
+Total 205.92
+
+Footnotes
+
+“AI content will vastly exceed all human content.” (Musk, 2026). X, accessed 12 Nov 2026. ↩
+
+Cumulative written output (1500-2030) (Winton, 2026). ARK Invest, via X, accessed 12 Nov 2026. ↩
+
+Form S-1 registration statement (Anthropic, 2026). U.S. Securities and Exchange Commission,
+accessed 12 Nov 2026. ↩
+
+Ramp AI index: Token volume and blended prices (Ramp, 2026). Accessed 10 Nov 2026. ↩
+
+Model and token usage data: October 2026 (OpenRouter, 2026). Accessed 10 Nov 2026. ↩
+
+AI agents forecast to boost tech cash flow as usage soars (Goldman Sachs Research, 2026).
+Accessed 12 Nov 2026. ↩
+
+Tokens processed per quarter across AI providers (Azhar, Petrovic, 2026). Exponential View,
+accessed 12 Nov 2026. ↩
+
+Is a compute crunch coming? (Emberson, Sevilla, 2026). Epoch AI Gradient Updates, accessed 12
+Nov 2026. ↩ ↩2 ↩3
+
+Global token volume estimates (TokensPerDay, 2026). Accessed 12 Nov 2026. ↩
+
+China releases national data resource survey report (China Daily, 2026). Accessed 12 Nov 2026. ↩
+
+China’s daily AI token usage tops 500 trillion as compute demand grows (TechNode, 2026).
+Accessed 12 Nov 2026. ↩
+
+Why does China process 140 trillion tokens per day? (Mundhra, 2026). Accessed 12 Nov 2026. ↩
+
+What Huawei’s Horinger data center reveals about China’s compute gap (Cottier, 2026). Accessed
+12 Nov 2026. ↩
+
+Leashing Chinese AI needs smart chip controls (Chang, Wang, 2025). RAND Corporation, accessed 12
+Nov 2026. ↩
+
+Securing AGI laurel: Export controls, the compute gap, and China’s counterstrategy (Harithas,
+2026). CSIS, accessed 12 Nov 2026. ↩
+
+How China overtook the US in AI token usage—and why it matters (Wei, 2026). CEIBS, accessed 12
+Nov 2026. ↩
+
+Cache is crucial (OpenRouter, 2026). Accessed 12 Nov 2026. ↩ ↩2
+
+ChatGPT: OpenAI generating 100 billion words per day, Sam Altman says (Griffin, 2024). The
+Independent, accessed 12 Nov 2026. ↩
+
+GPT-3 powers the next generation of apps (OpenAI, 2021). Accessed 12 Nov 2026. ↩
+
+Will we run out of data? Limits of LLM scaling based on human-generated data (Villalobos et al.,
+2024) ↩ ↩2 ↩3 ↩4
+
+Crawl statistics: cumulative crawl size (Common Crawl, 2026). Accessed 12 Nov 2026. ↩
+
+CC-MAIN-2025-26 subset dataset (FineWeb, 2026). Accessed 12 Nov 2026. ↩
+
+The FineWeb datasets: Decanting the web for the finest text data at scale (Penedo et al., 2024)
+↩
+
+Number of internet users worldwide (Statista, 2026). Accessed 12 Nov 2026. ↩
+
+Gartner says worldwide social software and collaboration revenue to nearly double by 2023
+(Gartner, 2019). Accessed 12 Nov 2026. ↩
+
+@chapter 23. Serial Diners Official Rules
+
+Source: https://probability.ca/diners/rules.html · Site: probability.ca · Submitter: NaOH
+(Hacker News) · Submitted: 2026-12-12 19:38 UTC (Hacker News) · HN activity: 21 points · 3
+comments · Length: 958 words (~5 min read)
+
+SERIAL DINERS OFFICIAL RULES This is a (browser-friendly) copy of the official rules of the
+Serial Diners, a group founded in 1989 and dedicated to dining at every restaurant listed in the
+Toronto Yellow Pages, in alphabetical order, at the rate of one per week. All are welcome! See
+also the current agenda, and an article and article2 and article3 and television spot and
+French-language spot about them.
+
+THE RULES:
+
+1) We meet every Friday at the designated restaurant at 6:00 p.m. (see agenda). Latecomers are,
+of course, welcome, and often numerous. If you're particularly late, you may want to telephone
+the restaurant and ask about the large, out-of-place, possibly rowdy, and probably peculiar
+group, and are they still there? (And what's the Afterplan?)
+
+2) If the restaurant is too expensive, we may fill up at Harvey's, or then again, we may eat
+there anyway.
+
+3a) If the restaurant is closed for the day, is out of business, is playing music at volume
+level 11, was never there in the first place (this has actually happened twice), has inadequate
+seating, declares itself unable to prepare a dinner-like meal, has nothing on the menu other
+than Stew of Cods' Heads, or is known to contravene the official Serial Diners code of ethics,
+then we wait until 6:15 or so to accumulate bodies. If the restaurant is open, we may politely
+consume Cokes and coffees before escaping. At any rate, after waiting, we post a note to
+announce the Alternate Destination. (Look carefully for the note!) Then the group fills up at
+Harvey's. If the note has been cruelly ripped down by nature or idiots, latecomers are
+encouraged to use any and all psychic, deductive or Schwarzeneggerian abilities.
+
+3b) If there is a restaurant of a different name on the appointed location, we eat there anyway,
+subject to Rules 2) and 3a) above. Technically, we are, in fact, filling up at Harvey's.
+
+3c) If, however, there is such a restaurant (different name, right location), and the beer sign
+is bigger and/or brighter than the restaurant sign, then and only then do we have the option of
+filling up at Harvey's elsewhere.
+
+4) "Filling up at Harvey's" is a generic term for going to any (usually nearby) restaurant other
+than the Official Destination. We have yet to "fill up at Harvey's" at Harvey's.
+
+5) If, for whatever reason, we miss a restaurant, we do NOT return to it the next (or any other)
+week. That place has simply missed out on us. (But the restaurant is, of course, still eligible
+for us to fill up at Harvey's there.)
+
+6) We proceed alphabetically through the entire Restaurant section of the Toronto Yellow Pages,
+and we skip no listings (except where mandated by rules 7a or 7c below). After much history,
+this rule now refers to the combined listings from the Toronto Core Centre, Toronto Core
+Northeast, Toronto Core Southeast, Toronto Core West, and Toronto North directories.
+
+7a) In the case of restaurant chains, whether a single restaurant listing is followed by
+multiple addresses or there are multiple separate listings, we go only to the first address
+given (or, where possible, the first address whose location falls within the geographic
+boundaries of the former (pre-1998) city of Toronto), thereby sparing us 52 extra weeks at
+McDonalds.
+
+7b) In the case of restaurant non-chains, if a restaurant name is listed more than once, we must
+include each separate listing corresponding to a different address.
+
+7c) [The Revised Amalgamation Accord of 2012] We will henceforth skip any restaurant whose
+location both falls within the geographic boundaries of the former (pre-1998) cities of
+Etobicoke, North York, or Scarborough, and is more than 20 minutes from a subway or RT stop, as
+determined by the online transit trip planner at myttc.ca; in such cases, the restaurant is
+deemed to be inconveniently placed, and has missed out on us (unless the restaurant is listed in
+boldface or has an accompanying advertisement in the Yellow Pages, in which case we will eat
+there regardless). Note that restaurants entirely outside of Toronto are not affected, and will
+continue to be included.
+
+8) We switch to the new Yellow Pages on July 1 of every year. We carry on in the new book from
+the point where we left off, alphabetically speaking, in the old book. Any new restaurants
+preceding that point have also missed out on us.
+
+9) According to current estimates, we should be finished this insanity in approximately the year
+2037. That's not a rule, but it is interesting.
+
+You are hereby invited to join the Serial Diners, by coming on Friday at 6:00 p.m. to the
+designated restaurant (see agenda).
+
+You hardly need to come every week (mind you, there are those who do so). And though it's
+difficult to predict exactly who is going to attend from week to week, rest assured that there
+is always someone there, and usually ten to twenty someones. So do please come. We like you, and
+we wouldn't invite you if we didn't.
+
+If you have any questions, please feel free to call the group's founder, Jason Taniguchi, at
+(416) 223-0967, or [if that number is out of service] try him at (416) 486-1195; or e-mail him
+at jtanig@gmail.com.
+
+One other thing: now that you've been invited, you are not only free, but also encouraged, to
+invite others. The more the merrier, or at least the louder, which is something. We trust your
+judgment. Any friend of yours is, well, a friend of yours, but we're sure they're fine.
+
+See also the Serial Diners current agenda, and an article and article2 and article3 and
+television spot about them.
+
+This page is http://probability.ca/diners/rules.html; please send corrections to Jeffrey
+Rosenthal (contact me).
+
+@chapter 24. Deterministic BitTorrent Infohashes for Open-Weight Models
+
+Source: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md · Site:
+GitHub · Submitter: thepirateface (Hacker News) · Submitted: 2026-12-13 14:26 UTC (Hacker News)
+· HN activity: 260 points · 41 comments · Length: 1.5K words (~7 min read) · Language: en
+
+Packing Standard
+
+Help keep open-weight models free: install with uv tool install pirateface and seed with
+pirateface seed --budget 10GiB.
+
+Overview
+
+This standard makes independent tools produce the same torrent from the same model folder.
+
+A torrent is identified by its infohash, a hash of its info dictionary. BEP 47 (padding files)
+and BEP 52 (BitTorrent v2) leave room for choices inside info, and tools differ on piece size,
+file order, pad file names, and layout. Two compliant tools can therefore pack the same folder
+into different infohashes. Peers on one infohash do not find peers on the other, so the swarm
+splits and each half has fewer seeders.
+
+This standard fixes those choices:
+
+Layout: always a multi-file hybrid torrent (v1 + v2), even for one file.
+
+File order: paths sort by raw UTF-8 bytes, one path component at a time.
+
+Piece size: computed from total size alone, from 256 KiB to 256 MiB.
+
+Padding: with two or more files, BEP 47 zero padding makes every file end on a piece edge.
+
+v2 hashes: each non-empty file gets a BEP 52 merkle root built from 16 KiB blocks.
+
+info dictionary: exactly six keys, hashed once with SHA-1 (v1, btih) and once with SHA-256 (v2,
+btmh).
+
+Conformance target: the info dictionary must be byte-identical to the output of the reference
+hybrid builder (seed/hybrid.py @ e1c7dcc).
+
+1. Bencoding, info Keys, and Infohashes
+
+This section fixes how info is turned into bytes and hashed. Both infohashes cover those exact
+bytes, so any change gives a different torrent.
+
+Canonical bencoding
+
+Integer: i<decimal>e, no leading zeros (i2e).
+
+Byte string: <length>:<bytes> (text UTF-8 encoded).
+
+List: l<item>...e.
+
+Dictionary: d<key><value>...e, keys sorted lexicographically by raw UTF-8 bytes.
+
+The six info keys
+
+info always contains exactly six keys in sorted order:
+
+Key Holds Defined in
+
+file tree v2 file list with merkle roots Section 5
+
+files v1 file list, including pad files Section 5
+
+meta version 2 Section 1
+
+name Root folder name Section 2
+
+piece length Piece size in bytes Section 4
+
+pieces v1 SHA-1 piece digests Section 5
+
+Infohashes
+
+Infohashes are computed over bencode(info) alone:
+
+v1 (btih): SHA-1(bencode(info)) (40 lowercase hex).
+
+v2 (btmh): SHA-256(bencode(info)) (64 lowercase hex; magnet URI uses urn:btmh:1220<v2>).
+
+Fields outside info (announce, announce-list, piece layers, url-list) never affect either
+infohash.
+
+2. Root name and Multi-File Layout
+
+This section fixes the root name and the torrent shape. Both are inside info, so changing either
+changes both infohashes.
+
+info.name is the folder or repo basename (for author/model, model, never author--model).
+
+Hybrid torrents (meta version: 2) always use multi-file layout (files + file tree, never root
+length), even with 1 file.
+
+3. File Selection and Sort Order
+
+File selection
+
+Selection differs by flow:
+
+Staged (package.stage: pf submit, unlisted pf seed): excludes any POSIX relative path matching
+(^|/)(\.|__pycache__/|id_rsa)|\.(pem|key|incomplete|lock|part)$ (drops dotfiles and
+dot-directories such as .gitattributes, .git/, .pad/).
+
+Unstaged (hybrid.files_under): includes all files (including dotfiles), excluding only a
+top-level .pad directory.
+
+Work lease (pf work): packs the exact file list from the site lease (includes dotfiles such as
+.gitattributes when listed).
+
+Path rules
+
+Paths are relative POSIX paths split into UTF-8 component lists (["subdir", "file.gguf"]).
+
+Empty directories are omitted.
+
+Symlinks are dereferenced as regular files (never "attr": "l").
+
+A folder with no files is invalid.
+
+Sort order
+
+Sort key is bytewise UTF-8 per component ([s.encode() for s in parts]), not joined-string order.
+
+Example: a/b ([b"a", b"b"]) sorts before a.txt ([b"a.txt"]). Whole-string sorting reverses them
+because . (0x2E) < / (0x2F).
+
+4. Piece Length
+
+This section fixes the piece size as a function of total size alone. Piece size decides where
+every v1 piece starts and how much padding each file gets, so two tools that pick different
+sizes never share an infohash.
+
+total_size is the sum of real (unpadded) file sizes in bytes (src/pirateface/seed/hybrid.py):
+
+BLOCK = 16384
+
+MIN_EXP, MAX_EXP, TARGET_PIECES, MAX_PIECES = 18, 26, 2000, 57_000
+
+def piece_length(total_size):
+
+exp = MIN_EXP
+
+while exp < MAX_EXP and total_size / (1 << exp) > TARGET_PIECES:
+
+exp += 1
+
+while total_size / (1 << exp) > MAX_PIECES and exp < MAX_EXP + 2:
+
+exp += 1
+
+return 1 << exp
+
+Piece length Total bytes (inclusive) Binary max
+
+256 KiB (2^18) 0 .. 524,288,000 500 MiB
+
+512 KiB (2^19) 524,288,001 .. 1,048,576,000 1,000 MiB
+
+1 MiB (2^20) 1,048,576,001 .. 2,097,152,000 2,000 MiB
+
+2 MiB (2^21) 2,097,152,001 .. 4,194,304,000 4,000 MiB
+
+4 MiB (2^22) 4,194,304,001 .. 8,388,608,000 8,000 MiB
+
+8 MiB (2^23) 8,388,608,001 .. 16,777,216,000 16,000 MiB
+
+16 MiB (2^24) 16,777,216,001 .. 33,554,432,000 32,000 MiB
+
+32 MiB (2^25) 33,554,432,001 .. 67,108,864,000 62.5 GiB
+
+64 MiB (2^26) 67,108,864,001 .. 3,825,205,248,000 3,562.5 GiB
+
+128 MiB (2^27) 3,825,205,248,001 .. 7,650,410,496,000 7,125 GiB
+
+256 MiB (2^28) 7,650,410,496,001 .. unbounded -
+
+5. BEP 47 Padding and BEP 52 Merkle Trees
+
+This section fixes how file contents become hashes: v1 hashes one padded stream of all files,
+and v2 hashes each file on its own. These values sit inside info, so any disagreement changes
+both infohashes.
+
+Below, plen is the piece length from Section 4 and size is the real file size in bytes.
+
+files and file tree
+
+Real file in files: {"length": size, "path": parts} (never has pieces root).
+
+Real file in file tree: nested dicts along parts, ending in a leaf keyed "":
+
+size > 0: {"length": size, "pieces root": <32-byte raw SHA-256>}.
+
+size == 0: {"length": 0} (no pieces root).
+
+Pad file: {"attr": "p", "length": pad, "path": ...} in files only, never in file tree.
+
+BEP 47 padding (v1 pieces)
+
+Applied only when len(real_files) > 1. Single-file torrents emit no pad entries and hash the
+final v1 chunk at its actual length.
+
+When applied, for every real file (including the last), pad = (-size) % plen. If pad > 0, append
+pad zero bytes to the v1 stream and append a pad entry immediately after that file in files.
+
+pieces is the concatenation of 20-byte SHA-1 digests of each plen-byte chunk of the (file + pad)
+stream in sort order.
+
+Pad path conventions change both infohashes because files is inside info, even when pieces and
+file tree are identical. Two conventions exist in live torrents:
+
+Indexed (hybrid.py): [".pad", f"{n}-{pad}"] (n starts at 1).
+
+Bare (BEP 47 / libtorrent create_torrent): [".pad", f"{pad}"].
+
+Match the original convention to reproduce an existing infohash.
+
+BEP 52 v2 Merkle trees
+
+Building blocks:
+
+Leaves: hash each 16 KiB (BLOCK = 16384) block of a file with SHA-256(block) (final block may be
+shorter).
+
+merkle(nodes, pad): pads nodes with pad to the next power of two, then hashes adjacent pairs
+SHA-256(left || right) up to a 32-byte root.
+
+Constants: per_piece = plen // 16384, ZERO = bytes(32) (32 literal zero bytes), piece_pad =
+merkle([ZERO] * per_piece, ZERO).
+
+The file size decides what is stored:
+
+File size pieces root Outer piece layers[pieces_root]
+
+size == 0 omit omit
+
+0 < size <= plen merkle(leaves, ZERO) omit
+
+size > plen merkle(piece_roots, piece_pad) b"".join(piece_roots)
+
+For size > plen, piece_roots has one root per piece:
+
+Full piece: merkle(piece_leaves, ZERO).
+
+Partial final piece: pad its leaves with ZERO to per_piece before hashing.
+
+piece layers sits outside info. Its values are unpadded and keyed by the raw 32-byte root.
+
+6. Live Test Vectors
+
+Fetch .torrent from https://api.pirateface.co/api/torrents/<v1>.torrent (User-Agent:
+pirateface/0.2.50).
+
+Repo @ revision name Files / pads total_size piece length v1 (btih) / v2 (btmh)
+
+DeepNarra/Paham @ 3e22aa0741b856d64e3276538d9822e8550a5c16 Paham 9 / 9 bare .pad/<len>
+21,118,717 262,144 (256 KiB, 88 pcs) c7675652631519ca0ef73ae9b76d459ef8edc9a9 /
+b6f5d19e7cc1838941b37126347519651e062cc0e8cfa065bd1e6f4b82be6caf
+
+unsloth/Qwen4-35B-A3B-GGUF @ 3ef64303abd0e81681d257437fc35d1ab0d49519 Qwen4-35B-A3B-GGUF 61 / 61
+indexed .pad/<n>-<len> 992,164,357,110 67,108,864 (64 MiB, 14,811 pcs)
+235f158a6f230d3447e7b7563e952997c712fccb /
+9c770b7552f2467ec226a9ed9322bb1ef2cd80ca50268a5377634e11ef8bd4b9
+
+Offline verification
+
+Packing a/b = b"x" * 16385 and a.txt = b"hello" under root name golden produces a 442-byte
+canonical info with the btih and btmh asserted below.
+
+import hashlib
+
+FILES = [(["a", "b"], b"x" * 16385), (["a.txt"], b"hello")]
+
+NAME = "golden"
+
+PLEN = 256 * 1024
+
+BLOCK = 16384
+
+ZERO = b"\x00" * 32
+
+def merkle(leaves, pad):
+
+n = 1
+
+while n < len(leaves):
+
+n *= 2
+
+layer = leaves + [pad] * (n - len(leaves))
+
+while len(layer) > 1:
+
+layer = [hashlib.sha256(layer[i] + layer[i + 1]).digest() for i in range(0, len(layer), 2)]
+
+return layer[0]
+
+def bencode(x):
+
+if isinstance(x, int):
+
+return b"i%de" % x
+
+if isinstance(x, str):
+
+x = x.encode()
+
+if isinstance(x, bytes):
+
+return b"%d:%s" % (len(x), x)
+
+if isinstance(x, list):
+
+return b"l" + b"".join(map(bencode, x)) + b"e"
+
+return b"d" + b"".join(bencode(k) + bencode(x[k]) for k in sorted(x)) + b"e"
+
+stream, files, tree = b"", [], {}
+
+for idx, (parts, data) in enumerate(FILES, start=1):
+
+leaves = [hashlib.sha256(data[i : i + BLOCK]).digest() for i in range(0, len(data), BLOCK)]
+
+root = merkle(leaves, ZERO)
+
+node = tree
+
+for p in parts:
+
+node = node.setdefault(p, {})
+
+node[""] = {"length": len(data), "pieces root": root}
+
+files.append({"length": len(data), "path": parts})
+
+pad = -len(data) % PLEN
+
+stream += data + b"\x00" * pad
+
+if pad:
+
+files.append({"attr": "p", "length": pad, "path": [".pad", f"{idx}-{pad}"]})
+
+pieces = b"".join(hashlib.sha1(stream[i : i + PLEN]).digest() for i in range(0, len(stream),
+PLEN))
+
+info = {"file tree": tree, "files": files, "meta version": 2, "name": NAME, "piece length":
+PLEN, "pieces": pieces}
+
+enc = bencode(info)
+
+assert len(enc) == 442
+
+assert hashlib.sha1(enc).hexdigest() == "d43217e5af66216a8e48ce8c10d05fd9d2aa1909"
+
+assert hashlib.sha256(enc).hexdigest() ==
+"d32a8c1e6387e894af6f1edea849b007500cd690e549a847f52abc1355b2df98"
+
+Browse models on pirateface.co, or help keep open-weight models free with pirateface seed
+--budget 10GiB.
+
+@chapter 25. Rust Needs to Decentralize
+
+Source: https://jyn.dev/rust-needs-to-decentralize/ · Site: jyn.dev · Author: jyn · Submitted:
+2026-12-13 15:46 UTC (Hacker News) · HN activity: 185 points · 114 comments · Length: 2.6K words
+(~12 min read) · Language: en
+
+This post is part 4/4 of What should Rust do about AI reimplementations?.
+
+And always, he fought the temptation to choose a clear, safe course, warning 'That path leads
+ever down into stagnation.'
+
+Frank Herbert, Dune
+
+The easier it is to fork the software, the more difficult it is to fork the community.
+
+Bryan Cantrill
+
+Earlier in this series, I talked about how OSS depends on funding; how LLMs are changing funding
+incentives; and how OSS projects can react to this by emphasizing design work and extensible
+interfaces. In this post, I want to talk about how this applies to Rust specifically.
+
+Rust is too monolithic
+
+The Rust Project is, in many ways, in the same position as GCC in 2000. It's the de-facto
+standard for the language (unlike GCC, it even holds the trademark!); it's highly monolithic and
+centralized; and there is strong cultural resistance to decentralizing. The reasoning is
+different—usually it's along the lines of "let's not fragment the ecosystem with incompatible
+implementations", rather than "let's force all implementations to be GPL"—but the outcomes are
+similar.
+
+Rust is stagnating
+
+How has that been working out for us? OK, I guess. I started using Rust in 2019. By far the best
+improvement to the toolchain since then, at least for my personal use, has been having a fast
+and reliable IDE, and that was done by going around rustc_driver altogether and writing a second
+compiler frontend. The biggest language changes were (IMO) async-fn-in-trait, GATs, and a few
+syntax sugar things like let else and let chains. Precise closure captures were nice.
+
+I don't think we've solved most of the problems we knew about in 2019. I don't think we're
+living up to "stability without stagnation". Librarification has not really panned out
+(next-trait-solver is a giant step in the right direction, though). Rustdoc-JSON and Cargo
+Semver-Checks exist, but Rustdoc-JSON is too sparse to build anything interesting on top of
+unless you reimplement your own name-resolution pass. The Never type and Allocator API have been
+stabilized after 11 (!) years, but things like build-std, custom targets, build.rs sandboxing, a
+stable ABI, specialization, variadic generics, reflection, polonius, async drop, C++ interop,
+proc macro diagnostics, etc. etc. etc. are still just a giant question mark. We've had 7 years
+to fix these. Why has it taken so long?
+
+I'm not saying "what have we been doing for 7 years?" I know what we've been doing! I've been
+doing some of it; I've been watching other people do parts of it. I know everyone has been
+pouring time, energy, and tears into this project. My question is deeper than that: Why is it so
+hard for us to make changes? Why are RFCs exhausting? Why do initiatives get dropped when
+someone takes a break from the project? Why do we hardly have any cross-team design sessions,
+and so little project-wide policy? Why are the same 10 people wearing a hundred different hats,
+over and over throughout the project's history?
+
+We aren't able to respond quickly
+
+I've directly asked this question to the Rust council and to team leads. The response I got at
+the time was along the lines of "open-source requires handling edge cases, performance
+bottlenecks, refactoring for maintainability, backwards compatibility, etc." This is true, but
+it's not a complete explanation. I did some research: Rust is slower than EVERY other language I
+measured at deciding on RFCs. I don't mean "accepts fewer RFCs", I mean it doesn't decide at
+all.
+
+This isn't just because I'm grouping into year-long buckets; the pattern shows up at all
+timescales, and it gets more pronounced the longer the timescale. Nearly half of lang RFCs
+opened in 2023 have been waiting for a decision for more than 3 years.
+
+What we can see from this is that Rust takes remarkably longer to decide than other similar
+languages, years longer. Moreover, language RFCs specifically (as opposed to toolchain RFCs) are
+the slowest to decide, and they're getting slower over time.
+
+My point is not to call out T-lang. My point is that the process isn't working. We simply cannot
+keep doing the same thing and expecting better outcomes.
+
+I've brought this up many, many times. I've talked to the Council; I've talked to Moderation;
+I've talked to individuals; I've written blogs; I've posted on social media; I've influenced the
+creation of the new LLM policy team. I don't think anything I've done has had much of an effect
+on the governance process. Each time I get roughly the same answer: "Things are bad, we don't
+know how to make them better, but it does seem like things are improving over time." People
+generally don't have a sense of what's wrong, so I've put together lists of governance issues
+and process issues. I have not seen anything come of that work. Often I'm told that just looking
+at the list is overwhelming.
+
+Why?
+
+Well, here's a summary then: Rust is too centralized. Too much goes through the same 5 people in
+T-lang; too much requires a review approval for you to even experiment with it; too much is
+locked down in a rustc_driver that's perma-unstable. Open source is a social endeavor, but it's
+not only a social endeavor. Why are we so paternalistic about changes to the compiler? I don't
+mean "lower our review standards", I mean "why are Rustdoc-JSON and Rust-Analyzer the only ways
+to get structured information about a program?" C#, Go, Java, Python, and Racket all have
+reflection and structured analysis. Even C++ has clang-tidy plugins.
+
+We're running out of time
+
+Until now, we've been to some extent resting on our laurels. We're improving the language and
+toolchain—sometimes a lot!—but we are not fixing the underlying issues that make improvements so
+slow and painful. Dirkjan Ochtman, maintainer of rustls, wrote about this in 2018! Companies put
+up with this because Rust is the only language that's both memory safe and extremely performant,
+and the language as-is solved their needs.
+
+People are vibe-coding Rust compilers
+
+But things are changing. I'm aware of 5 vibe-coded compilers so far. Most of them are toys or
+proofs-of-concept—rustd doesn't have borrow-checking, Blaze's borrow-checker is incomplete,
+Relax's name-resolution is busted, rustc-php doesn't have lifetimes, Lust doesn't have async or
+unsafe. None of them are going to change anything, in a broad sense. But what this does mean is
+that you can throw an LLM at the whole Rust language with not much more than /goal reimplement
+rustc and cargo using the test suite to cross-check and get something pretty close to working
+out.
+
+Why should we care?
+
+Why does this matter? Even if LLMs get smarter and cheaper, I don't believe they'll be able to
+build a compiler unattended that's sound in as many cases as Rustc is; certainly not in the next
+3–5 years 1. Companies aren't going to spend a million dollars on CI to check correctness on
+every platform. Why should we care if these prototypes exist?
+
+Because people are getting frustrated. It's not just that people are now able to build competing
+implementations, it's that they're also motivated to do so. Relax was built out of frustration
+that no one had spearheaded hot-reload in the last decade. Rustd was built out of frustration at
+how long builds take, especially between workspaces. We're not solving our users' needs.
+
+Now, I'm not saying we need to move as fast as a swarm of agents. What we do need to do is
+address those needs without taking 11 years each time. Otherwise, companies will get fed up.
+They don't need to have a better real alternative to cut off their nose to spite their face.
+Eventually someone will put in an ungodly amount of design work in order to not be tied to
+rust-lang/rust and make changes without going through the RFC process.
+
+Right now, a large problem the Rust project has is that people are spamming LLM-created PRs at
+us. I talked about this in quite some detail in my post introducing Rust's LLM policy. This is a
+good sign! It means that people think it's worth their while to contribute to Rust, despite us
+being hostile and suspicious towards LLMs. If people stop sending those PRs, it doesn't mean
+they've stopped using LLMs, it means they've given up on improving Rust. We've put up all these
+barriers to make sure PRs only get merged if the people authoring them plan to stick around long
+term. What happens when no one is interested in putting in that much effort? 2
+
+A decentralized Rust
+
+So what can we do about this? I don't think moving faster is very realistic, not without
+sweeping changes to the project's culture.
+
+What we can do instead is to encourage forks, rather than discouraging them. I talked earlier
+about how forks are no longer destructive: they form "fuzzy clouds" rather than sucking up all
+the air. Let's encourage forks! Let's make it easier for people to experiment without making
+their implementation canonical. Even a fork by a large company isn’t a problem as long as it
+doesn’t take funding away from the Rust project. And in a decentralized and librarified project,
+people will create a soft fork rather than a hard fork, which keeps the incentive to fund
+upstream rather than pull it for a company's own team of engineers.
+
+Then, let’s take those ideas and feed them back into our design process. We don’t need to guess
+the best design for hot-reloading, or a long-lived daemon, or incremental linking—we can
+experiment instead. Forks let us experiment without having to worry about backwards
+compatibility.
+
+We can imagine custom drivers built on top of these libraries: just like people can experiment
+with APIs on crates.io today before merging them into std, they’d be able to experiment with
+custom drivers before merging them into rustc.
+
+I don’t want Rust the language to be forked, I think there’s value in interoperability. I do
+want Rust the toolchain to be forked.
+
+Librarification, redux
+
+Niko Matsakis published a post 6 years ago titled “Library-ification and analyzing Rust”. Let’s
+revisit that. Why didn’t librarification happen?
+
+It’s hard. Polonius never merged because of perf issues; the trait solver rewrite had dozens of
+considerations around backwards compatibility.
+
+It’s cross-cutting. It needs someone to take initiative, to feel empowered to make giant
+refactors without being second-guessed on every PR.
+
+It needs a lot of design work. What should a library API even look like? How can we extract
+things from rustc while still making them usable by the compiler itself, without massive perf
+regressions or endless generics?
+
+The good news is that in the intervening 6 years, the rest of the toolchain has matured. The
+trait solver rewrite is stable! RA exists and is reliable, although maybe not yet sound.
+rustc_codegen_cranelift exists and doesn’t require building all of LLVM. There are many missing
+pieces, but they’re closer to “a year or two of hard work” than to “rewrite a Rust compiler from
+scratch”.
+
+Why isn't rustc_public enough for a custom driver? It's the wrong level of abstraction and the
+wrong level of granularity. Its level of detail is both unnecessary and insufficient. There's
+too much data—you probably don't want to think about de Bruijn indexes—but at the same time it's
+too inflexible, you can't say "compile this twice with different cfgs active and show me which
+items are in both subsets". It has a similar problem to REST APIs, cargo metadata, and
+Rustdoc-JSON, which is that it's very hard to predict ahead of time all the info that someone
+might want to have.
+
+In particular, these are the pieces I think are currently missing:
+
+all tools
+
+a way to add custom annotations on stable with #![register_tool] (implemented, accepted RFC, not
+yet stable)
+
+operational semantics for MIR (there's some in-progress work on this, in particular
+wg-MIR-formality)
+
+language-level reflection for libraries (there's an open project goal for this)
+
+rustc_drivers
+
+a rustc_private that builds on stable (after the stage redesign we're already mostly there) and
+doesn't require dynamic linking
+
+hooks for injecting custom data into .rlib/.rmetas in a future-compatible way
+
+user-defined queries, including sound caching
+
+more granularity than -Zalways-encode-mir=yes/no
+
+remove the random print!/abort() calls that don't go through a custom diagnostic emitter
+
+stop using Steal everywhere, or at least make it configurable by the driver. right now Steal
+breaks query invariants in a way that's ~impossible to work around from outside the monorepo.
+
+custom MIR transformations
+
+ideally, expose something between optimized_mir and hir_body so that it's possible to look at
+desugarings without reverse engineering the inlining algorithm
+
+tools that don't use rustc_driver
+
+librarified name-resolution, macro expansion, and syntax desugaring
+
+librarified drop elaboration and MIR lowering
+
+soundness and reliability work in Rust-Analyzer
+
+an executable specification
+
+Custom lints
+
+What about extensible lints? Are we really going to make everyone use a dylint equivalent for
+every misuse of a library they might want to catch? Lints are just as much a part of a reliable
+interface as the type system.
+
+Fear not, dear reader, for I have for you another triumph of the Rust ecosystem: Trustfall. This
+is the library backing Cargo Semver-Checks. You can imagine it as a cross between Salsa and
+GraphQL: you tell it what data you want and it figures out the most efficient way to calculate
+it, like a Datalog engine. We can use Trustfall to write custom lints! Then our design problem
+is vastly reduced to “expose the data at all”, rather than “design an efficient and ergonomic
+interface”. And indeed people are working on exposing that data; see the project goal for
+first-class code analysis.
+
+Specification
+
+More than that, we can even address the issue of LLM rewrites that don’t want to reuse existing
+libraries. How? With an executable specification that allows testing compatibility with the main
+implementation. Niko, Nadrieril, and Ralf Jung have already written about this at much greater
+length. With an executable spec, we don’t have to worry about people forking the language by
+accident; any divergence would have to be intentional.
+
+How can we move forward?
+
+In summary:
+
+Rust needs funding to solve ambitious problems, particularly for maintainer time and
+infrastructure costs.
+
+Rust is stagnating, and has been for many years.
+
+LLMs are changing the financial incentives around open source. Historically, rebuilding or
+forking was expensive, now it’s much less so. Conversely, forking is no longer as destructive as
+it used to be.
+
+Open source’s competitive advantage is in design work, especially reliability and interface
+design. This lends itself particularly well to designing sound and extensible libraries.
+
+Rust can avoid losing funding by embracing prototypes, libraries, and forks, rather than forcing
+everything to go through a slow and painful review process for merging to main.
+
+This has been a long and sprawling series, because the problems the Rust project is facing are
+large and sprawling. But these problems are important, and they won’t go away just because
+they’re hard to face.
+
+I won’t pretend any of this is easy to build. But it’s worth doing. Let’s make Rust a good
+enough language that people aren’t tempted to build a new one.
+
+Note that building a sound compiler is different from finding soundness bugs in an existing one.
+The former is a lot harder. ↩
+
+for more along this line of reasoning, see Scarcity, Abundance, and Lost Careers. in particular
+i believe Rust is in a situation of "inflation": abundance facts with scarcity theory, leading
+to unnecessarily high barriers. ↩
+
+@chapter 26. Consider the Lobster (2004) [pdf]
+
+Source: https://www.columbia.edu/~col8/lobsterarticle.pdf · Site: columbia.edu · Submitter:
+Rygian (Hacker News) · Submitted: 2026-12-13 18:50 UTC (Hacker News) · HN activity: 125 points ·
+36 comments
+
+binary file (.pdf); not scraped
+
+@chapter 27. Opus and Sonnet keep breaking written rules in skills
+
+Source: https://ajaychavda.com/blog/turn-off-superpowers-frontier-models · Site: ajaychavda.com
+· Submitter: romania1 (Hacker News) · Published: 2026-12-13 · HN activity: 114 points · 85
+comments · Length: 311 words (~2 min read) · Language: en-AU
+
+If your coding agent runs a frontier model, uninstall Superpowers or other skills and keep only
+the checks that test the result.
+
+Randal Olson ran 42 real issues through Codex with three models, each with and without the
+plugin. Thirty came from the hard split of Longtail-SWE and twelve from SWE-bench-Live. With
+Superpowers, Sol solved 54.8% of them instead of 65.5%, and its median cost per issue rose from
+$0.75 to $2.19. Terra slipped from 56.0% to 53.6%. Only Luna, the weakest of the three, did
+better, going from 27.4% to 34.5%. Median runtime and cost rose for all three models.
+
+Olson suspects the plugin spends effort telling a strong model "how to do something" it can
+already work out.
+
+My own logs agree
+
+I build Hatamoto with /pipeline, a set of agent skills much like Superpowers, plus shell
+scripts. Since 26 October a small extension has logged every tool call it blocked, and the count
+reached 3,787 by 13 December.
+
+Each block was a model breaking a rule already written in the skill text, for example a reviewer
+trying to edit code when reviewers are read-only, or the orchestrator pushing a branch it was
+told to hand to a gate runner. Opus and Sonnet broke our written process rules thousands of
+times in seven weeks.
+
+The scripts is much better. The ship gate decides by exit code: tests green, a review file
+present, zero open P0 or P1 findings, screenshots that match the agreed mockup. It approved 869
+runs for shipping with no person signing off.
+
+On a smaller model like Luna, Olson's numbers favour keeping Superpowers installed.
+
+I have not run his benchmark against /pipeline yet, and his test covers fixing one issue at a
+time, which is narrower than shipping a feature to production. His benchmark repository includes
+the scripts to rerun the comparison with your own skills.
+
+@chapter 28. Engineered fabric cools skin by up to 12°C in extreme heat
+
+Source:
+https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat
+· Site: KAUST · Author: Dec 09, 2026 · Submitted: 2026-12-13 11:30 UTC (Hacker News) · HN
+activity: 264 points · 117 comments · Length: 613 words (~3 min read) · Language: en
+
+Researchers at King Abdullah University of Science and Technology (KAUST) have developed a
+textile that keeps skin cooler than cotton in extreme heat while suppressing bacteria associated
+with sweat-soaked clothing.
+
+Differences in color in this thermal image show that the cap made with KAUST’s Anti-B textile
+(right) is cooler than the commercial cap (left).
+
+Published in Microsystems & Nanoengineering, the material, nicknamed “Anti-B,” addresses two
+challenges associated with cooling clothing: sweat that reduces cooling performance and
+bacterial growth that can cause odor, skin irritation, and infection. KAUST’s textile achieves
+its cooling effect without electricity.
+
+While earlier cooling textiles have incorporated antibacterial agents such as metal-oxide
+nanoparticles or metal-organic frameworks, which may degrade when exposed to sweat or pose
+potential health risks, KAUST’s design integrates antibacterial functionality directly into an
+all-polymer photonic fiber.
+
+By combining biomass-derived chitosan with polyoxymethylene through hydrogen bonding, the
+resulting textile helps keep skin cooler in extreme heat while reducing sweat-related discomfort
+and bacterial growth.
+
+KAUST professor of materials science and applied physics Qiaoqiang Gan, whose group led the
+research, said: “As heatwaves become more frequent and intense, protecting people from extreme
+heat is increasingly important. We often focus on cooling buildings, but what people wear also
+matters. Our aim was to develop a fabric that could help keep skin cooler in hot conditions
+while addressing the bacterial growth associated with sweat.”
+
+Conventional cooling fabrics work by reflecting sunlight and allowing body heat to escape,
+reducing skin temperature without electricity. However, sweat can weaken their cooling
+performance by reducing the amount of sunlight they reflect. Chitosan is a naturally
+antibacterial material derived from seafood waste, such as shrimp and crab exoskeletons, while
+polyoxymethylene is a low-cost, water-repellent plastic.
+
+Produced in meter-scale sheets using a scalable manufacturing process known as roll-to-roll
+electrospinning, the Anti-B fabric was tested outdoors at KAUST. Under hot, humid conditions,
+researchers used heated devices that simulated human skin to compare the material’s performance
+with that of cotton and conventional protective fabric.
+
+Anti-B kept simulated skin up to 12.3 degrees Celsius cooler than cotton and 6.2 C cooler than
+the protective fabric. Cooling performance persisted under cloudy conditions and simulated
+sweating.
+
+Thermal imaging shows the cooling performance of a radiative cooling cap compared with a
+commercial cap.
+
+In a separate test, a volunteer wore a T-shirt fitted with an Anti-B panel. Measurements showed
+that skin beneath the panel was up to 5.1 C cooler than beneath the commercial cooling fabric on
+the opposite side. Anti-B also repelled water while allowing air and moisture vapor to pass
+through.
+
+The material also demonstrated durability under prolonged exposure to sunlight. After 60 days on
+a KAUST rooftop, Anti-B showed no significant decline in its ability to reflect sunlight. An
+additional intensive ultraviolet exposure test, equivalent to a year of Saudi sunlight,
+demonstrated significant resistance to long-term degradation.
+
+Laboratory tests demonstrated that Anti-B reduced bacterial growth by up to 7.6 times compared
+with cotton across four bacterial strains, including E. coli and Staphylococcus aureus. The
+fabric retained its antibacterial properties after 12 hours in warm water, simulating prolonged
+exposure to sweat.
+
+The interdisciplinary research included contributions from across KAUST, along with partners at
+King Abdulaziz City for Science and Technology (KACST), South China University of Technology,
+and the University of Chicago.
+
+Future research will focus on improving Anti-B’s comfort and wearability through knitted or
+woven structures and better moisture management, while strengthening its antibacterial
+performance. Beyond clothing, potential applications include medical protective garments, wound
+dressings, food packaging, vehicle covers, greenhouses, building exteriors, and shelters. The
+same design strategy could give other radiative cooling materials tailored antibacterial
+functions.
+
+Media enquiries
+
+For journalists
+
+To arrange interviews or request further information, please contact PR team
+
+@chapter 29. Show HN: A robot that physically operate an iPhone
+
+Source: https://github.com/physiclaw/PhysiClaw · Site: GitHub · Submitter: qiaoqian (Hacker
+News) · Submitted: 2026-12-14 01:54 UTC (Hacker News) · HN activity: 5 points · 1 comments ·
+Length: 315 words (~2 min read) · Language: en
+
+An AI agent that physically operates a phone the way you do.
+
+English docs · Demo video · Assembly video
+
+中文文档 · 演示视频 · 装配视频
+
+PhysiClaw watches the screen through a camera and uses a stylus to tap and swipe. There's
+nothing to install on the phone, and PhysiClaw doesn't need an ADB cable or OAuth access to your
+apps.
+
+You can ask it to order takeout, shop for groceries, book a ride, pay a bill, or reply to a
+message.
+
+Why a physical body?
+
+Many everyday apps have no public API, and some flag input from automation tools. With a
+physical stylus, PhysiClaw can use the same buttons, menus, and keyboards you do.
+
+How it works
+
+PhysiClaw has a dedicated phone and its own WhatsApp account. Add it as a contact and send it a
+message in your own words.
+
+The runtime wakes the agent when a scheduled task is due or a new message lights up the screen.
+When you send a request, the agent unlocks the phone, reads your message, and gets to work. It
+asks for confirmation before taking sensitive actions such as making a payment. When it's done,
+it replies with the result, saves its memory, and exits until the runtime wakes it again.
+
+Getting started
+
+You'll need the PhysiClaw arm and camera, plus an iPhone for the arm to operate.
+
+The physiclaw CLI runs on macOS, Windows, and Linux.
+
+# Install the CLI (uv + Python 3.12 + physiclaw)
+
+curl -fsSL https://physiclaw.ai/install.sh | bash
+
+# Windows: iwr -useb https://physiclaw.ai/install.ps1 | iex
+
+physiclaw models key <provider> # add your LLM API key
+
+physiclaw models use <provider/model> # pick the model the agent runs on
+
+physiclaw doctor # check your environment
+
+physiclaw # start the server
+
+The server opens the hardware setup wizard, then runs the agent.
+
+License
+
+The MIT license covers both the hardware CAD code and the agent software.
+
+@chapter 30. Reprogramming Kernels for Rubin
+
+Source: https://modal.com/blog/reprogramming-rubin · Site: Modal · Author: Arya Tschand, Will
+Hu, Charles Frye · Published: 2026-12-08 · HN activity: 7 points · 0 comments · Length: 3.9K
+words (~18 min read) · Language: en
+
+NVIDIA’s new Rubin GPUs promise world-beating performance for memory- and compute-intensive AI
+workloads and better performance per dollar than all GPU generations preceding them. At Modal,
+we’ve been working with these GPUs extensively, including to optimize the end-to-end performance
+of frontier, trillion-parameter open-weights models like Kimi K3.1 Pro, as depicted below.
+
+With the optimizations we developed together with SGLang and partners, Kimi K3.1 Pro achieves
+superior results vis-à-vis a tuned Grace Blackwell deployment. Measured in tokens per megajoule
+across p90 interactivities. See this and more data at
+https://inferencex.semianalysis.com/infx/inference/kimi-k31-pro.
+
+In this blog, we’re sharing what we learned from this work.
+
+We’ve previously talked about our general approach to high-interactivity coding agent serving
+and done deep dives into our work on state-of-the-art speculative decoding techniques and on the
+FlashAttention-4 kernel. The focus here is on the internals of Rubin chips that are relevant to
+kernel engineers, preceded by a quick summary that's of more general interest.
+
+Executive summary
+
+With new hardware, we start with two things: understanding any new affordances and building a
+roofline model that establishes peak rate for different ratios of arithmetic and memory
+throughput when using those affordances.
+
+There’s not much by way of new affordances in Rubin. Previous generations introduced new data
+types (e.g. FP4 in Blackwell, FP8 in Hopper) or new hardware units (e.g. the TMA in Hopper), but
+Rubin does neither.
+
+By raw specs, Vera Rubin has about 2.3x the dense NVFP4 Tensor Core arithmetic bandwidth and
+2.4x the HBM-to-SM memory bandwidth of Blackwell Ultra. We take the ratio of these two
+bandwidths to determine the ridge point arithmetic intensity of the hardware—the number of
+arithmetic operations we should perform per byte loaded to ensure our compute pipes aren’t
+underloaded, waiting on data from memory. This ratio is roughly unchanged, at ~1k FLOPs/byte for
+FP4 Tensor Core operations.
+
+Digging one level deeper and considering energy efficiency, we similarly see minimal changes.
+Rubin systems have ~2.1x higher draw at TDP, for a respectable (but not earth-shattering) ~10%
+improvement in operations per Joule.
+
+So to first order, Rubin systems are “Blackwell, but bigger and faster.” This is a relief to
+kernel engineers who had to rewrite all of their kernels to achieve high utilization on Hopper,
+then again on Blackwell.
+
+But that doesn’t make Rubin a simple drop-in replacement, and it doesn’t mean kernel engineers
+can sit on their laurels. When you chase the speed of light, the devil is in the details.
+
+Two important details we found: organizing memory operations for die locality matters more now
+and there are additional tools for synchronization in “megakernels.”
+
+Die locality matters more on Rubin, even for compute-bound kernels.
+
+The bandwidth of memory operations is usually defined between different stores that sit at
+different levels of the memory hierarchy. For instance, we are usually concerned with the
+bandwidth out of the global memory in RAM and into the shared memory or registers in the
+Streaming Multiprocessors (SMs).
+
+But starting with Blackwell, a single “GPU” actually comprises two separate compute dies (Die 0
+and Die 1) in a single package. Each die is furthermore physically closer to and more tightly
+integrated with one of two sets of HBM stacks—the “die-local” memory.
+
+A memory load from an SM in Die 1 that reads from a bank in the HBM for Die 0 will experience
+higher latency and cross through a pipe with lower bandwidth (the inter-die link or “stitch”).
+This is a form of non-uniform memory access (NUMA), familiar foe of the performance engineer.
+
+It’s immediately obvious that this is important for memory-bound kernels, as are typical in the
+decode phase of LLM inference, where gigabytes of weights must be loaded every few milliseconds
+and used to perform only a small number of operations each. This is worse on Rubin than on
+Blackwell, because the ratio of the throughputs for die-local and non-local operations
+increased.
+
+It is not obvious that this should impact compute-bound kernels, as are typical in the prefill
+phase of LLM inference. These kernels are in principle limited only by the rate at which
+arithmetic operations complete, not memory operations. We found that the increased energy demand
+of non-die-local memory operations cut into the power available for compute operations, slowing
+them down by slowing the clock.
+
+In the deep dive below, we’ll go into greater detail and show results for using
+die-locality-aware kernels in Kimi K3.1 Pro.
+
+Rubin offers TMA data validity reporting for latency reduction in megakernels.
+
+GPUs complete work items submitted to them by the host CPU. Work items with dependencies are
+serialized. This is an elegant model, but there are two major potential issues: the GPU could
+sit waiting for the host to submit work or the GPU could be underutilized at the beginnings and
+ends of work items (”wave effects”). These both become less important when the work items are
+large (millisecond-scale or larger).
+
+The decode phase of LLM inference has a time budget of only a few milliseconds and is naïvely
+architected as a sequence of many small work items with strict serial dependencies, which can
+cause both problems (first diagram in the figure below). CUDA Graphs turn a sequence of work
+item submissions into the submission of a single DAG, resolving the issue of host overhead
+(second diagram). But within a graph, we still have to wait for each kernel to complete to start
+the next. We would prefer to overlap work from separate kernels (third diagram) so that we can
+make use of the entire GPU at all times.
+
+Hence “megakernels”: software that organizes a large number of operations that would
+traditionally sit in independent kernels into a single unit so that independent work can be more
+effectively overlapped. Considered broadly, this includes everything from large fused kernels
+and on-GPU interpreters to plain old Programmatic Dependent Launch. Megakernels are increasingly
+popular in high-performance GPU computing.
+
+The dependencies are generally in global memory/HBM, but operations occur in shared memory
+(SMEM). Kernels must communicate with each other through global memory, but even in fused
+megakernels, operations typically depend on each other through global memory because SMEM is too
+small. Access to these must be coordinated, typically with a producer/consumer pattern, as we
+described for the FlashAttention-4 kernel.
+
+The Tensor Memory Accelerator (TMA) in Rubin GPUs can communicate whether the memory it loaded
+is invalid, filled with junk sentinel values, or not. This is known as TMA data validity
+reporting, and it works via a flag in a new SMEM barrier type. Relative to software-based
+approaches, these hardware-supported "checked copies" avoid an extra trip between registers and
+SMEM in producer/consumer handoffs—on the order of 50 ns for an operation that takes about 250
+ns.
+
+In the deep dive below, we’ll go into greater detail and show results for using TMA data
+validity reporting in the MoE layers of Kimi K3.1 Pro.
+
+Die-local reads increase throughput and decrease power draw on Rubin.
+
+On Rubin and on Blackwell, each die has a “local” set of HBM stacks. The local stacks offer
+higher bandwidth. In particular, operations on the non-local stack cross a lower-bandwidth,
+higher-energy-cost inter-die link.
+
+By default, cudaMalloc interleaves memory across the two dies, so about half of memory traffic
+goes over the link. We cut memory traffic via localization, organizing our kernel and our data
+such that the memory a given SM needs is in the HBM associated with that SM’s die.
+
+We localized four Kimi K3.1 Pro kernels, the attention prefill kernel and three kernels from the
+decode step, and measured performance and energy per call against the stock SGLang kernel
+(SGLang main at 4469f9f with FlashInfer 0.7.4 and DeepGEMM 0.2.8). We also ablated just our
+localization changes (red curves below). Sweeping across configs, localization gives both strong
+performance and energy wins over default memory allocation.
+
+Localized kernels, per call metrics vs stock: time (top) and energy (bottom).
+
+Why Rubin is so sensitive to die-locality
+
+There is always more complexity in the physical hardware than in the simplified models we use to
+reason about its behavior, especially for performance—for instance, sub-die structure in Hopper
+and earlier GPUs that presaged multi-die architectures. So why care about this detail in
+particular?
+
+Jut based off of a basic “feeds-and-speeds” analysis, the relative importance of this difference
+increased in the Rubin generation. For instance, local reads increased in bandwidth by a factor
+of 2.4, but non-local reads increased in bandwidth by only a factor of 1.5. A local read in
+Rubin is over twice as fast, in throughput terms, as a non-local read, up from ~50% faster.
+
+Blackwell (B300) Rubin (VR200) Rubin / Blackwell
+
+Memory read rate from local HBM (TB/s) 3.6 8.6 2.4x
+
+Memory read rate from non-local HBM (TB/s) 2.4 3.6 1.5x
+
+To understand the importance of die locality in more detail, we measured performance on both a
+VR200 and a B300 with varying fractions of localized data.
+
+Memory-bound kernel. While most of the traffic stays local, the kernel gets the full 17 TB/s
+memory bandwidth. Once about 40% of the data is remote, performance drops precipitously. With
+half of the data remote, throughput falls to about 80% of the localized rate.
+
+Compute-bound kernel. Sustained throughput drops about 6% at 50% non-die-local data on the
+VR200, against about 3% on the B300. Throughput and clock fall together (to within 0.5% across
+the sweep), indicating that the loss comes from a lower clock, not from memory stalls. Clock
+speeds are reduced to control power in and heat out, so we conclude that the increased energy
+cost of crossing the link is the root cause.
+
+The energy cost of crossing the link. From these microbenchmarks we can calculate that energy
+cost. We pace a reader at a fixed 4 TB/s and move its data from the local die to the other one,
+which raises board power by about 200 W. 200 W to deliver ~32 trillion bits per second comes out
+to ~6 pJ per bit.
+
+How we localized the kernels
+
+Localizing a kernel takes two changes.
+
+Split the data between the dies. Weights, state, and caches are allocated so that each half sits
+in one die's HBM.
+
+Schedule work by die. Each thread block reads which die it is running on and reads data from
+that die's HBM.
+
+Throughput of a memory-bound and a compute-bound kernel as more of their data sits on the other
+die, on a VR200 and a B300 (left, middle), and energy saved by our localized kernels against the
+data they keep off the link (right).
+
+Example: Localizing routed MoE
+
+The MoE is 40% of the K3.1 decode step, and nearly all of that time is spent streaming expert
+weights, which makes it the most important memory-bound kernel in the model. In a localized
+kernel, each expert's weights are split so that half live on each die, and when tokens are
+routed to an expert, the SMs on each die compute the half stored in that die's HBM. The only
+traffic left on the link is the small per-token activations, which thread blocks on both dies
+read (DeepGEMM#166, sglang#52972).
+
+We measured about 20% headroom from unlocalized weights in stock MoE kernels, which we addressed
+by improving upon the DeepGEMM MoE kernel and path. Localizing the weights alone made the kernel
+faster than stock and gave all of the energy savings at larger batch sizes (e.g 64 tokens per
+call). But at small batch sizes it was still slower than stock because of a fixed cost in every
+call. We made two more changes to cut that fixed cost.
+
+Removing overhead. We took about 9 µs of fixed cost out of every call by removing setup and
+hand-off work between the routing step and the expert GEMMs.
+
+Fixing the scheduler. Every task was doing two dependency checks on the load path before it
+could start streaming weights, even when nothing was pending. Moving those checks off the load
+path saved another 3 µs per call.
+
+Example: Localizing attention prefill
+
+69 of K3.1's 93 layers use KDA attention. During prefill, prompts are split into work items and
+mapped onto thread blocks. We ensure all data for an items sits on one die and have every thread
+block claim an item local to it, roughly as below (based on flashinfer#10071).
+
+# In thread 0 of every block: find the die this block landed on,
+
+# then claim a work item for that die.
+
+# Get id-entifier for Streaming Multiprocessor.
+
+smid = cute.arch.smid()
+
+# Determine which die the SM is on.
+
+on_die1 = (DIE1_SM_MASK[smid >> 5] >> (smid & 31)) & 1
+
+# One 64-bit counter: the low half counts die 0's claims, the high half die 1's.
+
+step = (1 << 32) if on_die1 else 1
+
+before = cute.arch.atomic_add(die_claim.iterator, step)
+
+# Die 0 takes items from the front of the grid, die 1 from the back.
+
+item = (items - 1 - (before >> 32)) if on_die1 else (before & 0xFFFFFFFF)
+
+End-to-end perf and upstreaming
+
+We ran Kimi K3.1 Pro at TP8 on 8 VR200s with speculative decoding, where a small draft model
+proposes several tokens per request and the full model checks them all in one forward pass. This
+forward pass is called the “verify step”. With our localized MoE kernel turned on, the verify
+step was 4% to 5% faster and used 2% to 4% less energy when it checked 80 to 160 tokens at once.
+Below 80 tokens SGLang sticks with the stock MoE kernel.
+
+With default memory allocation, about half of a stock kernel's memory traffic crosses the
+die-to-die link. Our localized kernels send under 5%. Our MoE kernel reads memory at 15.2 TB/s,
+up from 12.5 TB/s.
+
+Upstreaming. DeepGEMM already had an MoE kernel that can read die-local weights, and SGLang
+first used it for Mega MoE in sglang#47976. Most of our work went into making that kernel faster
+than the stock one for K3.1 and into using it in SGLang's verify step.
+
+In DeepGEMM we added a fast path for one GPU's share of K3.1's experts, with each expert's
+weights split between the two dies. The routing step now passes the expert choices to the kernel
+in a packed form, which saves one kernel launch per call. Compared with the stock MoE kernel
+(FlashInfer's trtllm-gen), the new path takes up to 24% less time and up to 20% less energy
+without changing outputs. In SGLang we added an opt-in setting that places the expert weights
+per die and runs this kernel in the verify step.
+
+We localized two other inference kernels for K3.1 and saw strong performance and energy wins.
+K3.1's sparse attention runs selects tokens via an index scan (DeepGEMM's paged MQA-logits
+kernel). We split the scan's KV cache between the dies and had each die's SMs scan their own
+half first (DeepGEMM#167). That takes up to 11% less time and up to 12% less energy, but only
+for large batches of long requests (in our runs, 16 or more requests of 64K to 512K tokens). We
+also localize the attention prefill kernel (flashinfer#10071), which takes only ~2% less time
+but cuts energy by up to 14%.
+
+Hardware-checked copies cut latency in Rubin kernels.
+
+At low concurrencies, a decode step is naturally a chain of small, dependent kernels.
+Traditionally, a consumer waits for all of the producer's thread blocks to complete before
+execution, even if some of the consumer's thread blocks could have started sooner. The latencies
+of each hand-off add up to a considerable cost.
+
+Megakernels generally solve for this via sentinel-based synchronization. The producer's output
+buffer is pre-filled with invalid “sentinel” data, and each consumer thread block polls memory
+in software until the sentinel marker is gone and the data is ready. As a result, consumer
+thread blocks can begin execution as soon as the producer thread blocks they depend on finish
+writing their output. This requires two hops: HBM → registers → shared memory.
+
+Rubin introduces what NVIDIA calls fine-grained synchronization, implemented by TMA data
+validity reporting: the copy from HBM into shared memory itself reports whether the data it read
+was valid. We call such a copy a checked copy. This path is a single hop, HBM → shared memory.
+
+We find that on the routed-experts path we tested, a checked copy can replace the software
+sentinel without changing outputs. The hand-off for a ready tile went from 0.29 µs to 0.22 µs.
+Note that at these small timescales, precise measurement is tricky! Device timestamps give you
+only 32 ns granularity.
+
+Checked copies are useful when they actually allow you to skip data movement. That is, they
+apply only where the tile will be consumed directly from shared memory, e.g. if passed directly
+as an operand to a Tensor Core instruction. If the tile must be dequantized or otherwise
+processed before going into the Tensor Cores, performance will likely be better with a software
+sentinel copy that goes directly into the registers where that processing can occur.
+
+We examine the semantics and implementation of sentinel-based fine-grained synchronization in
+the following section.
+
+Producer-consumer synchronization with sentinels
+
+We use the routed-experts kernel of NVIDIA's Kimi K3.1 megakernel as our running example. A
+single launch computes both expert GEMMs: each thread block runs stages of the first layer (FC1)
+and then the second (FC2). FC2 reads results of FC1 that other thread blocks wrote to HBM.
+
+Software sentinel. FC1 writes each expert's result to HBM as a 3,072-byte FP8 tensor with 128
+scale bytes, armed with 0xFF (an FP8 NaN). A loader warp in the FC2 block takes it in two hops
+(cf. poll_hidden in the Blackwell version of the kernel).
+
+To effect the transfer, the loader warp loads the tile into registers, checks byte values in
+parallel threads, then runs a consensus/__any vote to determine whether any bytes are equal to
+the sentinel value. The loop repeats if so. If not, the loader warp stores the tile into shared
+memory and releases the consumer warp.
+
+TMA data validity reporting. A checked copy handoff has four steps:
+
+Arm. As with a software sentinel, the producer's output buffer is filled with the marker before
+the producer runs.
+
+Copy. A loader thread in the consumer issues one bulk copy of its tile from HBM into shared
+memory. The copy names the marker to test for and a barrier in shared memory.
+
+Report. The copy lands whether or not the tile is ready. When it lands, the barrier's primary
+phase completes and tells the loader whether any tested byte held the marker (barrier layout and
+phases).
+
+Retry or release. If a marker was seen, the loader issues the copy again. After the first copy
+that saw none, the barrier's conditional phase completes. The tensor core warp waits on that
+phase, so it is released as soon as a complete tile is in shared memory.
+
+The copy can test for one of two markers:
+
+per_element::ff tests every byte for 0xFF and places no requirement on the producer. This is the
+check we use.
+
+per_16bytes tests one element at the start of every aligned 16 bytes for negative zero. The
+producer must write each 16-byte chunk with a single 128-bit store (see the producer rules).
+
+Implementing producer-consumer checked copies
+
+Below, we briefly show some of the implementation details for checked copies. See also the
+NVIDIA programming guide and CUTLASS’s worked example.
+
+A consumer warp waits on a layout::v1 barrier. These barriers have a new phase type,
+phase_type::conditional, that indicates that a load has completed with valid data.
+
+// wait on `[barrier]`
+
+mbarrier.try_wait.parity // for phase `conditional_parity`
+
+.phase_type::conditional // to complete with valid data (new!)
+
+.acquire.cta // with thread-block scope and acquire semantics
+
+.shared::cta.b64 // as a 64-bit object in this block's shared memory
+
+done, [barrier], conditional_parity; // or set `done` to false if we timed out
+
+Note that "cooperative thread array" or CTA is the PTX/SASS terminology. The more common term
+“thread block” is the more abstract equivalent in the higher-level CUDA programming model.
+
+Meanwhile, a loader warp issues a copy of the same memory region repeatedly.
+
+seen = 1
+
+while seen:
+
+copy_g2s_checked(tile, hbm_tensor, size, barrier, element=True)
+
+seen = wait_checked(barrier, parity)
+
+parity ^= 1 # flip primary phase parity
+
+Inside copy_g2s_checked, we issue the checked copy with the following PTX:
+
+// set up `[barrier]` to track an incoming async transfer
+
+mbarrier
+
+.arrive // by arriving at it
+
+.expect_tx // and expecting a transaction of `size` bytes
+
+.release.cta // with thread-block scope and release semantics
+
+.shared::cta.b64 // as a 64 bit object in this block's shared memory
+
+_, [barrier], size; // ignoring the returned _state token
+
+// issue a TMA "bulk" copy
+
+cp.async.bulk
+
+.relaxed.gpu // with relaxed semantics and GPU scope
+
+.shared::cta // into the thread-block's shared memory at `[tile]`
+
+.global // from global memory at `[hbm_tensor]`
+
+.mbarrier::complete_tx::bytes // signaling completion with byte count of `size`
+
+// new: report data validity on `[barrier]`
+
+.mbarrier::report::validity
+
+::per_element::ff // by comparing elements to 0xFF
+
+.b128 // with 128-bit granularity for access atomicity
+
+[tile], [hbm_tensor], size, [barrier];
+
+Inside of wait_checked, this warp also waits on the same barrier, but this time on the more
+familiar phase type used in non-checked copies (phase_type::primary). This phase completes every
+time a transfer occurs, regardless of data validity, so we use the report of status to decide
+whether we are actually done or if we need to re-issue.
+
+// wait on `[barrier]`
+
+mbarrier.try_wait.parity // for phase `parity`
+
+.phase_type::primary // regardless of data validity
+
+.acquire.cta // with thread-block scope and acquire semantics
+
+.shared::cta.b64 // as a 64-bit object in this block's shared memory
+
+done|report, [barrier], parity;
+
+What’s next?
+
+Extreme kernel fusion drives compute, memory, and network to high load simultaneously, making
+power throttling a key performance limiter. We suggest that future hardware designs provide
+sufficient power headroom for such fully concurrent workloads.
+
+DeepSeek-AI, 2026. “DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence.”
+
+Intense focus on improving the scale, performance, and efficiency of AI workloads has put
+unprecedented pressure on software and hardware. Where is this going?
+
+At the software level, the pressure to “use the whole GPU that you paid for” shows up in
+increasingly complex synchronization techniques. To better hide latency and increase throughput,
+programmers of accelerators aim to overlap as much work as possible, and so we now have all the
+various flavors of “megakernels” and features like fine-grained synchronization to organize
+them.
+
+This software work has physical consequences, as indicated by the quote from the DeepSeek-V4
+technical report above. Running everything on the chip concurrently means drawing on a shared
+resource, power, that is increasingly a bottleneck.
+
+We observed this here. We sped up a nominally compute-bound kernel by increasing memory
+throughput, which a naïve roofline analysis would say is impossible. The answer, it turned out,
+was that the memory optimization reduced power draw and so prevented clock slowdowns. Perhaps we
+all need to switch to the power roofline, measured in operations per Joule instead of per byte?
+
+More structured or specialized hardware can offer superior performance, especially performance
+per Joule. For now, that looks like increasingly complex kernels, using optimizations and
+features like the ones described here.
+
+But maximally structured, maximally performant hardware is application-specific. Programmers of
+that hardware will have much less to do—though we wouldn’t worry too much about performance
+engineers finding something else to work on.
+
+Speaking of which: if you made it this far, you might be interested in working with us. Come
+armed with a story of a time you sweated milliseconds to save kilodollars.
+
+The authors would like to thank the wonderful teams we worked with in the course of the work
+described herein: NVIDIA, SGLang, and Tinu.
